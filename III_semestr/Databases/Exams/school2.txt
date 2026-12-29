@@ -1,0 +1,203 @@
+-- 1
+select COURSES.CNAME, COURSES.CNO
+from COURSES
+where COURSES.STUDYEAR = 1
+order by 1
+
+-- 2
+select count(*)
+from STUDENTS
+where SNAME LIKE 'A%'
+
+-- 3
+select CITY, count(*)
+from STUDENTS
+group by CITY
+
+-- 4
+select DISTINCT TEACHERS.TNO, TITLE, TNAME, COURSES.CNO, CNAME
+from COURSES, TEACHERS, TSC
+where TSC.CNO = COURSES.CNO
+and TSC.TNO = TEACHERS.TNO
+--group by TEACHERS.TNO, TITLE, TNAME, COURSES.CNO, CNAME
+
+-- 5
+select TNO
+from TEACHERS
+where TNO NOT IN
+	(select TEACHERS.TNO
+	from TEACHERS, TSC, COURSES
+	where COURSES.STUDYEAR = 1
+	and tsc.CNO = COURSES.CNO
+	and tsc.TNO = TEACHERS.TNO)
+
+-- 6
+select TOP 1 STUDYEAR
+from COURSES
+group by STUDYEAR
+order by count(*) desc
+
+-- 7
+select top 1 STUDYEAR
+from TSC, COURSES
+where tsc.CNO = COURSES.CNO
+group by STUDYEAR
+order by AVG(GRADE) desc
+
+-- 8
+select count(*)
+from TEACHERS
+where TEACHERS.TNO NOT IN
+	(select TSC.TNO
+	from TEACHERS, TSC
+	where TEACHERS.TNO = TSC.TNO)
+
+-- 9
+select sum(HOURS), STUDYEAR
+from TSC, COURSES
+where TSC.CNO = COURSES.CNO
+group by COURSES.STUDYEAR
+order by STUDYEAR
+
+-- 10
+select TOP 1 STUDENTS.SNO, SNAME
+from STUDENTS, TSC
+where STUDENTS.SNO = TSC.SNO
+group by STUDENTS.SNO, SNAME
+order by avg(GRADE) desc
+
+-- 11
+select STUDENTS.SNO, SNAME
+from STUDENTS, TSC
+where STUDENTS.SNO = TSC.SNO
+group by STUDENTS.SNO, SNAME
+order by avg(GRADE) desc
+
+-- 12
+select TNO, TITLE, TNAME
+FROM TEACHERS
+where TNO IN
+	(select SUPNO
+	from TEACHERS
+	group by SUPNO
+	having COUNT(*) =
+		(select top 1 count(*)
+		from TEACHERS
+		group by SUPNO
+		order by 1 desc))
+
+-- 13
+select TNO, TITLE, TNAME
+FROM TEACHERS
+where SUPNO IS NULL
+
+-- 14
+select TEACHERS.TNO, TEACHERS.TNAME, count(TEACHERS.TNO)
+from TEACHERS, TSC
+where TEACHERS.TNO = TSC.TNO
+group by TEACHERS.TNO, TEACHERS.TNAME
+having count(TEACHERS.TNO) > 3
+
+-- 15
+select SNO, SNAME
+from STUDENTS
+where SNO IN
+	(select distinct SNO -- nie musi być distinct
+	from TSC
+	where GRADE = 5)
+
+-- 16
+select distinct TSC.SNO, SNAME
+from TSC, STUDENTS
+where TSC.SNO = STUDENTS.SNO
+and GRADE = 
+	(select max(GRADE)
+	FROM TSC)
+
+-- 17
+select count (distinct sno)
+from TSC, COURSES
+where TSC.CNO = COURSES.CNO
+and CNAME = 'Mathematics'
+and STUDYEAR = 2
+
+-- 18
+CREATE VIEW ALLDATA AS
+SELECT TSC.SNO, TSC.TNO, TSC.CNO, TSC.HOURS, TSC.GRADE, STUDENTS.SNAME, TEACHERS.TITLE, TEACHERS.TNAME, COURSES.CNAME
+FROM TSC, STUDENTS, TEACHERS, COURSES
+where tsc.CNO = COURSES.CNO
+and tsc.SNO = STUDENTS.SNO
+and tsc.TNO = TEACHERS.TNO
+
+-- 19
+SELECT city, count(*) from
+	(SELECT city FROM teachers
+	UNION ALL
+	SELECT city FROM students) as a
+group by city
+
+-- 20
+SELECT TNO, TNAME
+FROM TEACHERS
+WHERE TNO = 
+	(SELECT top 1 TNO
+	FROM TSC
+	group by TNO
+	order by avg(GRADE))
+	
+-- 21
+CREATE TABLE ARCHIVE (
+	tno int NOT NULL,
+	sno int NOT NULL,
+	cno int NOT NULL,
+	tname varchar(50),
+	sname varchar(50),
+	cname varchar(50),
+	grade float,
+	PRIMARY KEY (tno, sno, cno)
+)
+INSERT INTO ARCHIVE (		-- NIE DZIAŁA HALO
+  SELECT tsc.tno, tsc.sno, tsc.cno,
+         teachers.tname, students.sname,
+         courses.cname, tsc.grade
+  FROM tsc, TEACHERS, STUDENTS, COURSES
+  where tsc.tno = teachers.tno
+  and tsc.sno = students.sno
+  and tsc.cno = courses.cno
+  );
+--DELETE TABLE TSC
+
+-- 22
+CREATE VIEW zad22 AS
+(select COURSES.CNO, CNAME, avg(GRADE) AS av
+from TSC, COURSES
+where COURSES.CNO = TSC.CNO
+group by COURSES.CNO, CNAME)
+
+select * from zad22
+where av > (SELECT avg(av) from zad22)
+--drop view zad22
+
+-- 23
+SELECT DISTINCT TEACHERS.TNO, TITLE, TNAME
+FROM TEACHERS, TSC, STUDENTS, COURSES
+where TSC.SNO = STUDENTS.SNO
+and TSC.TNO = TEACHERS.TNO
+and TSC.CNO = COURSES.CNO
+and COURSES.STUDYEAR = 1
+and TEACHERS.CITY = STUDENTS.CITY
+
+-- 24
+select top 1 TSC.CNO, COURSES.CNAME
+from COURSES, TSC
+where COURSES.CNO = TSC.CNO
+group by TSC.CNO, COURSES.CNAME
+order by COUNT(*)
+
+-- 25
+select SYEAR, AVG(GRADE)
+from STUDENTS, TSC
+where STUDENTS.SNO = TSC.SNO
+group by SYEAR
+order by 2 desc
+

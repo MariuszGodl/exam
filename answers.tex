@@ -1,0 +1,346 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\graphicspath{{figures/}}
+
+\newcommand{\uncertain}[1]{\textcolor{red}{#1}}
+\newenvironment{uncertainblock}{\color{red}}{}
+\newcommand{\source}[2]{\noindent\textbf{Course:} #1\\\textbf{Presentation(s):} #2\\\textbf{Answer:}\par\medskip}
+% \questiongroup{heading}{TOC entry} -- starts a question group on a new page; its first question follows on the same page
+\newif\iffreshpage
+\newcommand{\questiongroup}[2]{\clearpage\global\freshpagetrue\part*{#1}\addcontentsline{toc}{part}{#2}}
+% \question{ID}{exact question text}
+\newcommand{\question}[2]{\iffreshpage\global\freshpagefalse\else\clearpage\fi\section*{#1. #2}\addcontentsline{toc}{section}{#1}\label{q:#1}}
+% \answerpart{ID.n}{General|Scenario}
+\newcommand{\answerpart}[2]{\subsection*{#1 -- #2 answer}\addcontentsline{toc}{subsection}{#1 #2}\label{q:#1}}
+\newcommand{\scenario}[1]{\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Scenario:} #1}}\par\medskip}
+% discussion environment after every answer / answer part; entries: \agree, \disagree, \remark{<name>}{<text>}
+\definecolor{agreecolor}{RGB}{0,120,0}
+\definecolor{disagreecolor}{RGB}{210,100,0}
+\newenvironment{discussion}{\par\medskip\noindent\textcolor{gray}{\rule{\linewidth}{0.4pt}}\par\noindent\textbf{Discussion:}\par\small}{\par\medskip}
+\newcommand{\agree}[2]{\noindent\textcolor{agreecolor}{\textbf{[AGREE] #1:}} #2\par}
+% disagreements are also listed in the table of contents
+\newcommand{\disagree}[2]{\noindent\textcolor{disagreecolor}{\textbf{[DISAGREE] #1:}} #2\addcontentsline{toc}{subsubsection}{\textcolor{disagreecolor}{Disagreement (#1)}}\par}
+\newcommand{\remark}[2]{\noindent\textbf{#1:} #2\par}
+
+\title{Data Engineering -- Exam Answers\\\large ``Intelligent data processing'' profile (Faculty of ETI)}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\noindent\textbf{Legend:} black text is grounded in course materials; \uncertain{red text is not confirmed by the materials}. Discussion entries: \textcolor{agreecolor}{\textbf{[AGREE]}}, \textcolor{disagreecolor}{\textbf{[DISAGREE]}} (also listed in the contents), and plain remarks.
+\tableofcontents
+
+%======================================================================
+\questiongroup{1. Questions for general academic profile}{1. General academic profile}
+%======================================================================
+
+\question{K1}{Explain in which engineering scenarios text-based data serialization formats are best suited for representing semi-structured data and justify your choice with features of their syntax. Select a data serialization language for the given scenario.}
+\answerpart{K1.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K1.2}{Scenario}
+\scenario{Define a product document in an e-commerce catalogue with dynamic attributes. Defining this structure requires specifying the unique SKU identifier, name, category, nested dictionary of category-specific features.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K2}{Describe the role of markup languages in information systems. Explain the difference between predefined markup languages, metalanguages, and lightweight markup languages. For the given case, choose a language and justify your choice.}
+\answerpart{K2.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K2.2}{Scenario}
+\scenario{Define an email message template notifying of a completed ETL process. Defining this structure requires applying semantic block and formatting elements compliant with email client standards.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K3}{Present and discuss a general taxonomy (hierarchy) of programming paradigms, identifying the fundamental criterion for division at the highest level. Characterize selected specific paradigms from each branch of this hierarchy and justify the benefits of combining them in modern multi-paradigm software. For the given case, select a programming language and justify your decision.}
+\answerpart{K3.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K3.2}{Scenario}
+\scenario{A global logistics enterprise needs to model a diverse fleet of transport vehicles---ranging from electric delivery vans to container ships---each requiring specialized route optimization algorithms, payload capacity calculations, and fuel efficiency constraints.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K4}{Design the logical and physical data structures for the given scenario, classify them, and give the time complexity of the operations used.}
+\answerpart{K4.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K4.2}{Scenario}
+\scenario{Let $C$ be a prefix code over a finite alphabet $A$ (i.e., for any symbols $x, y \in A$, $C(x)$ is not a prefix of $C(y)$). Propose data structures for representing the code $C$ (e.g., estimate the complexity of the operation that checks whether a string belongs to a given prefix code; consider how the representation of a node's children affects time and memory complexity).}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K5}{Present and describe the primary types of diagrams used for modelling information systems. Explain which aspects of an information system can be modelled using each specific type of diagram. For the given scenario, indicate which diagram(s) you would use and sketch an initial version of one of them.}
+\answerpart{K5.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K5.2}{Scenario}
+\scenario{How to model the behaviour of an active cruise control unit in a car, which determines whether to accelerate or decelerate and whether to send messages to the driver based on multiple possible signals (activation/deactivation by the driver, pressing the brake, radar detection of approaching a vehicle ahead, current speedometer reading, detection of a sensor error).}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K6}{For the given scenario, describe the step-by-step process of designing and creating a relational database. What modelling methods will you use in this process? How will you verify the created model?}
+\answerpart{K6.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K6.2}{Scenario}
+\scenario{Global sales analysis: processing and aggregating billions of sales facts combined with extensive dimensions (customer, product, time, geography) to generate multi-dimensional management reports.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K7}{For the given case, define the data mining task and provide the steps to solve it.}
+\answerpart{K7.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K7.2}{Scenario}
+\scenario{A telecommunications operator has customer data including contract duration, subscription type, billing amounts, service usage, and customer service contact history. For customers who terminated their contracts in the past, information about their cancellation is also available. Based on these data, the operator wants to identify current customers who are at risk of leaving.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K8}{Describe the database types you are familiar with and their applications. For the given scenario, select the optimal database type and justify your decision, taking into account various considerations.}
+\answerpart{K8.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K8.2}{Scenario}
+\scenario{Global sales analysis: processing and aggregating billions of sales facts combined with extensive dimensions (customer, product, time, geography) to generate multi-dimensional management reports.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K9}{List the core data quality dimensions, and for the given scenario, explain how in this scenario this dimension is understood and how to achieve this specific aspect of data quality.}
+\answerpart{K9.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K9.2}{Scenario}
+\scenario{Sales data and reporting: A company integrates sales data from regional systems into a daily management report. Some transactions are imported twice, while others are unavailable by the reporting deadline. Regional systems use different product identifiers and date formats. Transaction amounts are expressed in different currencies, but the currency field is sometimes empty. Some recorded amounts differ from those on the corresponding source invoices. Identify the relevant data quality dimensions, explain their meaning in this context, and propose methods to assess and improve them.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K10}{Describe the task scheduling problem in an operating system kernel, including its goals and the criteria used to evaluate scheduling algorithms. Name and briefly characterize the main scheduling algorithms. For the given scenario, select the most appropriate scheduling algorithm and explain in detail how it works and why it is suitable for the scenario.}
+\answerpart{K10.1}{General}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+\answerpart{K10.2}{Scenario}
+\scenario{Interactive system: A system is used interactively by many users. The scheduler should provide good responsiveness and allow processes to be assigned different priorities. MLFQ (Multi-Level Feedback Queue).}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K11}{Describe the main functions of an enterprise and how do they influence its efficiency and competitiveness.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K12}{How market structure influences company decisions and what is its relevance for business data analysis?}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K13}{What are the key factors that determine the effectiveness of communication in a modern organization, and how would you explain their importance?}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K14}{What role do assets play in supporting organizational goals and creating value for stakeholders, and how can their significance be understood from economic, social, and strategic perspectives?}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K15}{Can modern organizations function effectively without marketing research? Justify your answer.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K16}{How can investment projects be evaluated while taking into account their impact on organizational development and the socio-economic environment, and what challenges arise when making investment decisions across different areas of activity?}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K17}{Discuss the principles of user interface design.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K18}{Describe the business process lifecycle.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K19}{Describe visualizations of quantitative and qualitative datasets. Discuss their types and applications.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{K20}{Discuss the cybersecurity risk management: its lifecycle and its place in the enterprise risk management.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+%======================================================================
+\questiongroup{2. Questions for ``Creating big data solutions'' stream (Faculty of ETI)}{2. ``Creating big data solutions'' stream (ETI)}
+%======================================================================
+
+\question{ETI-S1}{Characterize specific methods of processing big files.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S2}{Discuss the core issues concerning reliability and high availability of cloud web services.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S3}{Describe main intelligent agents' properties.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S4}{Describe data models used by Geographic Information Systems.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S5}{For IP protocols describe features, advantages, disadvantages, and necessity to change.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S6}{Characterize the architectures of the large-scale business systems.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S7}{Describe differences and similarities between Apache Hadoop and Apache Spark frameworks.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S8}{Explain the term ``race condition''. Provide a code sample with such a condition.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-S9}{Describe how elements of agile methodologies serve to achieving project goals. Explain it using an example of the chosen methodology.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+%======================================================================
+\questiongroup{4. Questions for ``Intelligent data processing'' profile (Faculty of ETI)}{4. ``Intelligent data processing'' profile (ETI)}
+%======================================================================
+
+\question{ETI-P1}{Describe characteristics of storing big data in horizontally scalable systems.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P2}{Discuss how recommendation algorithms work and are evaluated using a selected collaborative algorithm as an example.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P3}{Characterize data clustering methods, including their types, selected algorithms, and areas of application.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P4}{Describe areas and mechanisms for providing safety and security in database management systems.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P5}{Describe areas and mechanisms for providing performance in database management systems.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P6}{Discuss regularization methods for deep neural networks.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P7}{Discuss types of neural layers which can be found in a typical convolutional neural network, like AlexNet.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\question{ETI-P8}{Describe a graph data model for data and knowledge management.}
+\source{}{}
+% TODO: answer
+\begin{discussion}
+\end{discussion}
+
+\end{document}
