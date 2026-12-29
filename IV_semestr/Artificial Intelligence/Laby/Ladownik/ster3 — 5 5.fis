@@ -1,0 +1,50 @@
+[System]
+Name='ster3'
+Type='mamdani'
+Version=2.0
+NumInputs=3
+NumOutputs=1
+NumRules=9
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='paliwo'
+Range=[0 2000]
+NumMFs=1
+MF1='malo':'gauss2mf',[171 8.23 158 144.657047130386]
+
+[Input2]
+Name='wysokosc'
+Range=[0 10000]
+NumMFs=2
+MF1='nisko':'gauss2mf',[1360 -400 2743 2473]
+MF2='bwysoko':'gauss2mf',[1108 9757 1297 10980]
+
+[Input3]
+Name='predkosc'
+Range=[-500 500]
+NumMFs=2
+MF1='wdol':'dsigmf',[0.0225 -1700 0.15 -45]
+MF2='wgore':'psigmf',[0.15 45 -0.0137 1750]
+
+[Output1]
+Name='ciag'
+Range=[-1000000 1000000]
+NumMFs=2
+MF1='wdol':'gaussmf',[400000 -965100]
+MF2='wgore':'gaussmf',[400000 1000000]
+
+[Rules]
+1 1 1, 1 (0.5) : 1
+1 0 0, -2 (0.5) : 1
+0 2 0, -1 (0) : 1
+0 2 -2, -1 (0.5) : 1
+0 1 2, -2 (0.3) : 1
+0 1 2, 1 (0.5) : 1
+0 1 1, 2 (0.5) : 1
+0 1 2, -2 (0.8) : 1
+0 1 2, -1 (0.8) : 1

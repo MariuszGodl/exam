@@ -1,0 +1,1 @@
+w plikach jest śmietnik jak w aidsach ale może skorzystacie

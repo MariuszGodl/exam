@@ -1,0 +1,35 @@
+        -:    0:Source:C:/Users/oskik/CLionProjects/untitled2/Plant.h
+        -:    0:Graph:C:\Users\oskik\CLionProjects\untitled2\cmake-build-debug-coverage\CMakeFiles\untitled2.dir\Sow_thistle.cpp.gcno
+        -:    0:Data:C:\Users\oskik\CLionProjects\untitled2\cmake-build-debug-coverage\CMakeFiles\untitled2.dir\Sow_thistle.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:#include<iostream>
+        -:    3:#include "Organism.h"
+        -:    4:
+        -:    5:#define NORMAL_SOWING_PROBABILITY 10 //In percents
+        -:    6:#define PLANT_INITIATIVE 0
+        -:    7:#define PLANT_STRENGTH 0
+        -:    8:class Plant : public Organism {
+        -:    9:private:
+        -:   10:    double sowing_probability;
+        -:   11:
+        -:   12:protected:
+        -:   13:    int sowing = 1;
+        -:   14:    double getSowingProbability() const;
+        -:   15:    void trySow(const Position & pos);
+        -:   16:
+        -:   17:public:
+       15:   18:    Plant(World &world, Position position, const char & symbol, const int & strength = PLANT_STRENGTH, double sowing_probability = NORMAL_SOWING_PROBABILITY);
+       15:   18-block  0
+call    0 returned 15
+branch  1 taken 15 (fallthrough)
+branch  2 taken 0 (throw)
+       15:   18-block  1
+        -:   19:    ~Plant() override;
+        -:   20:    void action() override;
+        -:   21:    int getSowing() const;
+        -:   22:    bool collision(Organism * defender) override;
+        -:   23:
+        -:   24:
+        -:   25:};
+        -:   26:

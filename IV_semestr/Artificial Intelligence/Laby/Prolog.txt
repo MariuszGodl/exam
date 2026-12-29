@@ -1,0 +1,68 @@
+% 1
+
+ojciec(edward,halina).
+ojciec(jan,adam).
+ojciec(piotr,krzysztof).
+ojciec(jan,maria).
+ojciec(adam,monika).
+ojciec(adam,norbert).
+matka(halina,monika).
+matka(monika,maciej).
+matka(ewa,maria).
+matka(ewa,adam).
+matka(maria,krzysztof).
+plec(maciej,m).
+plec(norbert,m).
+plec(piotr,m).
+plec(krzysztof,m).
+
+% dziadek, babcia, ojciec, matka, dziecko, brat, siostra, stryj, wuj,
+% ciotka, potomek, przodek, kuzyn, żona, mąż, krewny.
+
+plec(X, m) :- ojciec(X, _).
+
+ojciec_inaczej(X, Y) :- matka(Z, Y), zona(Z, X).
+matka_inaczej(X, Y) :- ojciec(Z, Y), maz(Z, X).
+
+dziecko(X, Y) :- ojciec(Y, X); matka(Y, X).
+rodzic(X, Y) :- dziecko(Y, X).
+
+babcia(X, Y) :- matka(X, Z), rodzic(Z, Y).
+dziadek(X, Y) :- ojciec(X, Z), rodzic(Z, Y).
+
+brat(X, Y) :- plec(X, m), rodzic(Z, X), rodzic(Z, Y), X \= Y.
+siostra(X, Y) :- not(plec(X, m)), rodzic(Z, X), rodzic(Z, Y), X \= Y.
+
+stryj(X, Y) :- ojciec(Z, Y), brat(X, Z).
+wuj(X, Y) :- matka(Z, Y), brat(X, Z).
+ciotka(X, Y) :- rodzic(Z, Y), siostra(X, Z).
+
+kuzyn(X, Y) :- ojciec(Z, X), (wuj(Z, Y); stryj(Z, Y)).
+kuzyn(X, Y) :- matka(Z, X), ciotka(Z, Y).
+
+zona(X, Y) :- dziecko(Z, X), dziecko(Z, Y), not(plec(X, m)), plec(Y, m).
+maz(X, Y) :- dziecko(Z, X), dziecko(Z, Y), plec(X, m), not(plec(Y ,m)).
+
+potomek(X, Y) :- ojciec(Y, X); matka(Y, X).
+potomek(X, Y) :- dziadek(Y, X); babcia(Y, X).
+potomek(X, Y) :- dziecko(X, Z), potomek(Z, Y).
+
+przodek(X, Y) :- potomek(Y, X).
+
+krewni(X, Y) :- przodek(Z, X), przodek(Z, Y).
+krewni(X, Y) :- dziadek(X, Y); dziadek(Y, X); babcia(X, Y); babcia(Y, X).
+krewni(X, Y) :- ojciec(X, Y); ojciec(Y, X); matka(X, Y); matka(Y, X).
+
+% 2
+
+liczba_wnukow(Y, X) :- aggregate_all(count, (dziadek(X, Z); babcia(X, Z)), Y).
+
+% 3
+
+matka3(Odp, Matka, Osoba) :- matka(Matka, Osoba), Odp = 'tak'.
+matka3(Odp, Matka, Osoba) :- not(matka(Matka, Osoba)), krewni(Matka, Osoba), Odp = 'nie'.
+matka3(Odp, Matka, Osoba) :- not(matka(Matka, Osoba)), not(krewni(Matka, Osoba)), Odp = 'brak_danych'.
+
+brat3(Odp, Brat, Osoba) :- brat(Brat, Osoba), Odp = 'tak'.
+brat3(Odp, Brat, Osoba) :- not(brat(Brat, Osoba)), krewni(Brat, Osoba), Odp = 'nie'.
+brat3(Odp, Brat, Osoba) :- not(brat(Brat, Osoba)), not(krewni(Brat, Osoba)), Odp = 'brak_danych'.

@@ -1,0 +1,67 @@
+[System]
+Name='stero1'
+Type='mamdani'
+Version=2.0
+NumInputs=3
+NumOutputs=1
+NumRules=19
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='ilosc_paliwa'
+Range=[0 1000]
+NumMFs=3
+MF1='malo':'trimf',[-376 1 19.84]
+MF2='srednio':'trapmf',[-334 160 216 294]
+MF3='duzo':'gauss2mf',[93.2838198438355 390.21164021164 50 1200]
+
+[Input2]
+Name='polozenie'
+Range=[0 5000]
+NumMFs=3
+MF1='nisko':'gauss2mf',[-1.5 -371.710052910053 50 177.889947089947]
+MF2='srednio':'gauss2mf',[54.38 206.4 1.63 5000]
+MF3='wysoko':'gauss2mf',[135.9 3326 4.247 7446]
+
+[Input3]
+Name='predkosc'
+Range=[-300 300]
+NumMFs=6
+MF1='wdol2':'gauss2mf',[81.5 -304.952380952381 14.4 -52.672380952381]
+MF2='blizkozera2':'gaussmf',[70.6918845106394 0.1]
+MF3='wdol3':'gauss2mf',[50.6 -600.726984126984 25 -102.726984126984]
+MF4='mf4wdol1':'gauss2mf',[-50 -300 1 -1]
+MF5='bliskozera1':'gaussmf',[20 1]
+MF6='wgore':'gauss2mf',[9.72 15.1396825396825 50 303.539682539683]
+
+[Output1]
+Name='ciag'
+Range=[0 20000]
+NumMFs=2
+MF1='malo':'trapmf',[-750 -640 240 290]
+MF2='duzo':'trimf',[19814.8148148148 19947.0899470899 27947.0899470899]
+
+[Rules]
+2 2 5, 1 (1) : 1
+2 1 6, 1 (1) : 1
+2 1 4, 2 (1) : 1
+2 0 3, 2 (1) : 1
+3 0 1, 2 (1) : 1
+0 3 2, 1 (1) : 1
+1 1 2, 2 (1) : 1
+1 1 1, 2 (1) : 1
+1 1 3, 2 (1) : 1
+1 1 4, 2 (1) : 1
+1 1 5, 2 (1) : 1
+1 1 1, 2 (1) : 1
+2 1 1, 2 (1) : 1
+3 1 1, 2 (1) : 1
+3 1 1, 2 (1) : 1
+3 1 3, 2 (1) : 1
+3 1 4, 2 (1) : 1
+3 1 5, 2 (1) : 1
+1 1 6, 2 (1) : 1

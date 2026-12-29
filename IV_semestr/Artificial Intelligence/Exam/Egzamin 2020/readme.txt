@@ -1,0 +1,1 @@
+ogólnie to każdy dostał swój własny egzamin ale na dole wrzucił 4 niepodpisane wersje i to jest chyba cała pula pytań

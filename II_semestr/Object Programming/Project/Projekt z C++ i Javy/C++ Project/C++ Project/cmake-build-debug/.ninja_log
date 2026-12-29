@@ -1,0 +1,25 @@
+# ninja log v5
+52	2706	6729531582103662	CMakeFiles/untitled2.dir/Animals/Antelope.cpp.obj	a08bfedf727d2aad
+4	2847	6729531583197418	CMakeFiles/untitled2.dir/World.cpp.obj	1a11b0e9621c81d
+1	285	6728822399545377	build.ninja	5887b5a42078fb3e
+33	2650	6729531581947424	CMakeFiles/untitled2.dir/Organism.cpp.obj	5aaeaa933ef7c655
+2391	4343	6729531598940759	CMakeFiles/untitled2.dir/Plants/Guarana.cpp.obj	fb7ca57f5e21abf0
+18	4602	6729531601574746	CMakeFiles/untitled2.dir/main.cpp.obj	afe74386b351cdb
+22	2540	6729531580703295	CMakeFiles/untitled2.dir/Plant.cpp.obj	e5d78fdec4823d58
+52	390	6728823540028149	CMakeFiles/untitled2.dir/Organism_list.cpp.obj	2d8f2494214c0eb5
+29	2936	6729531584134912	CMakeFiles/untitled2.dir/Animal.cpp.obj	5b9c96a01013fdc7
+49	349	6728823539818157	CMakeFiles/untitled2.dir/Position.cpp.obj	b1dfd46a7ad4d0ec
+2809	5297	6729531608697190	CMakeFiles/untitled2.dir/God.cpp.obj	60fa9eb2f76f82ad
+6043	6345	6729531619039079	untitled2.exe	67b1d21773261c84
+2706	5006	6729531605728331	CMakeFiles/untitled2.dir/Plants/Hogweed.cpp.obj	192c0fb2b5ade853
+2650	6042	6729531616156553	CMakeFiles/untitled2.dir/Menu.cpp.obj	c3a7a710d43a5bfa
+2540	4878	6729531604543495	CMakeFiles/untitled2.dir/Plants/Belladonna.cpp.obj	b9c6c18e1916836c
+2847	5309	6729531608853388	CMakeFiles/untitled2.dir/Animals/Human.cpp.obj	bb40dfadba1b89f0
+25	2391	6729531579140825	CMakeFiles/untitled2.dir/Animals/Wolf.cpp.obj	fbc9c1ee5772fc4b
+42	2535	6729531580947998	CMakeFiles/untitled2.dir/Animals/Sheep.cpp.obj	589e800e82a4ffd2
+2500	4391	6729531599409505	CMakeFiles/untitled2.dir/Plants/Sow_thistle.cpp.obj	ea165293c3bbcb59
+2535	4870	6729531604387258	CMakeFiles/untitled2.dir/Plants/Grass.cpp.obj	fa151b9a4a0026b6
+37	2500	6729531580078304	CMakeFiles/untitled2.dir/Animals/Fox.cpp.obj	e1491f6040f798c8
+46	2809	6729531583353656	CMakeFiles/untitled2.dir/Animals/Turtle.cpp.obj	cebf9865219f993e
+5	2804	6729666399396161	CMakeFiles/untitled2.dir/main.cpp.obj	afe74386b351cdb
+2805	3772	6729666405489913	untitled2.exe	67b1d21773261c84

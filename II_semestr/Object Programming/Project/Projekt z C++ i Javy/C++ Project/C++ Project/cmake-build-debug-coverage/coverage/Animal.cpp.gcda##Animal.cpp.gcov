@@ -1,0 +1,794 @@
+        -:    0:Source:C:/Users/oskik/CLionProjects/untitled2/Animal.cpp
+        -:    0:Graph:C:\Users\oskik\CLionProjects\untitled2\cmake-build-debug-coverage\CMakeFiles\untitled2.dir\Animal.cpp.gcno
+        -:    0:Data:C:\Users\oskik\CLionProjects\untitled2\cmake-build-debug-coverage\CMakeFiles\untitled2.dir\Animal.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Animal.h"
+        -:    2:
+function _ZN6AnimalC2ER5WorldiRKi8PositionRKc called 62 returned 100% blocks executed 100%
+       62:    3:Animal::Animal(World &world, int strength, const int & initiative, Position position, const char & symbol)
+       62:    4:: Organism(world, strength, initiative, position, symbol)
+       62:    4-block  0
+call    0 returned 62
+        -:    5:{
+       62:    6:}
+function _ZN6Animal12findBabyHomeEP8Organism called 0 returned 0% blocks executed 0%
+    #####:    7:std::vector<Position> Animal::findBabyHome(Organism * love)
+        -:    8:{
+    #####:    9:    std::vector<Position> tiles;
+    %%%%%:    9-block  0
+call    0 never executed
+    #####:   10:    if(this->getPosition().y - love->getPosition().y == 0) // checking position for kid if parents are on the same y-axis
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   10-block  0
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   10-block  1
+branch  6 never executed
+branch  7 never executed
+        -:   11:    {
+    #####:   12:        tiles.push_back({this->getPosition().y - 1, this->getPosition().x});
+    %%%%%:   12-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   12-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   12-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   12-block  3
+    #####:   13:        tiles.push_back({love->getPosition().y - 1, love->getPosition().x});
+    %%%%%:   13-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   13-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   13-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   13-block  3
+    #####:   14:        tiles.push_back({this->getPosition().y + 1, this->getPosition().x});
+    %%%%%:   14-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   14-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   14-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   14-block  3
+    #####:   15:        tiles.push_back({love->getPosition().y + 1, love->getPosition().x});
+    %%%%%:   15-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   15-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   15-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:   15-block  3
+    $$$$$:   15-block  4
+        -:   16:    }
+    #####:   17:    else if(this->getPosition().x - love->getPosition().x == 0) // checking position for kid if parents are on the same x-axis
+    %%%%%:   17-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   17-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   17-block  2
+branch  6 never executed
+branch  7 never executed
+        -:   18:    {
+    #####:   19:        tiles.push_back({this->getPosition().y, this->getPosition().x - 1});
+    %%%%%:   19-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   19-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   19-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   19-block  3
+    #####:   20:        tiles.push_back({love->getPosition().y, love->getPosition().x - 1});
+    %%%%%:   20-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   20-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   20-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   20-block  3
+    #####:   21:        tiles.push_back({this->getPosition().y, this->getPosition().x + 1});
+    %%%%%:   21-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   21-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   21-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    $$$$$:   21-block  3
+    #####:   22:        tiles.push_back({love->getPosition().y, love->getPosition().x + 1});
+    %%%%%:   22-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   22-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   22-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:   22-block  3
+    $$$$$:   22-block  4
+        -:   23:    }
+    #####:   24:    if((this->getPosition().y == 0 && love->getPosition().y == 0) || // checking extreme board positions
+    %%%%%:   24-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   24-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   24-block  2
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   24-block  3
+branch  8 never executed
+branch  9 never executed
+    %%%%%:   24-block  4
+    %%%%%:   24-block  5
+    %%%%%:   24-block  6
+branch 10 never executed
+branch 11 never executed
+    #####:   25:        (this->getPosition().x == 0 && love->getPosition().x == 0))
+    %%%%%:   25-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   25-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   25-block  2
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   25-block  3
+branch  8 never executed
+branch  9 never executed
+        -:   26:    {
+    #####:   27:        tiles.erase(tiles.begin());
+    %%%%%:   27-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+branch  3 never executed
+branch  4 never executed
+    $$$$$:   27-block  1
+    $$$$$:   27-block  2
+    #####:   28:        tiles.erase(tiles.begin());
+    %%%%%:   28-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   28-block  1
+    $$$$$:   28-block  2
+    $$$$$:   28-block  3
+        -:   29:    }
+    #####:   30:    else if((this->getPosition().y == world.getHeigth() - 1 && love->getPosition().y == world.getHeigth() - 1) ||
+    %%%%%:   30-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   30-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   30-block  2
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   30-block  3
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+    %%%%%:   30-block  4
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+    %%%%%:   30-block  5
+branch 14 never executed
+branch 15 never executed
+    %%%%%:   30-block  6
+    %%%%%:   30-block  7
+    %%%%%:   30-block  8
+branch 16 never executed
+branch 17 never executed
+    #####:   31:    (this->getPosition().x == world.getWidth() - 1 && love->getPosition().x == world.getWidth() - 1))
+    %%%%%:   31-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   31-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   31-block  2
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   31-block  3
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+    %%%%%:   31-block  4
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+    %%%%%:   31-block  5
+branch 14 never executed
+branch 15 never executed
+        -:   32:    {
+    #####:   33:        tiles.erase(tiles.begin() + 2);
+    %%%%%:   33-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    $$$$$:   33-block  1
+    $$$$$:   33-block  2
+    $$$$$:   33-block  3
+    #####:   34:        tiles.erase(tiles.begin() + 2);
+    %%%%%:   34-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   34-block  1
+    $$$$$:   34-block  2
+    $$$$$:   34-block  3
+    $$$$$:   34-block  4
+        -:   35:    }
+    #####:   36:    return tiles;
+    %%%%%:   36-block  0
+    %%%%%:   36-block  1
+    =====:   37:}
+    $$$$$:   37-block  0
+call    0 never executed
+function _ZN6Animal6actionEv called 0 returned 0% blocks executed 0%
+    #####:   38:void Animal::action()
+        -:   39:{
+    #####:   40:    bool tired = false;
+    #####:   41:    this->setAge(this->getAge() + 1);
+    %%%%%:   41-block  0
+call    0 never executed
+call    1 never executed
+    #####:   42:    for (int step = 0; step < this->getSteps(); step++)
+    %%%%%:   42-block  0
+    %%%%%:   42-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:   43:    {
+    #####:   44:        if (this->isAlive() && !tired)
+    %%%%%:   44-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   44-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   44-block  2
+    %%%%%:   44-block  3
+    %%%%%:   44-block  4
+branch  5 never executed
+branch  6 never executed
+        -:   45:        {
+    #####:   46:            Position position_to_check = this->newPosition();
+    %%%%%:   46-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   47:            tired = tryMove(position_to_check);
+    %%%%%:   47-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   47-block  1
+        -:   48:        }
+        -:   49:        else
+        -:   50:        {
+    #####:   51:            break;
+    %%%%%:   51-block  0
+        -:   52:        }
+        -:   53:    }
+    #####:   54:}
+    %%%%%:   54-block  0
+function _ZN6Animal7tryMoveERK8Position called 0 returned 0% blocks executed 0%
+    #####:   55:bool Animal::tryMove(const Position & pos)
+        -:   56:{
+    #####:   57:    Position start = this->getPosition();
+    %%%%%:   57-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   58:    Organism * org = world.getTail(pos);
+    %%%%%:   58-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   59:    world.moveToQueue(this);
+    %%%%%:   59-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   60:    if (pos.x == start.x && pos.y == start.y)
+    %%%%%:   60-block  0
+branch  0 never executed
+branch  1 never executed
+    %%%%%:   60-block  1
+branch  2 never executed
+branch  3 never executed
+        -:   61:    {
+    #####:   62:        return false;
+    %%%%%:   62-block  0
+        -:   63:    }
+    #####:   64:    if(this->sameSpecies(org))
+    %%%%%:   64-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   64-block  1
+branch  3 never executed
+branch  4 never executed
+        -:   65:    {
+    #####:   66:        this->breed(org);
+    %%%%%:   66-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   67:        return true;
+    %%%%%:   67-block  0
+        -:   68:    }
+    #####:   69:    else if (org == nullptr)
+    %%%%%:   69-block  0
+branch  0 never executed
+branch  1 never executed
+        -:   70:    {
+    #####:   71:        this->setPosition(pos);
+    %%%%%:   71-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   72:        world.move(this, start, pos);
+    %%%%%:   72-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   73:        return false;
+    %%%%%:   73-block  0
+        -:   74:    }
+    #####:   75:    else if (this->collision(org))
+    %%%%%:   75-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   75-block  1
+branch  3 never executed
+branch  4 never executed
+        -:   76:    {
+    #####:   77:        this->setPosition(pos);
+    %%%%%:   77-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   78:        world.move(this, start, pos);
+    %%%%%:   78-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   79:        return true;
+    %%%%%:   79-block  0
+        -:   80:    }
+        -:   81:    else
+        -:   82:    {
+    #####:   83:        return true;
+    %%%%%:   83-block  0
+        -:   84:    }
+        -:   85:}
+function _ZN6Animal15escapeProtocoleEP8OrganismS1_ called 0 returned 0% blocks executed 0%
+    #####:   86:bool Animal::escapeProtocole(Organism *defender, Organism *attacker) {
+    #####:   87:    int chance_to_escape = rand() % 100;
+    %%%%%:   87-block  0
+call    0 never executed
+    #####:   88:    bool escaped = false;
+    #####:   89:    Position start = this->getPosition();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   90:    Position escape_tile{};
+    #####:   91:    if (chance_to_escape < defender->getEscapeChance() || chance_to_escape < this->getEscapeChance())
+    %%%%%:   91-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   91-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   91-block  2
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   91-block  3
+branch  8 never executed
+branch  9 never executed
+    %%%%%:   91-block  4
+    %%%%%:   91-block  5
+    %%%%%:   91-block  6
+branch 10 never executed
+branch 11 never executed
+        -:   92:    {
+    #####:   93:        escape_tile = getEscapeTile(defender);
+    %%%%%:   93-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   94:        escaped = escape_tile.y == -1 || escape_tile.x == -1 ? false : true;
+    %%%%%:   94-block  0
+branch  0 never executed
+branch  1 never executed
+    %%%%%:   94-block  1
+branch  2 never executed
+branch  3 never executed
+    %%%%%:   94-block  2
+    %%%%%:   94-block  3
+    %%%%%:   94-block  4
+        -:   95:    }
+    #####:   96:    if (chance_to_escape < defender->getEscapeChance() && escaped)
+    %%%%%:   96-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   96-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   96-block  2
+branch  5 never executed
+branch  6 never executed
+    %%%%%:   96-block  3
+    %%%%%:   96-block  4
+    %%%%%:   96-block  5
+branch  7 never executed
+branch  8 never executed
+        -:   97:    {
+    #####:   98:        this->setPosition(defender->getPosition());
+    %%%%%:   98-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   98-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    $$$$$:   98-block  2
+    #####:   99:        escape(defender, escape_tile);
+    %%%%%:   99-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  100:        world.move(this, start,this->getPosition());
+    %%%%%:  100-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  100-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  100-block  2
+    $$$$$:  100-block  3
+        -:  101:    }
+    #####:  102:    if (chance_to_escape < this->getEscapeChance() && escaped)
+    %%%%%:  102-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  102-block  1
+branch  3 never executed
+branch  4 never executed
+    %%%%%:  102-block  2
+branch  5 never executed
+branch  6 never executed
+    %%%%%:  102-block  3
+    %%%%%:  102-block  4
+    %%%%%:  102-block  5
+branch  7 never executed
+branch  8 never executed
+        -:  103:    {
+    #####:  104:        this->setPosition(defender->getPosition());
+    %%%%%:  104-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  104-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    $$$$$:  104-block  2
+    #####:  105:        escape(this, escape_tile);
+    %%%%%:  105-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  106:    }
+    #####:  107:    return escaped;
+    %%%%%:  107-block  0
+    %%%%%:  107-block  1
+        -:  108:}
+function _ZN6Animal13getEscapeTileEP8Organism called 0 returned 0% blocks executed 0%
+    #####:  109:Position Animal::getEscapeTile(Organism * refugee) {
+    #####:  110:    Position escape_tile = refugee->newEmptyPosition();
+    %%%%%:  110-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  111:    if (escape_tile.x == -1 || escape_tile.y == -1)
+    %%%%%:  111-block  0
+branch  0 never executed
+branch  1 never executed
+    %%%%%:  111-block  1
+branch  2 never executed
+branch  3 never executed
+        -:  112:    {
+    #####:  113:        return {-1, -1};
+    %%%%%:  113-block  0
+        -:  114:    }
+    #####:  115:    return escape_tile;
+    %%%%%:  115-block  0
+        -:  116:}
+function _ZN6Animal6escapeEP8OrganismRK8Position called 0 returned 0% blocks executed 0%
+    #####:  117:void Animal::escape(Organism *refugee, const Position & escape_tile) {
+    #####:  118:    world.God().announceEscape(refugee, escape_tile);
+    %%%%%:  118-block  0
+call    0 never executed
+call    1 never executed
+    #####:  119:    refugee->setPosition(escape_tile);
+call    0 never executed
+    #####:  120:    world.move(this, this->getPosition(), escape_tile);
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+    #####:  121:}
+    %%%%%:  121-block  0
+function _ZN6Animal9collisionEP8Organism called 0 returned 0% blocks executed 0%
+    #####:  122:bool Animal::collision(Organism * defender) {
+    #####:  123:    world.God().announceFight(this, defender);
+    %%%%%:  123-block  0
+call    0 never executed
+call    1 never executed
+    #####:  124:    bool escaped = escapeProtocole(defender, this);
+call    0 never executed
+    #####:  125:    if (!defender->getShield(this) && !escaped)
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  125-block  0
+branch  3 never executed
+branch  4 never executed
+    %%%%%:  125-block  1
+    %%%%%:  125-block  2
+    %%%%%:  125-block  3
+branch  5 never executed
+branch  6 never executed
+        -:  126:    {
+    #####:  127:        if (isPlant(defender))
+    %%%%%:  127-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  128:        {
+    #####:  129:            world.God().announceConsummation(defender);
+    %%%%%:  129-block  0
+call    0 never executed
+call    1 never executed
+    #####:  130:            if (defender->isNutrient())
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  131:            {
+    #####:  132:                this->setStrength(this->getStrength() + 3);
+    %%%%%:  132-block  0
+call    0 never executed
+call    1 never executed
+        -:  133:            }
+    #####:  134:            if (defender->isToxic())
+    %%%%%:  134-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  135:            {
+    #####:  136:                world.God().announcePoisoning(this, defender);
+    %%%%%:  136-block  0
+call    0 never executed
+call    1 never executed
+    #####:  137:                this->die(this);
+call    0 never executed
+    #####:  138:                return false;
+        -:  139:            }
+    #####:  140:            this->die(defender);
+    %%%%%:  140-block  0
+call    0 never executed
+    #####:  141:            return true;
+        -:  142:        }
+    #####:  143:        else if (this->getStrength() >= defender->getStrength())
+    %%%%%:  143-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+        -:  144:        {
+    #####:  145:            world.God().announceDeath(defender);
+    %%%%%:  145-block  0
+call    0 never executed
+call    1 never executed
+    #####:  146:            this->die(defender);
+call    0 never executed
+    #####:  147:            return true;
+        -:  148:        }
+    #####:  149:        else if (this->getStrength() < defender->getStrength())
+    %%%%%:  149-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+        -:  150:        {
+    #####:  151:            world.God().announceDeath(this);
+    %%%%%:  151-block  0
+call    0 never executed
+call    1 never executed
+    #####:  152:            this->die(this);
+call    0 never executed
+    #####:  153:            return false;
+        -:  154:        }
+        -:  155:    }
+    #####:  156:    return false;
+    %%%%%:  156-block  0
+        -:  157:}
+function _ZN6Animal5breedEP8Organism called 0 returned 0% blocks executed 0%
+    #####:  158:void Animal::breed(Organism *love)
+        -:  159:{
+        -:  160:    int index;
+    #####:  161:    std::vector<Position> possibleTiles = findBabyHome(love);
+    %%%%%:  161-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  162:    if (possibleTiles.empty())
+    %%%%%:  162-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  163:    {
+    #####:  164:        return;
+    %%%%%:  164-block  0
+        -:  165:    }
+        -:  166:    do
+        -:  167:    {
+    #####:  168:        index = std::rand() % possibleTiles.size();
+    %%%%%:  168-block  0
+call    0 never executed
+call    1 never executed
+    #####:  169:        if (this->world.getTail(possibleTiles[index]) == nullptr)
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+    %%%%%:  169-block  0
+branch  4 never executed
+branch  5 never executed
+        -:  170:        {
+    #####:  171:            Organism * baby = this->getBaby(possibleTiles[index]);
+    %%%%%:  171-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+    #####:  172:            this->world.addRandomOrganism(possibleTiles[index], baby);
+    %%%%%:  172-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+    #####:  173:            world.God().announceBirth(this, love, baby);
+    %%%%%:  173-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  173-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  174:            break;
+    %%%%%:  174-block  0
+        -:  175:        }
+    #####:  176:    } while(this->world.getTail(possibleTiles[index]) == nullptr);
+    %%%%%:  176-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed
+branch  3 never executed
+    %%%%%:  176-block  1
+branch  4 never executed
+branch  5 never executed
+    #####:  177:}
+    %%%%%:  177-block  0
+    %%%%%:  177-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  177-block  2
+call    3 never executed
+function _ZNK6Animal8getStepsEv called 0 returned 0% blocks executed 0%
+    #####:  178:int Animal::getSteps() const {
+    #####:  179:    return steps;
+    %%%%%:  179-block  0
+        -:  180:}
+    #####:  181:Animal::~Animal() = default;
+------------------
+_ZN6AnimalD0Ev:
+function _ZN6AnimalD0Ev called 0 returned 0% blocks executed 0%
+    #####:  181:Animal::~Animal() = default;
+    %%%%%:  181-block  0
+call    0 never executed
+call    1 never executed
+------------------
+_ZN6AnimalD2Ev:
+function _ZN6AnimalD2Ev called 0 returned 0% blocks executed 0%
+    #####:  181:Animal::~Animal() = default;
+    %%%%%:  181-block  0
+call    0 never executed
+------------------
+        -:  182:
+        -:  183:

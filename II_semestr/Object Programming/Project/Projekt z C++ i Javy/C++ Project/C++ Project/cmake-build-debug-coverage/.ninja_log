@@ -1,0 +1,11 @@
+# ninja log v5
+41	4732	6721753288716654	CMakeFiles/untitled2.dir/Position.cpp.obj	bd39ac435981d70b
+26	4962	6721753291934138	CMakeFiles/untitled2.dir/Animal.cpp.obj	d72f183dd960aac4
+23	4763	6721753289902664	CMakeFiles/untitled2.dir/Organism.cpp.obj	71fc7a3f236d87cc
+0	6372	6721753306198956	CMakeFiles/untitled2.dir/main.cpp.obj	667f165cb6cd64fa
+34	4901	6721753291682514	CMakeFiles/untitled2.dir/Plant.cpp.obj	5fc44c47bb2ddff9
+4765	5186	6721753294322603	CMakeFiles/untitled2.dir/Organism_list.cpp.obj	94a6f9a0457570fd
+19	5639	6721753299037567	CMakeFiles/untitled2.dir/World.cpp.obj	4c2bd4411e6a194
+6312	10642	6721753349267673	CMakeFiles/untitled2.dir/Menu.cpp.obj	3e9f3d45fa36b681
+5776	10847	6721753350762152	CMakeFiles/untitled2.dir/God.cpp.obj	5367e37f38fbb872
+11050	11575	6721753358691019	untitled2.exe	130c70c0f6c79015
