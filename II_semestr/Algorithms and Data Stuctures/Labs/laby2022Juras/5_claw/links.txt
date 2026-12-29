@@ -1,0 +1,2 @@
+https://mathworld.wolfram.com/ClawGraph.html
+https://en.wikipedia.org/wiki/Adjacency_matrix

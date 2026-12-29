@@ -1,0 +1,3 @@
+﻿  Main.cpp
+e:\1_studia\algorithms_data_structures\laborki\quicksort\quicksort\quicksort\main.cpp(41): warning C4244: "argument": konwersja z "time_t" do "unsigned int", możliwa utrata danych
+  Quicksort.vcxproj -> E:\1_Studia\Algorithms_Data_Structures\Laborki\Quicksort\Quicksort\Debug\Quicksort.exe

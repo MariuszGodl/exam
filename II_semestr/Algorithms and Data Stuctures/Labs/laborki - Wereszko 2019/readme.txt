@@ -1,0 +1,1 @@
+tutaj jest zbitek różnych laborek + wszystkie pliki visual studio - wymjijcie sobie z tego tylko pliki cpp i to co potrzebne
