@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "BookstoreDW2", "BookstoreDW2\BookstoreDW2.dwproj", "{C16FD3EF-DC76-4FF7-99BE-75F06CE66967}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C16FD3EF-DC76-4FF7-99BE-75F06CE66967}.Development|Default.ActiveCfg = Development
+		{C16FD3EF-DC76-4FF7-99BE-75F06CE66967}.Development|Default.Build.0 = Development
+		{C16FD3EF-DC76-4FF7-99BE-75F06CE66967}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF611790-FE33-47F8-8DEE-C79E34913A6B}
+	EndGlobalSection
+EndGlobal

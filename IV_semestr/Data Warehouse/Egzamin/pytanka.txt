@@ -1,0 +1,5 @@
+1. During the process of your data warehouse implementation, you have decided to optimise the time of response for MDX queries. Firstly describe the current situation and then describe what you can do? Use your project as an example during the explanation
+2. For your laboratory project identify at least three actors using your BI system. Characterize their needs shortly.
+3. Sometimes it is needed to define conformed dimensions. These are dimensions, which contain descriptive values used to describe more than one fact. Give an example basing on the subject of your laboratory project.
+4. For the subject of your laboratory project identify one additive measure, one non-additive measure and one semi-additive measure. Explain why the identified measures belong to the specified category.
+5. Explain, why sometimes it is needed to design fact tables corresponding to the same event but with various grains. Give an example, basing on the subject of your laboratory project.

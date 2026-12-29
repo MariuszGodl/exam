@@ -1,0 +1,110 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>BookstoreDW2</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>SbIzaf1v9eYhSGhTK611Azou5Jw=17/04/2023 21:08:1817/04/2023 21:08:18</TimeStamp>
+        <ID>
+          <String>Bookstore DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>X2R8RJm74E9HRzq1dXqw8C+W9HA=17/04/2023 21:08:3917/04/2023 21:08:39</TimeStamp>
+        <ID>
+          <String>Bookstore DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>pWlcwE7RkWonqgdH+wPWz5F6BfI=17/04/2023 21:20:3217/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Time</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>pwk8jY3B2+phf6x1GMaCT/KldqU=17/04/2023 21:20:3217/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Y728Inv3qg8LnNhS0bxMLP7eONM=17/04/2023 21:14:2317/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Book</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>STm04/GT+v5/MOWGYApWk/y9q9w=17/04/2023 21:14:2317/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Junk</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>+sIovu18Rk+B0mOuP/nxfT7Lne8=17/04/2023 21:14:2317/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Author</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>tcnHjWmptJ8KRD2YX581WeUMlYI=17/04/2023 21:21:5417/04/2023 21:21:54</TimeStamp>
+        <ID>
+          <String>Book Sale</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>UjqSuHlxfGG+o8lcAsmu/31zqhU=17/04/2023 21:28:1817/04/2023 21:23:43</TimeStamp>
+        <ID>
+          <String>Seller</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>1JAXoJAHpCsgjX+3841vw9vhOOU=17/04/2023 21:29:3517/04/2023 21:29:35</TimeStamp>
+        <ID>
+          <String>Bookstore</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>YnZJldd8KPyx7GjFxKmOzHJiZTw=17/04/2023 21:31:0017/04/2023 21:09:17G/oxQYhwpQtsh8Z24uNaKxm0ZaM=17/04/2023 21:09:1717/04/2023 21:09:17</TimeStamp>
+        <ID>
+          <String>Bookstore DW</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>Akz40XjviF3/W9C1mLZIl4znkBk=17/04/2023 21:06:3017/04/2023 21:06:30</TimeStamp>
+      <ID>
+        <String>BookstoreDW2</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2023-04-17T19:31:03.316667Z</LastDeployed>
+</DeploymentSnapshot>
