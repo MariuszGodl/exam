@@ -1,0 +1,1 @@
+tak jak w przypadku laborek - jest tutaj dużo niepotrzebnych plików - wyciągnijcie sobie z tego pliki cpp i h

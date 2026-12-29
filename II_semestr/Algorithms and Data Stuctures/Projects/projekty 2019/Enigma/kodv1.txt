@@ -1,0 +1,83 @@
+#include <iostream>
+
+/*
+ *  ROTOR #1: a>b b>d c>a  wciecie: a 
+ *  ROTOR #2: a>d b>c c>a wciecie: d
+ *  INPUT: c
+ *  ROTOR#1: c -> a
+ *  ROTOR#2 a -> d
+ * 
+ * 	ROTOR #1: a>a b->b c->d
+ * 
+ * */
+
+class Enigma {
+	public:
+  	Enigma(std::string alphabet) {}
+  
+  	std::string encodeText(std::string text) {
+      for(character : splitText(text))
+        moveRotors()
+      	encodeCharacter(character)
+    }
+  
+  void setupRotors(list<Rotor> rotors);
+
+  private:
+  	std::string encodeCharacter(std::string character); //g³ówna implementacja algorytmu
+		void moveRotors() {
+      rotors[0].move();
+      for rotor in rotors[1:]
+      {
+        if rotor should move {
+          rotor.move()
+        }
+      }
+    }
+  	list<std::string> splitText(std::string text);
+  
+  	list<Rotor> rotors;	
+  	Reflector reflector;
+  	list<std::string> alphabet
+  
+};
+
+class EnigmaElement {
+  
+  
+};
+
+class Rotor : public EnigmaElement {
+  public:
+  	Rotor(std::string permutation);
+  	void move();  
+  	setInitialPosition(std::string letter);
+  	encode(std::string character) {return changedCharacter;}
+  
+  private:
+  	std::string[] permutations;
+  	int position;
+};
+
+class Reflector : EnigmaElement {
+  
+  
+};
+
+int main()
+{
+  // wczytujemy pierwszy input (definicje maszyny - rotorów, alfabetu, reflektora)
+  list<std::string> alphabet; // alfabet
+  list<Rotor> rotors; // np. 2 rotory na liœcie
+  list<Reflector> reflectors // lista reflektorów
+    
+  Enigma enigma(alphabet);
+  // wczytujemy liczbe zadan
+    for i in number_of_tasks 
+    {
+      // wczytanie tekstu do zakodowania
+      // wczytanie indeksów rotorów i reflektorów do wykorzystania
+      	enigma.setupRotors(rotors[0], rotors[1])
+        std::cout << enigma.encodeText(text);
+    }
+}
