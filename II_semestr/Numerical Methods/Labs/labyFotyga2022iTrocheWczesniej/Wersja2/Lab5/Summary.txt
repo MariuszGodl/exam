@@ -1,0 +1,3 @@
+We can see that secant method has higher differences in continous found value, but overall is almost five times faster.
+
+About the fzero function. When it comes to 6.0 root value, there is no problem at all. But calling it for 4.5 root value gives us some strange result. After inspecting the graph of tangent function, we see that bisection method, used in fzero, tends to treat infinity as a place of sign change. Therefore is sees it as a root place. It show us that, we should always be aware of method we are using and not depends soly on them, but also on our knowledge and intuition.

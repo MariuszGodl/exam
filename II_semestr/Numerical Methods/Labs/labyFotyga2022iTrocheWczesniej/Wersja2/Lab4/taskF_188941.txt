@@ -1,0 +1,2 @@
+We can see that the Gauss-Seidel method is twice as fast,
+with the Jacobi method needing two times more iterations than it.

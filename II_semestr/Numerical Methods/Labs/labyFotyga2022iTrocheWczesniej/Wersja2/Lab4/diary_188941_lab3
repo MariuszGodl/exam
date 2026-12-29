@@ -1,0 +1,11224 @@
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('save')" style="font-weight:bold">save</a>
+Variable 'A' not found.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 19)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',19,0)">line 19</a>)
+save taskB_188941 A B I M b
+} 
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('save')" style="font-weight:bold">save</a>
+Variable 'A' not found.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 20)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',20,0)">line 20</a>)
+save taskB_188941 A B I M b
+} 
+Lab4
+{Unrecognized function or variable 'M'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 27)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',27,0)">line 27</a>)
+r = M\b;
+} 
+Lab4
+Executing Jacobi method for N=500:
+{Unrecognized function or variable 'nres'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 89)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',89,0)">line 89</a>)
+    disp(nres(j)) % displays the current norm of 'res'
+} 
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('randi')" style="font-weight:bold">randi</a>
+First input must be a positive scalar integer value IMAX, or two integer values [IMIN IMAX] with IMIN less than or equal to IMAX.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generate_network', 'C:\Users\oskik\Desktop\MatLabs\generate_network.m', 7)" style="font-weight:bold">generate_network</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\generate_network.m',7,0)">line 7</a>)
+Edges = randi(N, 2, N * density) ;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [Edges] = generate_network(N, density);
+} 
+Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('randi')" style="font-weight:bold">randi</a>
+First input must be a positive scalar integer value IMAX, or two integer values [IMIN IMAX] with IMIN less than or equal to IMAX.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generate_network', 'C:\Users\oskik\Desktop\MatLabs\generate_network.m', 7)" style="font-weight:bold">generate_network</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\generate_network.m',7,0)">line 7</a>)
+Edges = randi(N, 2, N * density) ;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 45)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',45,0)">line 45</a>)
+    [Edges] = generate_network(N, density);
+
+Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('randi')" style="font-weight:bold">randi</a>
+First input must be a positive scalar integer value IMAX, or two integer values [IMIN IMAX] with IMIN less than or equal to IMAX.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generate_network', 'C:\Users\oskik\Desktop\MatLabs\generate_network.m', 7)" style="font-weight:bold">generate_network</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\generate_network.m',7,0)">line 7</a>)
+Edges = randi(N, 2, N * density) ;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 45)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',45,0)">line 45</a>)
+    [Edges] = generate_network(N, density);
+
+N
+
+N =
+
+         500        1000        3000        6000       12000
+
+density
+
+density =
+
+    10
+
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('mrdivide')" style="font-weight:bold"> / </a>
+Matrix dimensions must agree.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 6)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)">line 6</a>)
+b = ones(n,1) * (1 - d)/n;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [A, B, I, b, M] = descript_connections(Edges);
+} 
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+N
+
+N =
+
+         500        1000        3000        6000       12000
+
+i
+
+i =
+
+     1
+
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('mrdivide')" style="font-weight:bold"> / </a>
+Matrix dimensions must agree.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 6)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)">line 6</a>)
+b = ones(n,1) * (1 - d)/n;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [A, B, I, b, M] = descript_connections(Edges);
+} 
+opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)
+b
+{Unrecognized function or variable 'b'.
+} 
+descript_connections
+{Not enough input arguments.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 2)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',2,0)">line 2</a>)
+n = max(max(Edges));
+} 
+descript_connections
+{Not enough input arguments.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 2)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',2,0)">line 2</a>)
+n = max(max(Edges));
+} 
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('mrdivide')" style="font-weight:bold"> / </a>
+Matrix dimensions must agree.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 6)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)">line 6</a>)
+b = ones(n,1) * (1 - d)/n;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [A, B, I, b, M] = descript_connections(Edges);
+} 
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('mrdivide')" style="font-weight:bold"> / </a>
+Matrix dimensions must agree.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 6)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)">line 6</a>)
+b = ones(n,1) * (1 - d)/n;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [A, B, I, b, M] = descript_connections(Edges);
+} 
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('mrdivide')" style="font-weight:bold"> / </a>
+Matrix dimensions must agree.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('descript_connections', 'C:\Users\oskik\Desktop\MatLabs\descript_connections.m', 6)" style="font-weight:bold">descript_connections</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\descript_connections.m',6,0)">line 6</a>)
+b = ones(n,1) * (1 - d)/n;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 46)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',46,0)">line 46</a>)
+    [A, B, I, b, M] = descript_connections(Edges);
+} 
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+matlab.internal.language.introspective.errorDocCallback('mrdivide')
+Lab4
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('randi')" style="font-weight:bold">randi</a>
+First input must be a positive scalar integer value IMAX, or two integer values [IMIN IMAX] with IMIN less than or equal to IMAX.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generate_network', 'C:\Users\oskik\Desktop\MatLabs\generate_network.m', 7)" style="font-weight:bold">generate_network</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\generate_network.m',7,0)">line 7</a>)
+Edges = randi(N, 2, N * density) ;
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 45)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',45,0)">line 45</a>)
+    [Edges] = generate_network(N, density);
+} 
+Lab4
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 55)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',55,0)">line 55</a>)
+} 
+Lab4
+Executing Jacobi method for N=500:
+{Unrecognized function or variable 'nres'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 99)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',99,0)">line 99</a>)
+    disp(nres(j)) % displays the current norm of 'res'
+} 
+Lab4
+Executing Jacobi method for N=500:
+{Unrecognized function or variable 'nres'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 99)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',99,0)">line 99</a>)
+    disp(nres(j)) % displays the current norm of 'res'
+} 
+Executing Jacobi method for N=500:
+Undefined function 'nres' for input arguments of type 'double'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 99)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',99,0)">line 99</a>)
+    disp(nres(j)) % displays the current norm of 'res'
+
+[Warning: Exported image displays axes toolbar. To remove axes toolbar from image, export again.] 
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('LiveEditorEvaluationHelperE92749359', 'C:\Users\oskik\AppData\Local\Temp\Editor_ujiqz\LiveEditorEvaluationHelperE92749359.m', 49)" style="font-weight:bold">LiveEditorEvaluationHelperE92749359</a> (<a href="matlab: opentoline('C:\Users\oskik\AppData\Local\Temp\Editor_ujiqz\LiveEditorEvaluationHelperE92749359.m',49,0)">line 49</a>)
+} 
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('LiveEditorEvaluationHelperE92749359', 'C:\Users\oskik\AppData\Local\Temp\Editor_ujiqz\LiveEditorEvaluationHelperE92749359.m', 49)" style="font-weight:bold">LiveEditorEvaluationHelperE92749359</a> (<a href="matlab: opentoline('C:\Users\oskik\AppData\Local\Temp\Editor_ujiqz\LiveEditorEvaluationHelperE92749359.m',49,0)">line 49</a>)
+} 
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 48)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',48,0)">line 48</a>)
+} 
+Lab4
+Executing Jacobi method for N=500:
+    3.5787
+
+    2.6279
+
+    2.1836
+
+    1.8546
+
+    1.5757
+
+    1.3393
+
+    1.1384
+
+    0.9677
+
+    0.8225
+
+    0.6991
+
+    0.5943
+
+    0.5051
+
+    0.4294
+
+    0.3650
+
+    0.3102
+
+    0.2637
+
+    0.2241
+
+    0.1905
+
+    0.1619
+
+    0.1376
+
+    0.1170
+
+    0.0994
+
+    0.0845
+
+    0.0718
+
+    0.0611
+
+    0.0519
+
+    0.0441
+
+    0.0375
+
+    0.0319
+
+    0.0271
+
+    0.0230
+
+    0.0196
+
+    0.0166
+
+    0.0141
+
+    0.0120
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0053
+
+    0.0045
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0011
+
+   8.9276e-04
+
+   7.5885e-04
+
+   6.4502e-04
+
+   5.4827e-04
+
+   4.6603e-04
+
+   3.9612e-04
+
+   3.3670e-04
+
+   2.8620e-04
+
+   2.4327e-04
+
+   2.0678e-04
+
+   1.7576e-04
+
+   1.4940e-04
+
+   1.2699e-04
+
+   1.0794e-04
+
+   9.1749e-05
+
+   7.7986e-05
+
+   6.6288e-05
+
+   5.6345e-05
+
+   4.7893e-05
+
+   4.0709e-05
+
+   3.4603e-05
+
+   2.9412e-05
+
+   2.5001e-05
+
+   2.1251e-05
+
+   1.8063e-05
+
+   1.5354e-05
+
+   1.3050e-05
+
+   1.1093e-05
+
+   9.4290e-06
+
+   8.0146e-06
+
+   6.8124e-06
+
+   5.7906e-06
+
+   4.9220e-06
+
+   4.1837e-06
+
+   3.5561e-06
+
+   3.0227e-06
+
+   2.5693e-06
+
+   2.1839e-06
+
+   1.8563e-06
+
+   1.5779e-06
+
+   1.3412e-06
+
+   1.1400e-06
+
+   9.6901e-07
+
+   8.2366e-07
+
+   7.0011e-07
+
+   5.9509e-07
+
+   5.0583e-07
+
+   4.2996e-07
+
+   3.6546e-07
+
+   3.1064e-07
+
+   2.6405e-07
+
+   2.2444e-07
+
+   1.9077e-07
+
+   1.6216e-07
+
+   1.3783e-07
+
+   1.1716e-07
+
+   9.9585e-08
+
+   8.4647e-08
+
+   7.1950e-08
+
+   6.1158e-08
+
+   5.1984e-08
+
+   4.4186e-08
+
+   3.7558e-08
+
+   3.1925e-08
+
+   2.7136e-08
+
+   2.3066e-08
+
+   1.9606e-08
+
+   1.6665e-08
+
+   1.4165e-08
+
+   1.2040e-08
+
+   1.0234e-08
+
+   8.6992e-09
+
+   7.3943e-09
+
+   6.2852e-09
+
+   5.3424e-09
+
+   4.5410e-09
+
+   3.8599e-09
+
+   3.2809e-09
+
+   2.7888e-09
+
+   2.3704e-09
+
+   2.0149e-09
+
+   1.7126e-09
+
+   1.4557e-09
+
+   1.2374e-09
+
+   1.0518e-09
+
+   8.9401e-10
+
+   7.5991e-10
+
+   6.4592e-10
+
+   5.4903e-10
+
+   4.6668e-10
+
+   3.9668e-10
+
+   3.3718e-10
+
+   2.8660e-10
+
+   2.4361e-10
+
+   2.0707e-10
+
+   1.7601e-10
+
+   1.4961e-10
+
+   1.2717e-10
+
+   1.0809e-10
+
+   9.1877e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    4.9087
+
+    3.6982
+
+    3.0992
+
+    2.6300
+
+    2.2345
+
+    1.8994
+
+    1.6145
+
+    1.3723
+
+    1.1664
+
+    0.9915
+
+    0.8428
+
+    0.7163
+
+    0.6089
+
+    0.5176
+
+    0.4399
+
+    0.3739
+
+    0.3178
+
+    0.2702
+
+    0.2296
+
+    0.1952
+
+    0.1659
+
+    0.1410
+
+    0.1199
+
+    0.1019
+
+    0.0866
+
+    0.0736
+
+    0.0626
+
+    0.0532
+
+    0.0452
+
+    0.0384
+
+    0.0327
+
+    0.0278
+
+    0.0236
+
+    0.0201
+
+    0.0171
+
+    0.0145
+
+    0.0123
+
+    0.0105
+
+    0.0089
+
+    0.0076
+
+    0.0064
+
+    0.0055
+
+    0.0046
+
+    0.0039
+
+    0.0034
+
+    0.0029
+
+    0.0024
+
+    0.0021
+
+    0.0018
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.1474e-04
+
+   7.7753e-04
+
+   6.6090e-04
+
+   5.6176e-04
+
+   4.7750e-04
+
+   4.0587e-04
+
+   3.4499e-04
+
+   2.9324e-04
+
+   2.4926e-04
+
+   2.1187e-04
+
+   1.8009e-04
+
+   1.5307e-04
+
+   1.3011e-04
+
+   1.1060e-04
+
+   9.4007e-05
+
+   7.9906e-05
+
+   6.7920e-05
+
+   5.7732e-05
+
+   4.9072e-05
+
+   4.1711e-05
+
+   3.5455e-05
+
+   3.0137e-05
+
+   2.5616e-05
+
+   2.1774e-05
+
+   1.8508e-05
+
+   1.5731e-05
+
+   1.3372e-05
+
+   1.1366e-05
+
+   9.6611e-06
+
+   8.2119e-06
+
+   6.9801e-06
+
+   5.9331e-06
+
+   5.0431e-06
+
+   4.2867e-06
+
+   3.6437e-06
+
+   3.0971e-06
+
+   2.6326e-06
+
+   2.2377e-06
+
+   1.9020e-06
+
+   1.6167e-06
+
+   1.3742e-06
+
+   1.1681e-06
+
+   9.9287e-07
+
+   8.4394e-07
+
+   7.1735e-07
+
+   6.0974e-07
+
+   5.1828e-07
+
+   4.4054e-07
+
+   3.7446e-07
+
+   3.1829e-07
+
+   2.7055e-07
+
+   2.2996e-07
+
+   1.9547e-07
+
+   1.6615e-07
+
+   1.4123e-07
+
+   1.2004e-07
+
+   1.0204e-07
+
+   8.6731e-08
+
+   7.3721e-08
+
+   6.2663e-08
+
+   5.3264e-08
+
+   4.5274e-08
+
+   3.8483e-08
+
+   3.2711e-08
+
+   2.7804e-08
+
+   2.3633e-08
+
+   2.0088e-08
+
+   1.7075e-08
+
+   1.4514e-08
+
+   1.2337e-08
+
+   1.0486e-08
+
+   8.9133e-09
+
+   7.5763e-09
+
+   6.4399e-09
+
+   5.4739e-09
+
+   4.6528e-09
+
+   3.9549e-09
+
+   3.3617e-09
+
+   2.8574e-09
+
+   2.4288e-09
+
+   2.0645e-09
+
+   1.7548e-09
+
+   1.4916e-09
+
+   1.2678e-09
+
+   1.0777e-09
+
+   9.1602e-10
+
+   7.7862e-10
+
+   6.6182e-10
+
+   5.6255e-10
+
+   4.7817e-10
+
+   4.0644e-10
+
+   3.4548e-10
+
+   2.9365e-10
+
+   2.4961e-10
+
+   2.1217e-10
+
+   1.8034e-10
+
+   1.5329e-10
+
+   1.3030e-10
+
+   1.1075e-10
+
+   9.4139e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.6316
+
+    6.4347
+
+    5.3722
+
+    4.5558
+
+    3.8706
+
+    3.2901
+
+    2.7966
+
+    2.3771
+
+    2.0205
+
+    1.7175
+
+    1.4598
+
+    1.2409
+
+    1.0547
+
+    0.8965
+
+    0.7620
+
+    0.6477
+
+    0.5506
+
+    0.4680
+
+    0.3978
+
+    0.3381
+
+    0.2874
+
+    0.2443
+
+    0.2077
+
+    0.1765
+
+    0.1500
+
+    0.1275
+
+    0.1084
+
+    0.0921
+
+    0.0783
+
+    0.0666
+
+    0.0566
+
+    0.0481
+
+    0.0409
+
+    0.0347
+
+    0.0295
+
+    0.0251
+
+    0.0213
+
+    0.0181
+
+    0.0154
+
+    0.0131
+
+    0.0111
+
+    0.0095
+
+    0.0080
+
+    0.0068
+
+    0.0058
+
+    0.0049
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0013
+
+    0.0011
+
+   9.7310e-04
+
+   8.2714e-04
+
+   7.0307e-04
+
+   5.9761e-04
+
+   5.0797e-04
+
+   4.3177e-04
+
+   3.6701e-04
+
+   3.1195e-04
+
+   2.6516e-04
+
+   2.2539e-04
+
+   1.9158e-04
+
+   1.6284e-04
+
+   1.3842e-04
+
+   1.1765e-04
+
+   1.0001e-04
+
+   8.5005e-05
+
+   7.2254e-05
+
+   6.1416e-05
+
+   5.2203e-05
+
+   4.4373e-05
+
+   3.7717e-05
+
+   3.2059e-05
+
+   2.7251e-05
+
+   2.3163e-05
+
+   1.9689e-05
+
+   1.6735e-05
+
+   1.4225e-05
+
+   1.2091e-05
+
+   1.0278e-05
+
+   8.7359e-06
+
+   7.4255e-06
+
+   6.3117e-06
+
+   5.3649e-06
+
+   4.5602e-06
+
+   3.8762e-06
+
+   3.2947e-06
+
+   2.8005e-06
+
+   2.3804e-06
+
+   2.0234e-06
+
+   1.7199e-06
+
+   1.4619e-06
+
+   1.2426e-06
+
+   1.0562e-06
+
+   8.9779e-07
+
+   7.6312e-07
+
+   6.4865e-07
+
+   5.5135e-07
+
+   4.6865e-07
+
+   3.9835e-07
+
+   3.3860e-07
+
+   2.8781e-07
+
+   2.4464e-07
+
+   2.0794e-07
+
+   1.7675e-07
+
+   1.5024e-07
+
+   1.2770e-07
+
+   1.0855e-07
+
+   9.2265e-08
+
+   7.8425e-08
+
+   6.6662e-08
+
+   5.6662e-08
+
+   4.8163e-08
+
+   4.0939e-08
+
+   3.4798e-08
+
+   2.9578e-08
+
+   2.5141e-08
+
+   2.1370e-08
+
+   1.8165e-08
+
+   1.5440e-08
+
+   1.3124e-08
+
+   1.1155e-08
+
+   9.4821e-09
+
+   8.0597e-09
+
+   6.8508e-09
+
+   5.8232e-09
+
+   4.9497e-09
+
+   4.2072e-09
+
+   3.5762e-09
+
+   3.0397e-09
+
+   2.5838e-09
+
+   2.1962e-09
+
+   1.8668e-09
+
+   1.5868e-09
+
+   1.3487e-09
+
+   1.1464e-09
+
+   9.7447e-10
+
+   8.2830e-10
+
+   7.0405e-10
+
+   5.9845e-10
+
+   5.0868e-10
+
+   4.3238e-10
+
+   3.6752e-10
+
+   3.1239e-10
+
+   2.6553e-10
+
+   2.2570e-10
+
+   1.9185e-10
+
+   1.6307e-10
+
+   1.3861e-10
+
+   1.1782e-10
+
+   1.0015e-10
+
+   8.5124e-11
+
+Number of iterations for N=3000: 156
+Executing Jacobi method for N=6000:
+   12.1800
+
+    9.0810
+
+    7.5865
+
+    6.4395
+
+    5.4725
+
+    4.6512
+
+    3.9534
+
+    3.3604
+
+    2.8564
+
+    2.4279
+
+    2.0637
+
+    1.7542
+
+    1.4910
+
+    1.2674
+
+    1.0773
+
+    0.9157
+
+    0.7783
+
+    0.6616
+
+    0.5623
+
+    0.4780
+
+    0.4063
+
+    0.3453
+
+    0.2935
+
+    0.2495
+
+    0.2121
+
+    0.1803
+
+    0.1532
+
+    0.1302
+
+    0.1107
+
+    0.0941
+
+    0.0800
+
+    0.0680
+
+    0.0578
+
+    0.0491
+
+    0.0418
+
+    0.0355
+
+    0.0302
+
+    0.0256
+
+    0.0218
+
+    0.0185
+
+    0.0157
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0050
+
+    0.0043
+
+    0.0036
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9389e-04
+
+   8.4481e-04
+
+   7.1809e-04
+
+   6.1037e-04
+
+   5.1882e-04
+
+   4.4100e-04
+
+   3.7485e-04
+
+   3.1862e-04
+
+   2.7083e-04
+
+   2.3020e-04
+
+   1.9567e-04
+
+   1.6632e-04
+
+   1.4137e-04
+
+   1.2017e-04
+
+   1.0214e-04
+
+   8.6821e-05
+
+   7.3798e-05
+
+   6.2728e-05
+
+   5.3319e-05
+
+   4.5321e-05
+
+   3.8523e-05
+
+   3.2744e-05
+
+   2.7833e-05
+
+   2.3658e-05
+
+   2.0109e-05
+
+   1.7093e-05
+
+   1.4529e-05
+
+   1.2350e-05
+
+   1.0497e-05
+
+   8.9225e-06
+
+   7.5842e-06
+
+   6.4465e-06
+
+   5.4796e-06
+
+   4.6576e-06
+
+   3.9590e-06
+
+   3.3651e-06
+
+   2.8604e-06
+
+   2.4313e-06
+
+   2.0666e-06
+
+   1.7566e-06
+
+   1.4931e-06
+
+   1.2692e-06
+
+   1.0788e-06
+
+   9.1697e-07
+
+   7.7942e-07
+
+   6.6251e-07
+
+   5.6313e-07
+
+   4.7866e-07
+
+   4.0686e-07
+
+   3.4583e-07
+
+   2.9396e-07
+
+   2.4986e-07
+
+   2.1239e-07
+
+   1.8053e-07
+
+   1.5345e-07
+
+   1.3043e-07
+
+   1.1087e-07
+
+   9.4236e-08
+
+   8.0101e-08
+
+   6.8086e-08
+
+   5.7873e-08
+
+   4.9192e-08
+
+   4.1813e-08
+
+   3.5541e-08
+
+   3.0210e-08
+
+   2.5679e-08
+
+   2.1827e-08
+
+   1.8553e-08
+
+   1.5770e-08
+
+   1.3404e-08
+
+   1.1394e-08
+
+   9.6846e-09
+
+   8.2319e-09
+
+   6.9972e-09
+
+   5.9476e-09
+
+   5.0554e-09
+
+   4.2971e-09
+
+   3.6526e-09
+
+   3.1047e-09
+
+   2.6390e-09
+
+   2.2431e-09
+
+   1.9067e-09
+
+   1.6207e-09
+
+   1.3776e-09
+
+   1.1709e-09
+
+   9.9529e-10
+
+   8.4599e-10
+
+   7.1910e-10
+
+   6.1123e-10
+
+   5.1955e-10
+
+   4.4161e-10
+
+   3.7537e-10
+
+   3.1907e-10
+
+   2.7121e-10
+
+   2.3053e-10
+
+   1.9595e-10
+
+   1.6655e-10
+
+   1.4157e-10
+
+   1.2034e-10
+
+   1.0229e-10
+
+   8.6943e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2702
+
+   12.8457
+
+   10.7269
+
+    9.1011
+
+    7.7361
+
+    6.5756
+
+    5.5892
+
+    4.7508
+
+    4.0382
+
+    3.4325
+
+    2.9176
+
+    2.4800
+
+    2.1080
+
+    1.7918
+
+    1.5230
+
+    1.2946
+
+    1.1004
+
+    0.9353
+
+    0.7950
+
+    0.6758
+
+    0.5744
+
+    0.4882
+
+    0.4150
+
+    0.3528
+
+    0.2998
+
+    0.2549
+
+    0.2166
+
+    0.1841
+
+    0.1565
+
+    0.1330
+
+    0.1131
+
+    0.0961
+
+    0.0817
+
+    0.0694
+
+    0.0590
+
+    0.0502
+
+    0.0426
+
+    0.0363
+
+    0.0308
+
+    0.0262
+
+    0.0223
+
+    0.0189
+
+    0.0161
+
+    0.0137
+
+    0.0116
+
+    0.0099
+
+    0.0084
+
+    0.0071
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0019
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6292e-04
+
+   7.3348e-04
+
+   6.2346e-04
+
+   5.2994e-04
+
+   4.5045e-04
+
+   3.8288e-04
+
+   3.2545e-04
+
+   2.7663e-04
+
+   2.3514e-04
+
+   1.9987e-04
+
+   1.6989e-04
+
+   1.4440e-04
+
+   1.2274e-04
+
+   1.0433e-04
+
+   8.8682e-05
+
+   7.5380e-05
+
+   6.4073e-05
+
+   5.4462e-05
+
+   4.6293e-05
+
+   3.9349e-05
+
+   3.3446e-05
+
+   2.8429e-05
+
+   2.4165e-05
+
+   2.0540e-05
+
+   1.7459e-05
+
+   1.4840e-05
+
+   1.2614e-05
+
+   1.0722e-05
+
+   9.1138e-06
+
+   7.7468e-06
+
+   6.5847e-06
+
+   5.5970e-06
+
+   4.7575e-06
+
+   4.0439e-06
+
+   3.4373e-06
+
+   2.9217e-06
+
+   2.4834e-06
+
+   2.1109e-06
+
+   1.7943e-06
+
+   1.5251e-06
+
+   1.2964e-06
+
+   1.1019e-06
+
+   9.3663e-07
+
+   7.9613e-07
+
+   6.7671e-07
+
+   5.7521e-07
+
+   4.8892e-07
+
+   4.1559e-07
+
+   3.5325e-07
+
+   3.0026e-07
+
+   2.5522e-07
+
+   2.1694e-07
+
+   1.8440e-07
+
+   1.5674e-07
+
+   1.3323e-07
+
+   1.1324e-07
+
+   9.6257e-08
+
+   8.1818e-08
+
+   6.9545e-08
+
+   5.9114e-08
+
+   5.0247e-08
+
+   4.2710e-08
+
+   3.6303e-08
+
+   3.0858e-08
+
+   2.6229e-08
+
+   2.2295e-08
+
+   1.8950e-08
+
+   1.6108e-08
+
+   1.3692e-08
+
+   1.1638e-08
+
+   9.8923e-09
+
+   8.4084e-09
+
+   7.1472e-09
+
+   6.0751e-09
+
+   5.1638e-09
+
+   4.3893e-09
+
+   3.7309e-09
+
+   3.1712e-09
+
+   2.6956e-09
+
+   2.2912e-09
+
+   1.9475e-09
+
+   1.6554e-09
+
+   1.4071e-09
+
+   1.1960e-09
+
+   1.0166e-09
+
+   8.6413e-10
+
+   7.3451e-10
+
+   6.2434e-10
+
+   5.3068e-10
+
+   4.5108e-10
+
+   3.8342e-10
+
+   3.2591e-10
+
+   2.7702e-10
+
+   2.3547e-10
+
+   2.0015e-10
+
+   1.7013e-10
+
+   1.4461e-10
+
+   1.2292e-10
+
+   1.0448e-10
+
+   8.8807e-11
+
+Number of iterations for N=12000: 160
+Executing Jacobi method for N=500:
+    3.5622
+
+    2.6380
+
+    2.1972
+
+    1.8592
+
+    1.5795
+
+    1.3426
+
+    1.1411
+
+    0.9700
+
+    0.8245
+
+    0.7008
+
+    0.5957
+
+    0.5063
+
+    0.4304
+
+    0.3658
+
+    0.3110
+
+    0.2643
+
+    0.2247
+
+    0.1910
+
+    0.1623
+
+    0.1380
+
+    0.1173
+
+    0.0997
+
+    0.0847
+
+    0.0720
+
+    0.0612
+
+    0.0520
+
+    0.0442
+
+    0.0376
+
+    0.0320
+
+    0.0272
+
+    0.0231
+
+    0.0196
+
+    0.0167
+
+    0.0142
+
+    0.0121
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0053
+
+    0.0045
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0011
+
+   8.9493e-04
+
+   7.6069e-04
+
+   6.4659e-04
+
+   5.4960e-04
+
+   4.6716e-04
+
+   3.9708e-04
+
+   3.3752e-04
+
+   2.8689e-04
+
+   2.4386e-04
+
+   2.0728e-04
+
+   1.7619e-04
+
+   1.4976e-04
+
+   1.2730e-04
+
+   1.0820e-04
+
+   9.1972e-05
+
+   7.8176e-05
+
+   6.6449e-05
+
+   5.6482e-05
+
+   4.8010e-05
+
+   4.0808e-05
+
+   3.4687e-05
+
+   2.9484e-05
+
+   2.5061e-05
+
+   2.1302e-05
+
+   1.8107e-05
+
+   1.5391e-05
+
+   1.3082e-05
+
+   1.1120e-05
+
+   9.4519e-06
+
+   8.0341e-06
+
+   6.8290e-06
+
+   5.8046e-06
+
+   4.9339e-06
+
+   4.1939e-06
+
+   3.5648e-06
+
+   3.0301e-06
+
+   2.5755e-06
+
+   2.1892e-06
+
+   1.8608e-06
+
+   1.5817e-06
+
+   1.3445e-06
+
+   1.1428e-06
+
+   9.7137e-07
+
+   8.2566e-07
+
+   7.0181e-07
+
+   5.9654e-07
+
+   5.0706e-07
+
+   4.3100e-07
+
+   3.6635e-07
+
+   3.1140e-07
+
+   2.6469e-07
+
+   2.2499e-07
+
+   1.9124e-07
+
+   1.6255e-07
+
+   1.3817e-07
+
+   1.1744e-07
+
+   9.9827e-08
+
+   8.4853e-08
+
+   7.2125e-08
+
+   6.1306e-08
+
+   5.2110e-08
+
+   4.4294e-08
+
+   3.7650e-08
+
+   3.2002e-08
+
+   2.7202e-08
+
+   2.3122e-08
+
+   1.9653e-08
+
+   1.6705e-08
+
+   1.4200e-08
+
+   1.2070e-08
+
+   1.0259e-08
+
+   8.7203e-09
+
+   7.4123e-09
+
+   6.3004e-09
+
+   5.3554e-09
+
+   4.5521e-09
+
+   3.8693e-09
+
+   3.2889e-09
+
+   2.7955e-09
+
+   2.3762e-09
+
+   2.0198e-09
+
+   1.7168e-09
+
+   1.4593e-09
+
+   1.2404e-09
+
+   1.0543e-09
+
+   8.9618e-10
+
+   7.6176e-10
+
+   6.4749e-10
+
+   5.5037e-10
+
+   4.6781e-10
+
+   3.9764e-10
+
+   3.3800e-10
+
+   2.8730e-10
+
+   2.4420e-10
+
+   2.0757e-10
+
+   1.7644e-10
+
+   1.4997e-10
+
+   1.2747e-10
+
+   1.0835e-10
+
+   9.2101e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    4.8420
+
+    3.6846
+
+    3.0786
+
+    2.6139
+
+    2.2221
+
+    1.8890
+
+    1.6056
+
+    1.3648
+
+    1.1601
+
+    0.9860
+
+    0.8381
+
+    0.7124
+
+    0.6056
+
+    0.5147
+
+    0.4375
+
+    0.3719
+
+    0.3161
+
+    0.2687
+
+    0.2284
+
+    0.1941
+
+    0.1650
+
+    0.1403
+
+    0.1192
+
+    0.1013
+
+    0.0861
+
+    0.0732
+
+    0.0622
+
+    0.0529
+
+    0.0450
+
+    0.0382
+
+    0.0325
+
+    0.0276
+
+    0.0235
+
+    0.0200
+
+    0.0170
+
+    0.0144
+
+    0.0123
+
+    0.0104
+
+    0.0089
+
+    0.0075
+
+    0.0064
+
+    0.0054
+
+    0.0046
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0021
+
+    0.0017
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.0973e-04
+
+   7.7327e-04
+
+   6.5728e-04
+
+   5.5869e-04
+
+   4.7488e-04
+
+   4.0365e-04
+
+   3.4310e-04
+
+   2.9164e-04
+
+   2.4789e-04
+
+   2.1071e-04
+
+   1.7910e-04
+
+   1.5224e-04
+
+   1.2940e-04
+
+   1.0999e-04
+
+   9.3493e-05
+
+   7.9469e-05
+
+   6.7548e-05
+
+   5.7416e-05
+
+   4.8804e-05
+
+   4.1483e-05
+
+   3.5261e-05
+
+   2.9972e-05
+
+   2.5476e-05
+
+   2.1654e-05
+
+   1.8406e-05
+
+   1.5645e-05
+
+   1.3299e-05
+
+   1.1304e-05
+
+   9.6082e-06
+
+   8.1670e-06
+
+   6.9419e-06
+
+   5.9006e-06
+
+   5.0155e-06
+
+   4.2632e-06
+
+   3.6237e-06
+
+   3.0802e-06
+
+   2.6181e-06
+
+   2.2254e-06
+
+   1.8916e-06
+
+   1.6079e-06
+
+   1.3667e-06
+
+   1.1617e-06
+
+   9.8743e-07
+
+   8.3932e-07
+
+   7.1342e-07
+
+   6.0641e-07
+
+   5.1545e-07
+
+   4.3813e-07
+
+   3.7241e-07
+
+   3.1655e-07
+
+   2.6907e-07
+
+   2.2871e-07
+
+   1.9440e-07
+
+   1.6524e-07
+
+   1.4045e-07
+
+   1.1939e-07
+
+   1.0148e-07
+
+   8.6256e-08
+
+   7.3318e-08
+
+   6.2320e-08
+
+   5.2972e-08
+
+   4.5026e-08
+
+   3.8272e-08
+
+   3.2532e-08
+
+   2.7652e-08
+
+   2.3504e-08
+
+   1.9978e-08
+
+   1.6982e-08
+
+   1.4434e-08
+
+   1.2269e-08
+
+   1.0429e-08
+
+   8.8645e-09
+
+   7.5349e-09
+
+   6.4046e-09
+
+   5.4439e-09
+
+   4.6273e-09
+
+   3.9332e-09
+
+   3.3433e-09
+
+   2.8418e-09
+
+   2.4155e-09
+
+   2.0532e-09
+
+   1.7452e-09
+
+   1.4834e-09
+
+   1.2609e-09
+
+   1.0718e-09
+
+   9.1101e-10
+
+   7.7435e-10
+
+   6.5820e-10
+
+   5.5947e-10
+
+   4.7555e-10
+
+   4.0422e-10
+
+   3.4359e-10
+
+   2.9205e-10
+
+   2.4824e-10
+
+   2.1100e-10
+
+   1.7935e-10
+
+   1.5245e-10
+
+   1.2958e-10
+
+   1.1015e-10
+
+   9.3624e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.6545
+
+    6.4496
+
+    5.3762
+
+    4.5615
+
+    3.8775
+
+    3.2953
+
+    2.8010
+
+    2.3808
+
+    2.0237
+
+    1.7201
+
+    1.4621
+
+    1.2428
+
+    1.0564
+
+    0.8979
+
+    0.7632
+
+    0.6487
+
+    0.5514
+
+    0.4687
+
+    0.3984
+
+    0.3386
+
+    0.2879
+
+    0.2447
+
+    0.2080
+
+    0.1768
+
+    0.1503
+
+    0.1277
+
+    0.1086
+
+    0.0923
+
+    0.0784
+
+    0.0667
+
+    0.0567
+
+    0.0482
+
+    0.0409
+
+    0.0348
+
+    0.0296
+
+    0.0251
+
+    0.0214
+
+    0.0182
+
+    0.0154
+
+    0.0131
+
+    0.0112
+
+    0.0095
+
+    0.0081
+
+    0.0069
+
+    0.0058
+
+    0.0050
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0013
+
+    0.0011
+
+   9.7461e-04
+
+   8.2842e-04
+
+   7.0416e-04
+
+   5.9853e-04
+
+   5.0875e-04
+
+   4.3244e-04
+
+   3.6757e-04
+
+   3.1244e-04
+
+   2.6557e-04
+
+   2.2574e-04
+
+   1.9188e-04
+
+   1.6309e-04
+
+   1.3863e-04
+
+   1.1784e-04
+
+   1.0016e-04
+
+   8.5136e-05
+
+   7.2366e-05
+
+   6.1511e-05
+
+   5.2284e-05
+
+   4.4442e-05
+
+   3.7775e-05
+
+   3.2109e-05
+
+   2.7293e-05
+
+   2.3199e-05
+
+   1.9719e-05
+
+   1.6761e-05
+
+   1.4247e-05
+
+   1.2110e-05
+
+   1.0293e-05
+
+   8.7494e-06
+
+   7.4370e-06
+
+   6.3215e-06
+
+   5.3732e-06
+
+   4.5673e-06
+
+   3.8822e-06
+
+   3.2998e-06
+
+   2.8049e-06
+
+   2.3841e-06
+
+   2.0265e-06
+
+   1.7225e-06
+
+   1.4642e-06
+
+   1.2445e-06
+
+   1.0579e-06
+
+   8.9918e-07
+
+   7.6430e-07
+
+   6.4965e-07
+
+   5.5221e-07
+
+   4.6938e-07
+
+   3.9897e-07
+
+   3.3912e-07
+
+   2.8826e-07
+
+   2.4502e-07
+
+   2.0826e-07
+
+   1.7702e-07
+
+   1.5047e-07
+
+   1.2790e-07
+
+   1.0872e-07
+
+   9.2408e-08
+
+   7.8547e-08
+
+   6.6765e-08
+
+   5.6750e-08
+
+   4.8238e-08
+
+   4.1002e-08
+
+   3.4852e-08
+
+   2.9624e-08
+
+   2.5180e-08
+
+   2.1403e-08
+
+   1.8193e-08
+
+   1.5464e-08
+
+   1.3144e-08
+
+   1.1173e-08
+
+   9.4967e-09
+
+   8.0722e-09
+
+   6.8614e-09
+
+   5.8322e-09
+
+   4.9574e-09
+
+   4.2138e-09
+
+   3.5817e-09
+
+   3.0444e-09
+
+   2.5878e-09
+
+   2.1996e-09
+
+   1.8697e-09
+
+   1.5892e-09
+
+   1.3508e-09
+
+   1.1482e-09
+
+   9.7598e-10
+
+   8.2958e-10
+
+   7.0514e-10
+
+   5.9937e-10
+
+   5.0947e-10
+
+   4.3305e-10
+
+   3.6809e-10
+
+   3.1288e-10
+
+   2.6594e-10
+
+   2.2605e-10
+
+   1.9214e-10
+
+   1.6332e-10
+
+   1.3882e-10
+
+   1.1800e-10
+
+   1.0030e-10
+
+   8.5256e-11
+
+Number of iterations for N=3000: 156
+Executing Jacobi method for N=6000:
+   12.1716
+
+    9.0962
+
+    7.5954
+
+    6.4425
+
+    5.4745
+
+    4.6533
+
+    3.9553
+
+    3.3620
+
+    2.8577
+
+    2.4290
+
+    2.0647
+
+    1.7550
+
+    1.4917
+
+    1.2680
+
+    1.0778
+
+    0.9161
+
+    0.7787
+
+    0.6619
+
+    0.5626
+
+    0.4782
+
+    0.4065
+
+    0.3455
+
+    0.2937
+
+    0.2496
+
+    0.2122
+
+    0.1804
+
+    0.1533
+
+    0.1303
+
+    0.1108
+
+    0.0941
+
+    0.0800
+
+    0.0680
+
+    0.0578
+
+    0.0491
+
+    0.0418
+
+    0.0355
+
+    0.0302
+
+    0.0257
+
+    0.0218
+
+    0.0185
+
+    0.0158
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0051
+
+    0.0043
+
+    0.0036
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9436e-04
+
+   8.4520e-04
+
+   7.1842e-04
+
+   6.1066e-04
+
+   5.1906e-04
+
+   4.4120e-04
+
+   3.7502e-04
+
+   3.1877e-04
+
+   2.7095e-04
+
+   2.3031e-04
+
+   1.9576e-04
+
+   1.6640e-04
+
+   1.4144e-04
+
+   1.2022e-04
+
+   1.0219e-04
+
+   8.6861e-05
+
+   7.3832e-05
+
+   6.2757e-05
+
+   5.3344e-05
+
+   4.5342e-05
+
+   3.8541e-05
+
+   3.2760e-05
+
+   2.7846e-05
+
+   2.3669e-05
+
+   2.0119e-05
+
+   1.7101e-05
+
+   1.4536e-05
+
+   1.2355e-05
+
+   1.0502e-05
+
+   8.9267e-06
+
+   7.5877e-06
+
+   6.4495e-06
+
+   5.4821e-06
+
+   4.6598e-06
+
+   3.9608e-06
+
+   3.3667e-06
+
+   2.8617e-06
+
+   2.4324e-06
+
+   2.0676e-06
+
+   1.7574e-06
+
+   1.4938e-06
+
+   1.2697e-06
+
+   1.0793e-06
+
+   9.1739e-07
+
+   7.7978e-07
+
+   6.6282e-07
+
+   5.6339e-07
+
+   4.7888e-07
+
+   4.0705e-07
+
+   3.4599e-07
+
+   2.9410e-07
+
+   2.4998e-07
+
+   2.1248e-07
+
+   1.8061e-07
+
+   1.5352e-07
+
+   1.3049e-07
+
+   1.1092e-07
+
+   9.4280e-08
+
+   8.0138e-08
+
+   6.8117e-08
+
+   5.7900e-08
+
+   4.9215e-08
+
+   4.1833e-08
+
+   3.5558e-08
+
+   3.0224e-08
+
+   2.5690e-08
+
+   2.1837e-08
+
+   1.8561e-08
+
+   1.5777e-08
+
+   1.3411e-08
+
+   1.1399e-08
+
+   9.6891e-09
+
+   8.2358e-09
+
+   7.0004e-09
+
+   5.9503e-09
+
+   5.0578e-09
+
+   4.2991e-09
+
+   3.6543e-09
+
+   3.1061e-09
+
+   2.6402e-09
+
+   2.2442e-09
+
+   1.9075e-09
+
+   1.6214e-09
+
+   1.3782e-09
+
+   1.1715e-09
+
+   9.9575e-10
+
+   8.4639e-10
+
+   7.1943e-10
+
+   6.1151e-10
+
+   5.1979e-10
+
+   4.4182e-10
+
+   3.7555e-10
+
+   3.1921e-10
+
+   2.7133e-10
+
+   2.3063e-10
+
+   1.9604e-10
+
+   1.6663e-10
+
+   1.4164e-10
+
+   1.2039e-10
+
+   1.0233e-10
+
+   8.6983e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2402
+
+   12.8510
+
+   10.7424
+
+    9.1135
+
+    7.7450
+
+    6.5833
+
+    5.5959
+
+    4.7565
+
+    4.0430
+
+    3.4366
+
+    2.9211
+
+    2.4829
+
+    2.1105
+
+    1.7939
+
+    1.5248
+
+    1.2961
+
+    1.1017
+
+    0.9364
+
+    0.7960
+
+    0.6766
+
+    0.5751
+
+    0.4888
+
+    0.4155
+
+    0.3532
+
+    0.3002
+
+    0.2552
+
+    0.2169
+
+    0.1844
+
+    0.1567
+
+    0.1332
+
+    0.1132
+
+    0.0962
+
+    0.0818
+
+    0.0695
+
+    0.0591
+
+    0.0502
+
+    0.0427
+
+    0.0363
+
+    0.0309
+
+    0.0262
+
+    0.0223
+
+    0.0189
+
+    0.0161
+
+    0.0137
+
+    0.0116
+
+    0.0099
+
+    0.0084
+
+    0.0071
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0019
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6395e-04
+
+   7.3436e-04
+
+   6.2420e-04
+
+   5.3057e-04
+
+   4.5099e-04
+
+   3.8334e-04
+
+   3.2584e-04
+
+   2.7696e-04
+
+   2.3542e-04
+
+   2.0011e-04
+
+   1.7009e-04
+
+   1.4458e-04
+
+   1.2289e-04
+
+   1.0446e-04
+
+   8.8788e-05
+
+   7.5470e-05
+
+   6.4149e-05
+
+   5.4527e-05
+
+   4.6348e-05
+
+   3.9396e-05
+
+   3.3486e-05
+
+   2.8463e-05
+
+   2.4194e-05
+
+   2.0565e-05
+
+   1.7480e-05
+
+   1.4858e-05
+
+   1.2629e-05
+
+   1.0735e-05
+
+   9.1247e-06
+
+   7.7560e-06
+
+   6.5926e-06
+
+   5.6037e-06
+
+   4.7631e-06
+
+   4.0487e-06
+
+   3.4414e-06
+
+   2.9252e-06
+
+   2.4864e-06
+
+   2.1134e-06
+
+   1.7964e-06
+
+   1.5270e-06
+
+   1.2979e-06
+
+   1.1032e-06
+
+   9.3774e-07
+
+   7.9708e-07
+
+   6.7752e-07
+
+   5.7589e-07
+
+   4.8951e-07
+
+   4.1608e-07
+
+   3.5367e-07
+
+   3.0062e-07
+
+   2.5553e-07
+
+   2.1720e-07
+
+   1.8462e-07
+
+   1.5692e-07
+
+   1.3339e-07
+
+   1.1338e-07
+
+   9.6371e-08
+
+   8.1916e-08
+
+   6.9628e-08
+
+   5.9184e-08
+
+   5.0306e-08
+
+   4.2760e-08
+
+   3.6346e-08
+
+   3.0894e-08
+
+   2.6260e-08
+
+   2.2321e-08
+
+   1.8973e-08
+
+   1.6127e-08
+
+   1.3708e-08
+
+   1.1652e-08
+
+   9.9041e-09
+
+   8.4184e-09
+
+   7.1557e-09
+
+   6.0823e-09
+
+   5.1700e-09
+
+   4.3945e-09
+
+   3.7353e-09
+
+   3.1750e-09
+
+   2.6988e-09
+
+   2.2939e-09
+
+   1.9499e-09
+
+   1.6574e-09
+
+   1.4088e-09
+
+   1.1975e-09
+
+   1.0178e-09
+
+   8.6516e-10
+
+   7.3539e-10
+
+   6.2508e-10
+
+   5.3132e-10
+
+   4.5162e-10
+
+   3.8388e-10
+
+   3.2630e-10
+
+   2.7735e-10
+
+   2.3575e-10
+
+   2.0039e-10
+
+   1.7033e-10
+
+   1.4478e-10
+
+   1.2306e-10
+
+   1.0460e-10
+
+   8.8912e-11
+
+Number of iterations for N=12000: 160
+Executing Jacobi method for N=500:
+    3.5145
+
+    2.6386
+
+    2.1845
+
+    1.8551
+
+    1.5779
+
+    1.3413
+
+    1.1401
+
+    0.9691
+
+    0.8237
+
+    0.7002
+
+    0.5951
+
+    0.5059
+
+    0.4300
+
+    0.3655
+
+    0.3107
+
+    0.2641
+
+    0.2245
+
+    0.1908
+
+    0.1622
+
+    0.1378
+
+    0.1172
+
+    0.0996
+
+    0.0847
+
+    0.0720
+
+    0.0612
+
+    0.0520
+
+    0.0442
+
+    0.0376
+
+    0.0319
+
+    0.0271
+
+    0.0231
+
+    0.0196
+
+    0.0167
+
+    0.0142
+
+    0.0120
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0053
+
+    0.0045
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0011
+
+   8.9407e-04
+
+   7.5996e-04
+
+   6.4597e-04
+
+   5.4907e-04
+
+   4.6671e-04
+
+   3.9670e-04
+
+   3.3720e-04
+
+   2.8662e-04
+
+   2.4363e-04
+
+   2.0708e-04
+
+   1.7602e-04
+
+   1.4962e-04
+
+   1.2717e-04
+
+   1.0810e-04
+
+   9.1883e-05
+
+   7.8101e-05
+
+   6.6386e-05
+
+   5.6428e-05
+
+   4.7964e-05
+
+   4.0769e-05
+
+   3.4654e-05
+
+   2.9456e-05
+
+   2.5037e-05
+
+   2.1282e-05
+
+   1.8089e-05
+
+   1.5376e-05
+
+   1.3070e-05
+
+   1.1109e-05
+
+   9.4428e-06
+
+   8.0264e-06
+
+   6.8224e-06
+
+   5.7991e-06
+
+   4.9292e-06
+
+   4.1898e-06
+
+   3.5614e-06
+
+   3.0272e-06
+
+   2.5731e-06
+
+   2.1871e-06
+
+   1.8591e-06
+
+   1.5802e-06
+
+   1.3432e-06
+
+   1.1417e-06
+
+   9.7044e-07
+
+   8.2487e-07
+
+   7.0114e-07
+
+   5.9597e-07
+
+   5.0657e-07
+
+   4.3059e-07
+
+   3.6600e-07
+
+   3.1110e-07
+
+   2.6443e-07
+
+   2.2477e-07
+
+   1.9105e-07
+
+   1.6240e-07
+
+   1.3804e-07
+
+   1.1733e-07
+
+   9.9731e-08
+
+   8.4772e-08
+
+   7.2056e-08
+
+   6.1248e-08
+
+   5.2060e-08
+
+   4.4251e-08
+
+   3.7614e-08
+
+   3.1972e-08
+
+   2.7176e-08
+
+   2.3099e-08
+
+   1.9635e-08
+
+   1.6689e-08
+
+   1.4186e-08
+
+   1.2058e-08
+
+   1.0249e-08
+
+   8.7120e-09
+
+   7.4052e-09
+
+   6.2944e-09
+
+   5.3502e-09
+
+   4.5477e-09
+
+   3.8655e-09
+
+   3.2857e-09
+
+   2.7929e-09
+
+   2.3739e-09
+
+   2.0178e-09
+
+   1.7152e-09
+
+   1.4579e-09
+
+   1.2392e-09
+
+   1.0533e-09
+
+   8.9533e-10
+
+   7.6103e-10
+
+   6.4687e-10
+
+   5.4984e-10
+
+   4.6737e-10
+
+   3.9726e-10
+
+   3.3767e-10
+
+   2.8702e-10
+
+   2.4397e-10
+
+   2.0737e-10
+
+   1.7627e-10
+
+   1.4983e-10
+
+   1.2735e-10
+
+   1.0825e-10
+
+   9.2012e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    5.0460
+
+    3.7171
+
+    3.1178
+
+    2.6415
+
+    2.2441
+
+    1.9073
+
+    1.6211
+
+    1.3779
+
+    1.1712
+
+    0.9956
+
+    0.8462
+
+    0.7193
+
+    0.6114
+
+    0.5197
+
+    0.4417
+
+    0.3755
+
+    0.3192
+
+    0.2713
+
+    0.2306
+
+    0.1960
+
+    0.1666
+
+    0.1416
+
+    0.1204
+
+    0.1023
+
+    0.0870
+
+    0.0739
+
+    0.0628
+
+    0.0534
+
+    0.0454
+
+    0.0386
+
+    0.0328
+
+    0.0279
+
+    0.0237
+
+    0.0201
+
+    0.0171
+
+    0.0146
+
+    0.0124
+
+    0.0105
+
+    0.0089
+
+    0.0076
+
+    0.0065
+
+    0.0055
+
+    0.0047
+
+    0.0040
+
+    0.0034
+
+    0.0029
+
+    0.0024
+
+    0.0021
+
+    0.0018
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.1851e-04
+
+   7.8073e-04
+
+   6.6362e-04
+
+   5.6408e-04
+
+   4.7947e-04
+
+   4.0755e-04
+
+   3.4641e-04
+
+   2.9445e-04
+
+   2.5028e-04
+
+   2.1274e-04
+
+   1.8083e-04
+
+   1.5371e-04
+
+   1.3065e-04
+
+   1.1105e-04
+
+   9.4395e-05
+
+   8.0235e-05
+
+   6.8200e-05
+
+   5.7970e-05
+
+   4.9275e-05
+
+   4.1883e-05
+
+   3.5601e-05
+
+   3.0261e-05
+
+   2.5722e-05
+
+   2.1863e-05
+
+   1.8584e-05
+
+   1.5796e-05
+
+   1.3427e-05
+
+   1.1413e-05
+
+   9.7009e-06
+
+   8.2458e-06
+
+   7.0089e-06
+
+   5.9576e-06
+
+   5.0639e-06
+
+   4.3043e-06
+
+   3.6587e-06
+
+   3.1099e-06
+
+   2.6434e-06
+
+   2.2469e-06
+
+   1.9099e-06
+
+   1.6234e-06
+
+   1.3799e-06
+
+   1.1729e-06
+
+   9.9696e-07
+
+   8.4741e-07
+
+   7.2030e-07
+
+   6.1226e-07
+
+   5.2042e-07
+
+   4.4236e-07
+
+   3.7600e-07
+
+   3.1960e-07
+
+   2.7166e-07
+
+   2.3091e-07
+
+   1.9628e-07
+
+   1.6683e-07
+
+   1.4181e-07
+
+   1.2054e-07
+
+   1.0246e-07
+
+   8.7089e-08
+
+   7.4025e-08
+
+   6.2921e-08
+
+   5.3483e-08
+
+   4.5461e-08
+
+   3.8642e-08
+
+   3.2845e-08
+
+   2.7919e-08
+
+   2.3731e-08
+
+   2.0171e-08
+
+   1.7146e-08
+
+   1.4574e-08
+
+   1.2388e-08
+
+   1.0529e-08
+
+   8.9501e-09
+
+   7.6076e-09
+
+   6.4664e-09
+
+   5.4965e-09
+
+   4.6720e-09
+
+   3.9712e-09
+
+   3.3755e-09
+
+   2.8692e-09
+
+   2.4388e-09
+
+   2.0730e-09
+
+   1.7620e-09
+
+   1.4977e-09
+
+   1.2731e-09
+
+   1.0821e-09
+
+   9.1979e-10
+
+   7.8183e-10
+
+   6.6455e-10
+
+   5.6487e-10
+
+   4.8014e-10
+
+   4.0812e-10
+
+   3.4690e-10
+
+   2.9487e-10
+
+   2.5064e-10
+
+   2.1304e-10
+
+   1.8108e-10
+
+   1.5392e-10
+
+   1.3083e-10
+
+   1.1121e-10
+
+   9.4527e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.6698
+
+    6.4312
+
+    5.3813
+
+    4.5673
+
+    3.8818
+
+    3.2994
+
+    2.8045
+
+    2.3838
+
+    2.0263
+
+    1.7223
+
+    1.4640
+
+    1.2444
+
+    1.0577
+
+    0.8991
+
+    0.7642
+
+    0.6496
+
+    0.5521
+
+    0.4693
+
+    0.3989
+
+    0.3391
+
+    0.2882
+
+    0.2450
+
+    0.2082
+
+    0.1770
+
+    0.1505
+
+    0.1279
+
+    0.1087
+
+    0.0924
+
+    0.0785
+
+    0.0668
+
+    0.0567
+
+    0.0482
+
+    0.0410
+
+    0.0348
+
+    0.0296
+
+    0.0252
+
+    0.0214
+
+    0.0182
+
+    0.0155
+
+    0.0131
+
+    0.0112
+
+    0.0095
+
+    0.0081
+
+    0.0069
+
+    0.0058
+
+    0.0050
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0011
+
+   9.7586e-04
+
+   8.2948e-04
+
+   7.0506e-04
+
+   5.9930e-04
+
+   5.0940e-04
+
+   4.3299e-04
+
+   3.6804e-04
+
+   3.1284e-04
+
+   2.6591e-04
+
+   2.2603e-04
+
+   1.9212e-04
+
+   1.6330e-04
+
+   1.3881e-04
+
+   1.1799e-04
+
+   1.0029e-04
+
+   8.5245e-05
+
+   7.2459e-05
+
+   6.1590e-05
+
+   5.2351e-05
+
+   4.4499e-05
+
+   3.7824e-05
+
+   3.2150e-05
+
+   2.7328e-05
+
+   2.3229e-05
+
+   1.9744e-05
+
+   1.6783e-05
+
+   1.4265e-05
+
+   1.2125e-05
+
+   1.0307e-05
+
+   8.7606e-06
+
+   7.4465e-06
+
+   6.3296e-06
+
+   5.3801e-06
+
+   4.5731e-06
+
+   3.8871e-06
+
+   3.3041e-06
+
+   2.8085e-06
+
+   2.3872e-06
+
+   2.0291e-06
+
+   1.7247e-06
+
+   1.4660e-06
+
+   1.2461e-06
+
+   1.0592e-06
+
+   9.0033e-07
+
+   7.6528e-07
+
+   6.5049e-07
+
+   5.5291e-07
+
+   4.6998e-07
+
+   3.9948e-07
+
+   3.3956e-07
+
+   2.8862e-07
+
+   2.4533e-07
+
+   2.0853e-07
+
+   1.7725e-07
+
+   1.5066e-07
+
+   1.2806e-07
+
+   1.0885e-07
+
+   9.2526e-08
+
+   7.8647e-08
+
+   6.6850e-08
+
+   5.6823e-08
+
+   4.8299e-08
+
+   4.1054e-08
+
+   3.4896e-08
+
+   2.9662e-08
+
+   2.5213e-08
+
+   2.1431e-08
+
+   1.8216e-08
+
+   1.5484e-08
+
+   1.3161e-08
+
+   1.1187e-08
+
+   9.5089e-09
+
+   8.0826e-09
+
+   6.8702e-09
+
+   5.8397e-09
+
+   4.9637e-09
+
+   4.2192e-09
+
+   3.5863e-09
+
+   3.0483e-09
+
+   2.5911e-09
+
+   2.2024e-09
+
+   1.8721e-09
+
+   1.5913e-09
+
+   1.3526e-09
+
+   1.1497e-09
+
+   9.7723e-10
+
+   8.3064e-10
+
+   7.0605e-10
+
+   6.0014e-10
+
+   5.1012e-10
+
+   4.3360e-10
+
+   3.6856e-10
+
+   3.1328e-10
+
+   2.6629e-10
+
+   2.2634e-10
+
+   1.9239e-10
+
+   1.6353e-10
+
+   1.3900e-10
+
+   1.1815e-10
+
+   1.0043e-10
+
+   8.5365e-11
+
+Number of iterations for N=3000: 156
+Executing Jacobi method for N=6000:
+   12.1571
+
+    9.0829
+
+    7.5888
+
+    6.4376
+
+    5.4698
+
+    4.6490
+
+    3.9515
+
+    3.3588
+
+    2.8550
+
+    2.4267
+
+    2.0627
+
+    1.7533
+
+    1.4903
+
+    1.2668
+
+    1.0767
+
+    0.9152
+
+    0.7779
+
+    0.6613
+
+    0.5621
+
+    0.4778
+
+    0.4061
+
+    0.3452
+
+    0.2934
+
+    0.2494
+
+    0.2120
+
+    0.1802
+
+    0.1532
+
+    0.1302
+
+    0.1107
+
+    0.0941
+
+    0.0799
+
+    0.0680
+
+    0.0578
+
+    0.0491
+
+    0.0417
+
+    0.0355
+
+    0.0302
+
+    0.0256
+
+    0.0218
+
+    0.0185
+
+    0.0157
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0050
+
+    0.0043
+
+    0.0036
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9340e-04
+
+   8.4439e-04
+
+   7.1773e-04
+
+   6.1007e-04
+
+   5.1856e-04
+
+   4.4078e-04
+
+   3.7466e-04
+
+   3.1846e-04
+
+   2.7069e-04
+
+   2.3009e-04
+
+   1.9558e-04
+
+   1.6624e-04
+
+   1.4130e-04
+
+   1.2011e-04
+
+   1.0209e-04
+
+   8.6778e-05
+
+   7.3761e-05
+
+   6.2697e-05
+
+   5.3293e-05
+
+   4.5299e-05
+
+   3.8504e-05
+
+   3.2728e-05
+
+   2.7819e-05
+
+   2.3646e-05
+
+   2.0099e-05
+
+   1.7084e-05
+
+   1.4522e-05
+
+   1.2343e-05
+
+   1.0492e-05
+
+   8.9181e-06
+
+   7.5804e-06
+
+   6.4434e-06
+
+   5.4769e-06
+
+   4.6553e-06
+
+   3.9570e-06
+
+   3.3635e-06
+
+   2.8590e-06
+
+   2.4301e-06
+
+   2.0656e-06
+
+   1.7558e-06
+
+   1.4924e-06
+
+   1.2685e-06
+
+   1.0783e-06
+
+   9.1651e-07
+
+   7.7904e-07
+
+   6.6218e-07
+
+   5.6285e-07
+
+   4.7843e-07
+
+   4.0666e-07
+
+   3.4566e-07
+
+   2.9381e-07
+
+   2.4974e-07
+
+   2.1228e-07
+
+   1.8044e-07
+
+   1.5337e-07
+
+   1.3037e-07
+
+   1.1081e-07
+
+   9.4190e-08
+
+   8.0061e-08
+
+   6.8052e-08
+
+   5.7844e-08
+
+   4.9168e-08
+
+   4.1793e-08
+
+   3.5524e-08
+
+   3.0195e-08
+
+   2.5666e-08
+
+   2.1816e-08
+
+   1.8544e-08
+
+   1.5762e-08
+
+   1.3398e-08
+
+   1.1388e-08
+
+   9.6799e-09
+
+   8.2279e-09
+
+   6.9937e-09
+
+   5.9446e-09
+
+   5.0530e-09
+
+   4.2950e-09
+
+   3.6508e-09
+
+   3.1031e-09
+
+   2.6377e-09
+
+   2.2420e-09
+
+   1.9057e-09
+
+   1.6199e-09
+
+   1.3769e-09
+
+   1.1703e-09
+
+   9.9480e-10
+
+   8.4558e-10
+
+   7.1874e-10
+
+   6.1093e-10
+
+   5.1929e-10
+
+   4.4140e-10
+
+   3.7519e-10
+
+   3.1891e-10
+
+   2.7107e-10
+
+   2.3041e-10
+
+   1.9585e-10
+
+   1.6647e-10
+
+   1.4150e-10
+
+   1.2028e-10
+
+   1.0223e-10
+
+   8.6900e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2273
+
+   12.8356
+
+   10.7347
+
+    9.1076
+
+    7.7389
+
+    6.5777
+
+    5.5911
+
+    4.7524
+
+    4.0396
+
+    3.4336
+
+    2.9186
+
+    2.4808
+
+    2.1087
+
+    1.7924
+
+    1.5235
+
+    1.2950
+
+    1.1007
+
+    0.9356
+
+    0.7953
+
+    0.6760
+
+    0.5746
+
+    0.4884
+
+    0.4151
+
+    0.3529
+
+    0.2999
+
+    0.2549
+
+    0.2167
+
+    0.1842
+
+    0.1566
+
+    0.1331
+
+    0.1131
+
+    0.0962
+
+    0.0817
+
+    0.0695
+
+    0.0591
+
+    0.0502
+
+    0.0427
+
+    0.0363
+
+    0.0308
+
+    0.0262
+
+    0.0223
+
+    0.0189
+
+    0.0161
+
+    0.0137
+
+    0.0116
+
+    0.0099
+
+    0.0084
+
+    0.0071
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0019
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6321e-04
+
+   7.3373e-04
+
+   6.2367e-04
+
+   5.3012e-04
+
+   4.5060e-04
+
+   3.8301e-04
+
+   3.2556e-04
+
+   2.7673e-04
+
+   2.3522e-04
+
+   1.9993e-04
+
+   1.6994e-04
+
+   1.4445e-04
+
+   1.2278e-04
+
+   1.0437e-04
+
+   8.8712e-05
+
+   7.5405e-05
+
+   6.4094e-05
+
+   5.4480e-05
+
+   4.6308e-05
+
+   3.9362e-05
+
+   3.3458e-05
+
+   2.8439e-05
+
+   2.4173e-05
+
+   2.0547e-05
+
+   1.7465e-05
+
+   1.4845e-05
+
+   1.2619e-05
+
+   1.0726e-05
+
+   9.1169e-06
+
+   7.7494e-06
+
+   6.5870e-06
+
+   5.5989e-06
+
+   4.7591e-06
+
+   4.0452e-06
+
+   3.4384e-06
+
+   2.9227e-06
+
+   2.4843e-06
+
+   2.1116e-06
+
+   1.7949e-06
+
+   1.5257e-06
+
+   1.2968e-06
+
+   1.1023e-06
+
+   9.3694e-07
+
+   7.9640e-07
+
+   6.7694e-07
+
+   5.7540e-07
+
+   4.8909e-07
+
+   4.1573e-07
+
+   3.5337e-07
+
+   3.0036e-07
+
+   2.5531e-07
+
+   2.1701e-07
+
+   1.8446e-07
+
+   1.5679e-07
+
+   1.3327e-07
+
+   1.1328e-07
+
+   9.6289e-08
+
+   8.1846e-08
+
+   6.9569e-08
+
+   5.9134e-08
+
+   5.0264e-08
+
+   4.2724e-08
+
+   3.6315e-08
+
+   3.0868e-08
+
+   2.6238e-08
+
+   2.2302e-08
+
+   1.8957e-08
+
+   1.6113e-08
+
+   1.3696e-08
+
+   1.1642e-08
+
+   9.8956e-09
+
+   8.4113e-09
+
+   7.1496e-09
+
+   6.0771e-09
+
+   5.1656e-09
+
+   4.3907e-09
+
+   3.7321e-09
+
+   3.1723e-09
+
+   2.6965e-09
+
+   2.2920e-09
+
+   1.9482e-09
+
+   1.6560e-09
+
+   1.4076e-09
+
+   1.1964e-09
+
+   1.0170e-09
+
+   8.6442e-10
+
+   7.3476e-10
+
+   6.2455e-10
+
+   5.3086e-10
+
+   4.5123e-10
+
+   3.8355e-10
+
+   3.2602e-10
+
+   2.7711e-10
+
+   2.3555e-10
+
+   2.0021e-10
+
+   1.7018e-10
+
+   1.4466e-10
+
+   1.2296e-10
+
+   1.0451e-10
+
+   8.8836e-11
+
+Number of iterations for N=12000: 160
+<a href="matlab: opentoline('C:\Program Files\MATLAB\R2021b\toolbox\matlab\general\+matlab\+internal\+language\+introspective\getExtendedErrorCallback.m',2,1)">2   </a>    errorCallback = strings(0);
+dbquit
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 92)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',92,0)">line 92</a>)
+} 
+untitled
+{'generate_network' is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\oskik\Desktop\MatLabs
+
+<a href = "matlab:matlab.internal.language.commandline.executeCode('cd ''C:\Users\oskik\Desktop\MatLabs''')">Change the MATLAB current folder</a> or <a href = "matlab:matlab.internal.language.commandline.executeCode('addpath ''C:\Users\oskik\Desktop\MatLabs''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('untitled', 'C:\Users\oskik\Desktop\untitled.m', 12)" style="font-weight:bold">untitled</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\untitled.m',12,0)">line 12</a>)
+    Edges = generate_network(N(i), density);
+} 
+untitled
+{'generate_network' is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\oskik\Desktop\MatLabs
+
+<a href = "matlab:matlab.internal.language.commandline.executeCode('cd ''C:\Users\oskik\Desktop\MatLabs''')">Change the MATLAB current folder</a> or <a href = "matlab:matlab.internal.language.commandline.executeCode('addpath ''C:\Users\oskik\Desktop\MatLabs''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('untitled', 'C:\Users\oskik\Desktop\untitled.m', 12)" style="font-weight:bold">untitled</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\untitled.m',12,0)">line 12</a>)
+    Edges = generate_network(N(i), density);
+} 
+Lab4
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 50)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',50,0)">line 50</a>)
+} 
+Lab4
+Executing Jacobi method for N=500:
+    3.5387
+
+    2.6334
+
+    2.1819
+
+    1.8502
+
+    1.5720
+
+    1.3360
+
+    1.1356
+
+    0.9652
+
+    0.8204
+
+    0.6974
+
+    0.5928
+
+    0.5039
+
+    0.4283
+
+    0.3640
+
+    0.3094
+
+    0.2630
+
+    0.2236
+
+    0.1900
+
+    0.1615
+
+    0.1373
+
+    0.1167
+
+    0.0992
+
+    0.0843
+
+    0.0717
+
+    0.0609
+
+    0.0518
+
+    0.0440
+
+    0.0374
+
+    0.0318
+
+    0.0270
+
+    0.0230
+
+    0.0195
+
+    0.0166
+
+    0.0141
+
+    0.0120
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0053
+
+    0.0045
+
+    0.0038
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0010
+
+   8.9052e-04
+
+   7.5694e-04
+
+   6.4340e-04
+
+   5.4689e-04
+
+   4.6486e-04
+
+   3.9513e-04
+
+   3.3586e-04
+
+   2.8548e-04
+
+   2.4266e-04
+
+   2.0626e-04
+
+   1.7532e-04
+
+   1.4902e-04
+
+   1.2667e-04
+
+   1.0767e-04
+
+   9.1519e-05
+
+   7.7791e-05
+
+   6.6122e-05
+
+   5.6204e-05
+
+   4.7773e-05
+
+   4.0607e-05
+
+   3.4516e-05
+
+   2.9339e-05
+
+   2.4938e-05
+
+   2.1197e-05
+
+   1.8018e-05
+
+   1.5315e-05
+
+   1.3018e-05
+
+   1.1065e-05
+
+   9.4053e-06
+
+   7.9945e-06
+
+   6.7954e-06
+
+   5.7760e-06
+
+   4.9096e-06
+
+   4.1732e-06
+
+   3.5472e-06
+
+   3.0151e-06
+
+   2.5629e-06
+
+   2.1784e-06
+
+   1.8517e-06
+
+   1.5739e-06
+
+   1.3378e-06
+
+   1.1372e-06
+
+   9.6658e-07
+
+   8.2160e-07
+
+   6.9836e-07
+
+   5.9360e-07
+
+   5.0456e-07
+
+   4.2888e-07
+
+   3.6455e-07
+
+   3.0986e-07
+
+   2.6338e-07
+
+   2.2388e-07
+
+   1.9030e-07
+
+   1.6175e-07
+
+   1.3749e-07
+
+   1.1687e-07
+
+   9.9335e-08
+
+   8.4435e-08
+
+   7.1770e-08
+
+   6.1004e-08
+
+   5.1854e-08
+
+   4.4076e-08
+
+   3.7464e-08
+
+   3.1845e-08
+
+   2.7068e-08
+
+   2.3008e-08
+
+   1.9557e-08
+
+   1.6623e-08
+
+   1.4130e-08
+
+   1.2010e-08
+
+   1.0209e-08
+
+   8.6774e-09
+
+   7.3758e-09
+
+   6.2694e-09
+
+   5.3290e-09
+
+   4.5296e-09
+
+   3.8502e-09
+
+   3.2727e-09
+
+   2.7818e-09
+
+   2.3645e-09
+
+   2.0098e-09
+
+   1.7084e-09
+
+   1.4521e-09
+
+   1.2343e-09
+
+   1.0491e-09
+
+   8.9177e-10
+
+   7.5800e-10
+
+   6.4430e-10
+
+   5.4766e-10
+
+   4.6551e-10
+
+   3.9568e-10
+
+   3.3633e-10
+
+   2.8588e-10
+
+   2.4300e-10
+
+   2.0655e-10
+
+   1.7557e-10
+
+   1.4923e-10
+
+   1.2685e-10
+
+   1.0782e-10
+
+   9.1647e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    5.0017
+
+    3.7231
+
+    3.1158
+
+    2.6420
+
+    2.2438
+
+    1.9071
+
+    1.6210
+
+    1.3778
+
+    1.1712
+
+    0.9955
+
+    0.8462
+
+    0.7192
+
+    0.6114
+
+    0.5196
+
+    0.4417
+
+    0.3754
+
+    0.3191
+
+    0.2713
+
+    0.2306
+
+    0.1960
+
+    0.1666
+
+    0.1416
+
+    0.1204
+
+    0.1023
+
+    0.0870
+
+    0.0739
+
+    0.0628
+
+    0.0534
+
+    0.0454
+
+    0.0386
+
+    0.0328
+
+    0.0279
+
+    0.0237
+
+    0.0201
+
+    0.0171
+
+    0.0146
+
+    0.0124
+
+    0.0105
+
+    0.0089
+
+    0.0076
+
+    0.0065
+
+    0.0055
+
+    0.0047
+
+    0.0040
+
+    0.0034
+
+    0.0029
+
+    0.0024
+
+    0.0021
+
+    0.0018
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.1843e-04
+
+   7.8067e-04
+
+   6.6357e-04
+
+   5.6403e-04
+
+   4.7943e-04
+
+   4.0751e-04
+
+   3.4639e-04
+
+   2.9443e-04
+
+   2.5026e-04
+
+   2.1273e-04
+
+   1.8082e-04
+
+   1.5369e-04
+
+   1.3064e-04
+
+   1.1104e-04
+
+   9.4387e-05
+
+   8.0229e-05
+
+   6.8195e-05
+
+   5.7966e-05
+
+   4.9271e-05
+
+   4.1880e-05
+
+   3.5598e-05
+
+   3.0258e-05
+
+   2.5720e-05
+
+   2.1862e-05
+
+   1.8582e-05
+
+   1.5795e-05
+
+   1.3426e-05
+
+   1.1412e-05
+
+   9.7001e-06
+
+   8.2451e-06
+
+   7.0084e-06
+
+   5.9571e-06
+
+   5.0635e-06
+
+   4.3040e-06
+
+   3.6584e-06
+
+   3.1096e-06
+
+   2.6432e-06
+
+   2.2467e-06
+
+   1.9097e-06
+
+   1.6233e-06
+
+   1.3798e-06
+
+   1.1728e-06
+
+   9.9688e-07
+
+   8.4735e-07
+
+   7.2025e-07
+
+   6.1221e-07
+
+   5.2038e-07
+
+   4.4232e-07
+
+   3.7597e-07
+
+   3.1958e-07
+
+   2.7164e-07
+
+   2.3089e-07
+
+   1.9626e-07
+
+   1.6682e-07
+
+   1.4180e-07
+
+   1.2053e-07
+
+   1.0245e-07
+
+   8.7082e-08
+
+   7.4019e-08
+
+   6.2917e-08
+
+   5.3479e-08
+
+   4.5457e-08
+
+   3.8639e-08
+
+   3.2843e-08
+
+   2.7916e-08
+
+   2.3729e-08
+
+   2.0170e-08
+
+   1.7144e-08
+
+   1.4573e-08
+
+   1.2387e-08
+
+   1.0529e-08
+
+   8.9494e-09
+
+   7.6070e-09
+
+   6.4659e-09
+
+   5.4960e-09
+
+   4.6716e-09
+
+   3.9709e-09
+
+   3.3752e-09
+
+   2.8690e-09
+
+   2.4386e-09
+
+   2.0728e-09
+
+   1.7619e-09
+
+   1.4976e-09
+
+   1.2730e-09
+
+   1.0820e-09
+
+   9.1972e-10
+
+   7.8176e-10
+
+   6.6450e-10
+
+   5.6482e-10
+
+   4.8010e-10
+
+   4.0809e-10
+
+   3.4687e-10
+
+   2.9484e-10
+
+   2.5062e-10
+
+   2.1302e-10
+
+   1.8107e-10
+
+   1.5391e-10
+
+   1.3082e-10
+
+   1.1120e-10
+
+   9.4520e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.5905
+
+    6.3944
+
+    5.3566
+
+    4.5406
+
+    3.8596
+
+    3.2805
+
+    2.7885
+
+    2.3702
+
+    2.0147
+
+    1.7125
+
+    1.4556
+
+    1.2373
+
+    1.0517
+
+    0.8939
+
+    0.7598
+
+    0.6459
+
+    0.5490
+
+    0.4666
+
+    0.3966
+
+    0.3371
+
+    0.2866
+
+    0.2436
+
+    0.2070
+
+    0.1760
+
+    0.1496
+
+    0.1272
+
+    0.1081
+
+    0.0919
+
+    0.0781
+
+    0.0664
+
+    0.0564
+
+    0.0480
+
+    0.0408
+
+    0.0346
+
+    0.0295
+
+    0.0250
+
+    0.0213
+
+    0.0181
+
+    0.0154
+
+    0.0131
+
+    0.0111
+
+    0.0094
+
+    0.0080
+
+    0.0068
+
+    0.0058
+
+    0.0049
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0013
+
+    0.0011
+
+   9.7027e-04
+
+   8.2473e-04
+
+   7.0102e-04
+
+   5.9587e-04
+
+   5.0649e-04
+
+   4.3051e-04
+
+   3.6594e-04
+
+   3.1105e-04
+
+   2.6439e-04
+
+   2.2473e-04
+
+   1.9102e-04
+
+   1.6237e-04
+
+   1.3801e-04
+
+   1.1731e-04
+
+   9.9714e-05
+
+   8.4757e-05
+
+   7.2043e-05
+
+   6.1237e-05
+
+   5.2051e-05
+
+   4.4244e-05
+
+   3.7607e-05
+
+   3.1966e-05
+
+   2.7171e-05
+
+   2.3095e-05
+
+   1.9631e-05
+
+   1.6686e-05
+
+   1.4184e-05
+
+   1.2056e-05
+
+   1.0248e-05
+
+   8.7104e-06
+
+   7.4039e-06
+
+   6.2933e-06
+
+   5.3493e-06
+
+   4.5469e-06
+
+   3.8649e-06
+
+   3.2851e-06
+
+   2.7924e-06
+
+   2.3735e-06
+
+   2.0175e-06
+
+   1.7149e-06
+
+   1.4576e-06
+
+   1.2390e-06
+
+   1.0531e-06
+
+   8.9517e-07
+
+   7.6089e-07
+
+   6.4676e-07
+
+   5.4975e-07
+
+   4.6728e-07
+
+   3.9719e-07
+
+   3.3761e-07
+
+   2.8697e-07
+
+   2.4393e-07
+
+   2.0734e-07
+
+   1.7624e-07
+
+   1.4980e-07
+
+   1.2733e-07
+
+   1.0823e-07
+
+   9.1996e-08
+
+   7.8197e-08
+
+   6.6467e-08
+
+   5.6497e-08
+
+   4.8023e-08
+
+   4.0819e-08
+
+   3.4696e-08
+
+   2.9492e-08
+
+   2.5068e-08
+
+   2.1308e-08
+
+   1.8112e-08
+
+   1.5395e-08
+
+   1.3086e-08
+
+   1.1123e-08
+
+   9.4544e-09
+
+   8.0363e-09
+
+   6.8308e-09
+
+   5.8062e-09
+
+   4.9353e-09
+
+   4.1950e-09
+
+   3.5657e-09
+
+   3.0309e-09
+
+   2.5762e-09
+
+   2.1898e-09
+
+   1.8613e-09
+
+   1.5821e-09
+
+   1.3448e-09
+
+   1.1431e-09
+
+   9.7163e-10
+
+   8.2588e-10
+
+   7.0200e-10
+
+   5.9670e-10
+
+   5.0720e-10
+
+   4.3112e-10
+
+   3.6645e-10
+
+   3.1148e-10
+
+   2.6476e-10
+
+   2.2505e-10
+
+   1.9129e-10
+
+   1.6260e-10
+
+   1.3821e-10
+
+   1.1748e-10
+
+   9.9854e-11
+
+Number of iterations for N=3000: 155
+Executing Jacobi method for N=6000:
+   12.2792
+
+    9.0928
+
+    7.5979
+
+    6.4454
+
+    5.4772
+
+    4.6555
+
+    3.9571
+
+    3.3635
+
+    2.8590
+
+    2.4301
+
+    2.0656
+
+    1.7558
+
+    1.4924
+
+    1.2685
+
+    1.0783
+
+    0.9165
+
+    0.7790
+
+    0.6622
+
+    0.5629
+
+    0.4784
+
+    0.4067
+
+    0.3457
+
+    0.2938
+
+    0.2497
+
+    0.2123
+
+    0.1804
+
+    0.1534
+
+    0.1304
+
+    0.1108
+
+    0.0942
+
+    0.0801
+
+    0.0681
+
+    0.0578
+
+    0.0492
+
+    0.0418
+
+    0.0355
+
+    0.0302
+
+    0.0257
+
+    0.0218
+
+    0.0185
+
+    0.0158
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0051
+
+    0.0043
+
+    0.0037
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9480e-04
+
+   8.4558e-04
+
+   7.1874e-04
+
+   6.1093e-04
+
+   5.1929e-04
+
+   4.4140e-04
+
+   3.7519e-04
+
+   3.1891e-04
+
+   2.7107e-04
+
+   2.3041e-04
+
+   1.9585e-04
+
+   1.6647e-04
+
+   1.4150e-04
+
+   1.2028e-04
+
+   1.0224e-04
+
+   8.6900e-05
+
+   7.3865e-05
+
+   6.2785e-05
+
+   5.3367e-05
+
+   4.5362e-05
+
+   3.8558e-05
+
+   3.2774e-05
+
+   2.7858e-05
+
+   2.3679e-05
+
+   2.0128e-05
+
+   1.7108e-05
+
+   1.4542e-05
+
+   1.2361e-05
+
+   1.0507e-05
+
+   8.9307e-06
+
+   7.5911e-06
+
+   6.4524e-06
+
+   5.4846e-06
+
+   4.6619e-06
+
+   3.9626e-06
+
+   3.3682e-06
+
+   2.8630e-06
+
+   2.4335e-06
+
+   2.0685e-06
+
+   1.7582e-06
+
+   1.4945e-06
+
+   1.2703e-06
+
+   1.0798e-06
+
+   9.1780e-07
+
+   7.8013e-07
+
+   6.6311e-07
+
+   5.6365e-07
+
+   4.7910e-07
+
+   4.0723e-07
+
+   3.4615e-07
+
+   2.9423e-07
+
+   2.5009e-07
+
+   2.1258e-07
+
+   1.8069e-07
+
+   1.5359e-07
+
+   1.3055e-07
+
+   1.1097e-07
+
+   9.4322e-08
+
+   8.0174e-08
+
+   6.8148e-08
+
+   5.7926e-08
+
+   4.9237e-08
+
+   4.1851e-08
+
+   3.5574e-08
+
+   3.0238e-08
+
+   2.5702e-08
+
+   2.1847e-08
+
+   1.8570e-08
+
+   1.5784e-08
+
+   1.3417e-08
+
+   1.1404e-08
+
+   9.6935e-09
+
+   8.2395e-09
+
+   7.0035e-09
+
+   5.9530e-09
+
+   5.0601e-09
+
+   4.3010e-09
+
+   3.6559e-09
+
+   3.1075e-09
+
+   2.6414e-09
+
+   2.2452e-09
+
+   1.9084e-09
+
+   1.6221e-09
+
+   1.3788e-09
+
+   1.1720e-09
+
+   9.9620e-10
+
+   8.4677e-10
+
+   7.1975e-10
+
+   6.1179e-10
+
+   5.2002e-10
+
+   4.4202e-10
+
+   3.7571e-10
+
+   3.1936e-10
+
+   2.7145e-10
+
+   2.3074e-10
+
+   1.9613e-10
+
+   1.6671e-10
+
+   1.4170e-10
+
+   1.2045e-10
+
+   1.0238e-10
+
+   8.7022e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2254
+
+   12.8552
+
+   10.7390
+
+    9.1128
+
+    7.7446
+
+    6.5830
+
+    5.5955
+
+    4.7562
+
+    4.0428
+
+    3.4363
+
+    2.9209
+
+    2.4828
+
+    2.1103
+
+    1.7938
+
+    1.5247
+
+    1.2960
+
+    1.1016
+
+    0.9364
+
+    0.7959
+
+    0.6765
+
+    0.5750
+
+    0.4888
+
+    0.4155
+
+    0.3532
+
+    0.3002
+
+    0.2552
+
+    0.2169
+
+    0.1843
+
+    0.1567
+
+    0.1332
+
+    0.1132
+
+    0.0962
+
+    0.0818
+
+    0.0695
+
+    0.0591
+
+    0.0502
+
+    0.0427
+
+    0.0363
+
+    0.0308
+
+    0.0262
+
+    0.0223
+
+    0.0189
+
+    0.0161
+
+    0.0137
+
+    0.0116
+
+    0.0099
+
+    0.0084
+
+    0.0071
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0019
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6390e-04
+
+   7.3431e-04
+
+   6.2417e-04
+
+   5.3054e-04
+
+   4.5096e-04
+
+   3.8332e-04
+
+   3.2582e-04
+
+   2.7695e-04
+
+   2.3540e-04
+
+   2.0009e-04
+
+   1.7008e-04
+
+   1.4457e-04
+
+   1.2288e-04
+
+   1.0445e-04
+
+   8.8782e-05
+
+   7.5465e-05
+
+   6.4145e-05
+
+   5.4524e-05
+
+   4.6345e-05
+
+   3.9393e-05
+
+   3.3484e-05
+
+   2.8462e-05
+
+   2.4192e-05
+
+   2.0564e-05
+
+   1.7479e-05
+
+   1.4857e-05
+
+   1.2629e-05
+
+   1.0734e-05
+
+   9.1241e-06
+
+   7.7555e-06
+
+   6.5922e-06
+
+   5.6034e-06
+
+   4.7629e-06
+
+   4.0484e-06
+
+   3.4412e-06
+
+   2.9250e-06
+
+   2.4862e-06
+
+   2.1133e-06
+
+   1.7963e-06
+
+   1.5269e-06
+
+   1.2978e-06
+
+   1.1032e-06
+
+   9.3769e-07
+
+   7.9703e-07
+
+   6.7748e-07
+
+   5.7586e-07
+
+   4.8948e-07
+
+   4.1606e-07
+
+   3.5365e-07
+
+   3.0060e-07
+
+   2.5551e-07
+
+   2.1718e-07
+
+   1.8461e-07
+
+   1.5692e-07
+
+   1.3338e-07
+
+   1.1337e-07
+
+   9.6366e-08
+
+   8.1911e-08
+
+   6.9624e-08
+
+   5.9181e-08
+
+   5.0303e-08
+
+   4.2758e-08
+
+   3.6344e-08
+
+   3.0893e-08
+
+   2.6259e-08
+
+   2.2320e-08
+
+   1.8972e-08
+
+   1.6126e-08
+
+   1.3707e-08
+
+   1.1651e-08
+
+   9.9035e-09
+
+   8.4179e-09
+
+   7.1552e-09
+
+   6.0820e-09
+
+   5.1697e-09
+
+   4.3942e-09
+
+   3.7351e-09
+
+   3.1748e-09
+
+   2.6986e-09
+
+   2.2938e-09
+
+   1.9497e-09
+
+   1.6573e-09
+
+   1.4087e-09
+
+   1.1974e-09
+
+   1.0178e-09
+
+   8.6511e-10
+
+   7.3534e-10
+
+   6.2504e-10
+
+   5.3129e-10
+
+   4.5159e-10
+
+   3.8385e-10
+
+   3.2628e-10
+
+   2.7733e-10
+
+   2.3573e-10
+
+   2.0037e-10
+
+   1.7032e-10
+
+   1.4477e-10
+
+   1.2305e-10
+
+   1.0460e-10
+
+   8.8907e-11
+
+Number of iterations for N=12000: 160
+Executing Gauss-Seidel method for N=500:
+{Unrecognized function or variable 'r'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Lab4', 'C:\Users\oskik\Desktop\MatLabs\Lab4.m', 229)" style="font-weight:bold">Lab4</a> (<a href="matlab: opentoline('C:\Users\oskik\Desktop\MatLabs\Lab4.m',229,0)">line 229</a>)
+        r = - (D + L) \ (U * r) + (D + L)\b;
+} 
+Lab4
+Executing Jacobi method for N=500:
+    3.4993
+
+    2.6152
+
+    2.1804
+
+    1.8502
+
+    1.5723
+
+    1.3367
+
+    1.1361
+
+    0.9657
+
+    0.8208
+
+    0.6977
+
+    0.5930
+
+    0.5041
+
+    0.4285
+
+    0.3642
+
+    0.3096
+
+    0.2631
+
+    0.2237
+
+    0.1901
+
+    0.1616
+
+    0.1374
+
+    0.1168
+
+    0.0992
+
+    0.0844
+
+    0.0717
+
+    0.0609
+
+    0.0518
+
+    0.0440
+
+    0.0374
+
+    0.0318
+
+    0.0270
+
+    0.0230
+
+    0.0195
+
+    0.0166
+
+    0.0141
+
+    0.0120
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0053
+
+    0.0045
+
+    0.0038
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0010
+
+   8.9092e-04
+
+   7.5728e-04
+
+   6.4369e-04
+
+   5.4714e-04
+
+   4.6507e-04
+
+   3.9531e-04
+
+   3.3601e-04
+
+   2.8561e-04
+
+   2.4277e-04
+
+   2.0635e-04
+
+   1.7540e-04
+
+   1.4909e-04
+
+   1.2673e-04
+
+   1.0772e-04
+
+   9.1560e-05
+
+   7.7826e-05
+
+   6.6152e-05
+
+   5.6229e-05
+
+   4.7795e-05
+
+   4.0626e-05
+
+   3.4532e-05
+
+   2.9352e-05
+
+   2.4949e-05
+
+   2.1207e-05
+
+   1.8026e-05
+
+   1.5322e-05
+
+   1.3024e-05
+
+   1.1070e-05
+
+   9.4096e-06
+
+   7.9981e-06
+
+   6.7984e-06
+
+   5.7786e-06
+
+   4.9118e-06
+
+   4.1751e-06
+
+   3.5488e-06
+
+   3.0165e-06
+
+   2.5640e-06
+
+   2.1794e-06
+
+   1.8525e-06
+
+   1.5746e-06
+
+   1.3384e-06
+
+   1.1377e-06
+
+   9.6702e-07
+
+   8.2196e-07
+
+   6.9867e-07
+
+   5.9387e-07
+
+   5.0479e-07
+
+   4.2907e-07
+
+   3.6471e-07
+
+   3.1000e-07
+
+   2.6350e-07
+
+   2.2398e-07
+
+   1.9038e-07
+
+   1.6182e-07
+
+   1.3755e-07
+
+   1.1692e-07
+
+   9.9380e-08
+
+   8.4473e-08
+
+   7.1802e-08
+
+   6.1032e-08
+
+   5.1877e-08
+
+   4.4095e-08
+
+   3.7481e-08
+
+   3.1859e-08
+
+   2.7080e-08
+
+   2.3018e-08
+
+   1.9565e-08
+
+   1.6631e-08
+
+   1.4136e-08
+
+   1.2016e-08
+
+   1.0213e-08
+
+   8.6813e-09
+
+   7.3791e-09
+
+   6.2722e-09
+
+   5.3314e-09
+
+   4.5317e-09
+
+   3.8519e-09
+
+   3.2741e-09
+
+   2.7830e-09
+
+   2.3656e-09
+
+   2.0107e-09
+
+   1.7091e-09
+
+   1.4528e-09
+
+   1.2348e-09
+
+   1.0496e-09
+
+   8.9217e-10
+
+   7.5834e-10
+
+   6.4459e-10
+
+   5.4790e-10
+
+   4.6572e-10
+
+   3.9586e-10
+
+   3.3648e-10
+
+   2.8601e-10
+
+   2.4311e-10
+
+   2.0664e-10
+
+   1.7565e-10
+
+   1.4930e-10
+
+   1.2690e-10
+
+   1.0787e-10
+
+   9.1688e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    4.8734
+
+    3.6652
+
+    3.0804
+
+    2.6121
+
+    2.2196
+
+    1.8866
+
+    1.6036
+
+    1.3631
+
+    1.1586
+
+    0.9848
+
+    0.8371
+
+    0.7115
+
+    0.6048
+
+    0.5141
+
+    0.4370
+
+    0.3714
+
+    0.3157
+
+    0.2684
+
+    0.2281
+
+    0.1939
+
+    0.1648
+
+    0.1401
+
+    0.1191
+
+    0.1012
+
+    0.0860
+
+    0.0731
+
+    0.0622
+
+    0.0528
+
+    0.0449
+
+    0.0382
+
+    0.0324
+
+    0.0276
+
+    0.0234
+
+    0.0199
+
+    0.0169
+
+    0.0144
+
+    0.0122
+
+    0.0104
+
+    0.0088
+
+    0.0075
+
+    0.0064
+
+    0.0054
+
+    0.0046
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.0861e-04
+
+   7.7232e-04
+
+   6.5647e-04
+
+   5.5800e-04
+
+   4.7430e-04
+
+   4.0316e-04
+
+   3.4268e-04
+
+   2.9128e-04
+
+   2.4759e-04
+
+   2.1045e-04
+
+   1.7888e-04
+
+   1.5205e-04
+
+   1.2924e-04
+
+   1.0986e-04
+
+   9.3378e-05
+
+   7.9371e-05
+
+   6.7466e-05
+
+   5.7346e-05
+
+   4.8744e-05
+
+   4.1432e-05
+
+   3.5217e-05
+
+   2.9935e-05
+
+   2.5445e-05
+
+   2.1628e-05
+
+   1.8384e-05
+
+   1.5626e-05
+
+   1.3282e-05
+
+   1.1290e-05
+
+   9.5964e-06
+
+   8.1570e-06
+
+   6.9334e-06
+
+   5.8934e-06
+
+   5.0094e-06
+
+   4.2580e-06
+
+   3.6193e-06
+
+   3.0764e-06
+
+   2.6149e-06
+
+   2.2227e-06
+
+   1.8893e-06
+
+   1.6059e-06
+
+   1.3650e-06
+
+   1.1603e-06
+
+   9.8622e-07
+
+   8.3829e-07
+
+   7.1254e-07
+
+   6.0566e-07
+
+   5.1481e-07
+
+   4.3759e-07
+
+   3.7195e-07
+
+   3.1616e-07
+
+   2.6874e-07
+
+   2.2843e-07
+
+   1.9416e-07
+
+   1.6504e-07
+
+   1.4028e-07
+
+   1.1924e-07
+
+   1.0135e-07
+
+   8.6151e-08
+
+   7.3228e-08
+
+   6.2244e-08
+
+   5.2907e-08
+
+   4.4971e-08
+
+   3.8225e-08
+
+   3.2492e-08
+
+   2.7618e-08
+
+   2.3475e-08
+
+   1.9954e-08
+
+   1.6961e-08
+
+   1.4417e-08
+
+   1.2254e-08
+
+   1.0416e-08
+
+   8.8537e-09
+
+   7.5256e-09
+
+   6.3968e-09
+
+   5.4373e-09
+
+   4.6217e-09
+
+   3.9284e-09
+
+   3.3392e-09
+
+   2.8383e-09
+
+   2.4125e-09
+
+   2.0507e-09
+
+   1.7431e-09
+
+   1.4816e-09
+
+   1.2594e-09
+
+   1.0705e-09
+
+   9.0989e-10
+
+   7.7340e-10
+
+   6.5739e-10
+
+   5.5879e-10
+
+   4.7497e-10
+
+   4.0372e-10
+
+   3.4316e-10
+
+   2.9169e-10
+
+   2.4794e-10
+
+   2.1075e-10
+
+   1.7913e-10
+
+   1.5226e-10
+
+   1.2942e-10
+
+   1.1001e-10
+
+   9.3509e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.5829
+
+    6.4211
+
+    5.3695
+
+    4.5494
+
+    3.8651
+
+    3.2853
+
+    2.7925
+
+    2.3737
+
+    2.0176
+
+    1.7150
+
+    1.4577
+
+    1.2391
+
+    1.0532
+
+    0.8952
+
+    0.7609
+
+    0.6468
+
+    0.5498
+
+    0.4673
+
+    0.3972
+
+    0.3376
+
+    0.2870
+
+    0.2439
+
+    0.2073
+
+    0.1762
+
+    0.1498
+
+    0.1273
+
+    0.1082
+
+    0.0920
+
+    0.0782
+
+    0.0665
+
+    0.0565
+
+    0.0480
+
+    0.0408
+
+    0.0347
+
+    0.0295
+
+    0.0251
+
+    0.0213
+
+    0.0181
+
+    0.0154
+
+    0.0131
+
+    0.0111
+
+    0.0095
+
+    0.0080
+
+    0.0068
+
+    0.0058
+
+    0.0049
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0013
+
+    0.0011
+
+   9.7169e-04
+
+   8.2593e-04
+
+   7.0204e-04
+
+   5.9674e-04
+
+   5.0723e-04
+
+   4.3114e-04
+
+   3.6647e-04
+
+   3.1150e-04
+
+   2.6478e-04
+
+   2.2506e-04
+
+   1.9130e-04
+
+   1.6261e-04
+
+   1.3821e-04
+
+   1.1748e-04
+
+   9.9860e-05
+
+   8.4881e-05
+
+   7.2149e-05
+
+   6.1327e-05
+
+   5.2128e-05
+
+   4.4308e-05
+
+   3.7662e-05
+
+   3.2013e-05
+
+   2.7211e-05
+
+   2.3129e-05
+
+   1.9660e-05
+
+   1.6711e-05
+
+   1.4204e-05
+
+   1.2074e-05
+
+   1.0263e-05
+
+   8.7232e-06
+
+   7.4147e-06
+
+   6.3025e-06
+
+   5.3571e-06
+
+   4.5536e-06
+
+   3.8705e-06
+
+   3.2899e-06
+
+   2.7965e-06
+
+   2.3770e-06
+
+   2.0204e-06
+
+   1.7174e-06
+
+   1.4598e-06
+
+   1.2408e-06
+
+   1.0547e-06
+
+   8.9648e-07
+
+   7.6201e-07
+
+   6.4771e-07
+
+   5.5055e-07
+
+   4.6797e-07
+
+   3.9777e-07
+
+   3.3811e-07
+
+   2.8739e-07
+
+   2.4428e-07
+
+   2.0764e-07
+
+   1.7649e-07
+
+   1.5002e-07
+
+   1.2752e-07
+
+   1.0839e-07
+
+   9.2131e-08
+
+   7.8311e-08
+
+   6.6565e-08
+
+   5.6580e-08
+
+   4.8093e-08
+
+   4.0879e-08
+
+   3.4747e-08
+
+   2.9535e-08
+
+   2.5105e-08
+
+   2.1339e-08
+
+   1.8138e-08
+
+   1.5417e-08
+
+   1.3105e-08
+
+   1.1139e-08
+
+   9.4683e-09
+
+   8.0480e-09
+
+   6.8408e-09
+
+   5.8147e-09
+
+   4.9425e-09
+
+   4.2011e-09
+
+   3.5710e-09
+
+   3.0353e-09
+
+   2.5800e-09
+
+   2.1930e-09
+
+   1.8641e-09
+
+   1.5845e-09
+
+   1.3468e-09
+
+   1.1448e-09
+
+   9.7305e-10
+
+   8.2709e-10
+
+   7.0303e-10
+
+   5.9757e-10
+
+   5.0794e-10
+
+   4.3175e-10
+
+   3.6699e-10
+
+   3.1194e-10
+
+   2.6515e-10
+
+   2.2537e-10
+
+   1.9157e-10
+
+   1.6283e-10
+
+   1.3841e-10
+
+   1.1765e-10
+
+   1.0000e-10
+
+   8.5000e-11
+
+Number of iterations for N=3000: 156
+Executing Jacobi method for N=6000:
+   12.2402
+
+    9.1007
+
+    7.5905
+
+    6.4355
+
+    5.4702
+
+    4.6496
+
+    3.9522
+
+    3.3593
+
+    2.8554
+
+    2.4271
+
+    2.0630
+
+    1.7536
+
+    1.4906
+
+    1.2670
+
+    1.0769
+
+    0.9154
+
+    0.7781
+
+    0.6614
+
+    0.5622
+
+    0.4778
+
+    0.4062
+
+    0.3452
+
+    0.2935
+
+    0.2494
+
+    0.2120
+
+    0.1802
+
+    0.1532
+
+    0.1302
+
+    0.1107
+
+    0.0941
+
+    0.0800
+
+    0.0680
+
+    0.0578
+
+    0.0491
+
+    0.0417
+
+    0.0355
+
+    0.0302
+
+    0.0256
+
+    0.0218
+
+    0.0185
+
+    0.0157
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0050
+
+    0.0043
+
+    0.0036
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9357e-04
+
+   8.4454e-04
+
+   7.1785e-04
+
+   6.1018e-04
+
+   5.1865e-04
+
+   4.4085e-04
+
+   3.7472e-04
+
+   3.1852e-04
+
+   2.7074e-04
+
+   2.3013e-04
+
+   1.9561e-04
+
+   1.6627e-04
+
+   1.4133e-04
+
+   1.2013e-04
+
+   1.0211e-04
+
+   8.6793e-05
+
+   7.3774e-05
+
+   6.2708e-05
+
+   5.3302e-05
+
+   4.5306e-05
+
+   3.8510e-05
+
+   3.2734e-05
+
+   2.7824e-05
+
+   2.3650e-05
+
+   2.0103e-05
+
+   1.7087e-05
+
+   1.4524e-05
+
+   1.2346e-05
+
+   1.0494e-05
+
+   8.9196e-06
+
+   7.5817e-06
+
+   6.4444e-06
+
+   5.4778e-06
+
+   4.6561e-06
+
+   3.9577e-06
+
+   3.3640e-06
+
+   2.8594e-06
+
+   2.4305e-06
+
+   2.0659e-06
+
+   1.7560e-06
+
+   1.4926e-06
+
+   1.2687e-06
+
+   1.0784e-06
+
+   9.1667e-07
+
+   7.7917e-07
+
+   6.6229e-07
+
+   5.6295e-07
+
+   4.7851e-07
+
+   4.0673e-07
+
+   3.4572e-07
+
+   2.9386e-07
+
+   2.4978e-07
+
+   2.1232e-07
+
+   1.8047e-07
+
+   1.5340e-07
+
+   1.3039e-07
+
+   1.1083e-07
+
+   9.4206e-08
+
+   8.0075e-08
+
+   6.8064e-08
+
+   5.7854e-08
+
+   4.9176e-08
+
+   4.1800e-08
+
+   3.5530e-08
+
+   3.0200e-08
+
+   2.5670e-08
+
+   2.1820e-08
+
+   1.8547e-08
+
+   1.5765e-08
+
+   1.3400e-08
+
+   1.1390e-08
+
+   9.6815e-09
+
+   8.2293e-09
+
+   6.9949e-09
+
+   5.9456e-09
+
+   5.0538e-09
+
+   4.2957e-09
+
+   3.6514e-09
+
+   3.1037e-09
+
+   2.6381e-09
+
+   2.2424e-09
+
+   1.9060e-09
+
+   1.6201e-09
+
+   1.3771e-09
+
+   1.1705e-09
+
+   9.9496e-10
+
+   8.4572e-10
+
+   7.1886e-10
+
+   6.1103e-10
+
+   5.1938e-10
+
+   4.4147e-10
+
+   3.7525e-10
+
+   3.1896e-10
+
+   2.7112e-10
+
+   2.3045e-10
+
+   1.9588e-10
+
+   1.6650e-10
+
+   1.4153e-10
+
+   1.2030e-10
+
+   1.0225e-10
+
+   8.6914e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2045
+
+   12.8742
+
+   10.7619
+
+    9.1327
+
+    7.7610
+
+    6.5968
+
+    5.6073
+
+    4.7662
+
+    4.0512
+
+    3.4436
+
+    2.9270
+
+    2.4880
+
+    2.1148
+
+    1.7976
+
+    1.5279
+
+    1.2987
+
+    1.1039
+
+    0.9383
+
+    0.7976
+
+    0.6779
+
+    0.5763
+
+    0.4898
+
+    0.4163
+
+    0.3539
+
+    0.3008
+
+    0.2557
+
+    0.2173
+
+    0.1847
+
+    0.1570
+
+    0.1335
+
+    0.1135
+
+    0.0964
+
+    0.0820
+
+    0.0697
+
+    0.0592
+
+    0.0503
+
+    0.0428
+
+    0.0364
+
+    0.0309
+
+    0.0263
+
+    0.0223
+
+    0.0190
+
+    0.0161
+
+    0.0137
+
+    0.0117
+
+    0.0099
+
+    0.0084
+
+    0.0072
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0020
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6571e-04
+
+   7.3585e-04
+
+   6.2548e-04
+
+   5.3165e-04
+
+   4.5191e-04
+
+   3.8412e-04
+
+   3.2650e-04
+
+   2.7753e-04
+
+   2.3590e-04
+
+   2.0051e-04
+
+   1.7044e-04
+
+   1.4487e-04
+
+   1.2314e-04
+
+   1.0467e-04
+
+   8.8969e-05
+
+   7.5624e-05
+
+   6.4280e-05
+
+   5.4638e-05
+
+   4.6442e-05
+
+   3.9476e-05
+
+   3.3555e-05
+
+   2.8521e-05
+
+   2.4243e-05
+
+   2.0607e-05
+
+   1.7516e-05
+
+   1.4888e-05
+
+   1.2655e-05
+
+   1.0757e-05
+
+   9.1433e-06
+
+   7.7718e-06
+
+   6.6060e-06
+
+   5.6151e-06
+
+   4.7729e-06
+
+   4.0569e-06
+
+   3.4484e-06
+
+   2.9311e-06
+
+   2.4915e-06
+
+   2.1177e-06
+
+   1.8001e-06
+
+   1.5301e-06
+
+   1.3006e-06
+
+   1.1055e-06
+
+   9.3965e-07
+
+   7.9871e-07
+
+   6.7890e-07
+
+   5.7706e-07
+
+   4.9051e-07
+
+   4.1693e-07
+
+   3.5439e-07
+
+   3.0123e-07
+
+   2.5605e-07
+
+   2.1764e-07
+
+   1.8499e-07
+
+   1.5724e-07
+
+   1.3366e-07
+
+   1.1361e-07
+
+   9.6568e-08
+
+   8.2083e-08
+
+   6.9770e-08
+
+   5.9305e-08
+
+   5.0409e-08
+
+   4.2848e-08
+
+   3.6421e-08
+
+   3.0957e-08
+
+   2.6314e-08
+
+   2.2367e-08
+
+   1.9012e-08
+
+   1.6160e-08
+
+   1.3736e-08
+
+   1.1676e-08
+
+   9.9243e-09
+
+   8.4356e-09
+
+   7.1703e-09
+
+   6.0947e-09
+
+   5.1805e-09
+
+   4.4034e-09
+
+   3.7429e-09
+
+   3.1815e-09
+
+   2.7043e-09
+
+   2.2986e-09
+
+   1.9538e-09
+
+   1.6608e-09
+
+   1.4116e-09
+
+   1.1999e-09
+
+   1.0199e-09
+
+   8.6693e-10
+
+   7.3689e-10
+
+   6.2635e-10
+
+   5.3240e-10
+
+   4.5254e-10
+
+   3.8466e-10
+
+   3.2696e-10
+
+   2.7792e-10
+
+   2.3623e-10
+
+   2.0079e-10
+
+   1.7068e-10
+
+   1.4507e-10
+
+   1.2331e-10
+
+   1.0482e-10
+
+   8.9094e-11
+
+Number of iterations for N=12000: 160
+Executing Gauss-Seidel method for N=500:
+    3.3350
+
+    2.4160
+
+    1.7606
+
+    1.2846
+
+    0.9362
+
+    0.6824
+
+    0.4974
+
+    0.3626
+
+    0.2643
+
+    0.1926
+
+    0.1404
+
+    0.1023
+
+    0.0746
+
+    0.0544
+
+    0.0396
+
+    0.0289
+
+    0.0211
+
+    0.0154
+
+    0.0112
+
+    0.0082
+
+    0.0059
+
+    0.0043
+
+    0.0032
+
+    0.0023
+
+    0.0017
+
+    0.0012
+
+   8.9166e-04
+
+   6.4994e-04
+
+   4.7375e-04
+
+   3.4532e-04
+
+   2.5171e-04
+
+   1.8347e-04
+
+   1.3374e-04
+
+   9.7481e-05
+
+   7.1055e-05
+
+   5.1793e-05
+
+   3.7753e-05
+
+   2.7518e-05
+
+   2.0058e-05
+
+   1.4621e-05
+
+   1.0657e-05
+
+   7.7682e-06
+
+   5.6623e-06
+
+   4.1273e-06
+
+   3.0085e-06
+
+   2.1929e-06
+
+   1.5984e-06
+
+   1.1651e-06
+
+   8.4927e-07
+
+   6.1904e-07
+
+   4.5123e-07
+
+   3.2890e-07
+
+   2.3974e-07
+
+   1.7475e-07
+
+   1.2738e-07
+
+   9.2847e-08
+
+   6.7677e-08
+
+   4.9331e-08
+
+   3.5958e-08
+
+   2.6210e-08
+
+   1.9105e-08
+
+   1.3926e-08
+
+   1.0151e-08
+
+   7.3989e-09
+
+   5.3932e-09
+
+   3.9311e-09
+
+   2.8654e-09
+
+   2.0887e-09
+
+   1.5224e-09
+
+   1.1097e-09
+
+   8.0890e-10
+
+   5.8961e-10
+
+   4.2978e-10
+
+   3.1327e-10
+
+   2.2835e-10
+
+   1.6644e-10
+
+   1.2132e-10
+
+   8.8433e-11
+
+Number of iterations for N=500: 78
+Executing Gauss-Seidel method for N=1000:
+    4.6767
+
+    3.4145
+
+    2.4880
+
+    1.8144
+
+    1.3233
+
+    0.9655
+
+    0.7045
+
+    0.5140
+
+    0.3750
+
+    0.2736
+
+    0.1997
+
+    0.1457
+
+    0.1063
+
+    0.0776
+
+    0.0566
+
+    0.0413
+
+    0.0301
+
+    0.0220
+
+    0.0160
+
+    0.0117
+
+    0.0085
+
+    0.0062
+
+    0.0045
+
+    0.0033
+
+    0.0024
+
+    0.0018
+
+    0.0013
+
+   9.3995e-04
+
+   6.8582e-04
+
+   5.0040e-04
+
+   3.6511e-04
+
+   2.6640e-04
+
+   1.9437e-04
+
+   1.4182e-04
+
+   1.0348e-04
+
+   7.5501e-05
+
+   5.5088e-05
+
+   4.0194e-05
+
+   2.9327e-05
+
+   2.1398e-05
+
+   1.5613e-05
+
+   1.1392e-05
+
+   8.3118e-06
+
+   6.0646e-06
+
+   4.4249e-06
+
+   3.2286e-06
+
+   2.3557e-06
+
+   1.7188e-06
+
+   1.2541e-06
+
+   9.1503e-07
+
+   6.6764e-07
+
+   4.8713e-07
+
+   3.5543e-07
+
+   2.5933e-07
+
+   1.8922e-07
+
+   1.3806e-07
+
+   1.0073e-07
+
+   7.3499e-08
+
+   5.3628e-08
+
+   3.9129e-08
+
+   2.8550e-08
+
+   2.0831e-08
+
+   1.5199e-08
+
+   1.1090e-08
+
+   8.0914e-09
+
+   5.9038e-09
+
+   4.3076e-09
+
+   3.1430e-09
+
+   2.2932e-09
+
+   1.6732e-09
+
+   1.2208e-09
+
+   8.9077e-10
+
+   6.4994e-10
+
+   4.7422e-10
+
+   3.4601e-10
+
+   2.5246e-10
+
+   1.8420e-10
+
+   1.3440e-10
+
+   9.8064e-11
+
+Number of iterations for N=1000: 79
+Executing Gauss-Seidel method for N=3000:
+    8.1942
+
+    5.8973
+
+    4.2997
+
+    3.1385
+
+    2.2901
+
+    1.6711
+
+    1.2194
+
+    0.8898
+
+    0.6493
+
+    0.4738
+
+    0.3457
+
+    0.2523
+
+    0.1841
+
+    0.1343
+
+    0.0980
+
+    0.0715
+
+    0.0522
+
+    0.0381
+
+    0.0278
+
+    0.0203
+
+    0.0148
+
+    0.0108
+
+    0.0079
+
+    0.0057
+
+    0.0042
+
+    0.0031
+
+    0.0022
+
+    0.0016
+
+    0.0012
+
+   8.6771e-04
+
+   6.3316e-04
+
+   4.6201e-04
+
+   3.3713e-04
+
+   2.4600e-04
+
+   1.7951e-04
+
+   1.3098e-04
+
+   9.5578e-05
+
+   6.9743e-05
+
+   5.0891e-05
+
+   3.7135e-05
+
+   2.7097e-05
+
+   1.9773e-05
+
+   1.4428e-05
+
+   1.0528e-05
+
+   7.6822e-06
+
+   5.6056e-06
+
+   4.0904e-06
+
+   2.9847e-06
+
+   2.1780e-06
+
+   1.5892e-06
+
+   1.1597e-06
+
+   8.4620e-07
+
+   6.1746e-07
+
+   4.5056e-07
+
+   3.2877e-07
+
+   2.3990e-07
+
+   1.7505e-07
+
+   1.2774e-07
+
+   9.3209e-08
+
+   6.8014e-08
+
+   4.9629e-08
+
+   3.6214e-08
+
+   2.6425e-08
+
+   1.9282e-08
+
+   1.4070e-08
+
+   1.0267e-08
+
+   7.4917e-09
+
+   5.4667e-09
+
+   3.9890e-09
+
+   2.9107e-09
+
+   2.1240e-09
+
+   1.5498e-09
+
+   1.1309e-09
+
+   8.2522e-10
+
+   6.0215e-10
+
+   4.3939e-10
+
+   3.2062e-10
+
+   2.3395e-10
+
+   1.7071e-10
+
+   1.2457e-10
+
+   9.0898e-11
+
+Number of iterations for N=3000: 81
+Executing Gauss-Seidel method for N=6000:
+   11.5216
+
+    8.3170
+
+    6.0720
+
+    4.4214
+
+    3.2189
+
+    2.3435
+
+    1.7063
+
+    1.2423
+
+    0.9045
+
+    0.6586
+
+    0.4795
+
+    0.3491
+
+    0.2542
+
+    0.1851
+
+    0.1347
+
+    0.0981
+
+    0.0714
+
+    0.0520
+
+    0.0379
+
+    0.0276
+
+    0.0201
+
+    0.0146
+
+    0.0106
+
+    0.0077
+
+    0.0056
+
+    0.0041
+
+    0.0030
+
+    0.0022
+
+    0.0016
+
+    0.0012
+
+   8.4020e-04
+
+   6.1173e-04
+
+   4.4539e-04
+
+   3.2428e-04
+
+   2.3610e-04
+
+   1.7190e-04
+
+   1.2516e-04
+
+   9.1127e-05
+
+   6.6348e-05
+
+   4.8307e-05
+
+   3.5171e-05
+
+   2.5607e-05
+
+   1.8644e-05
+
+   1.3575e-05
+
+   9.8834e-06
+
+   7.1960e-06
+
+   5.2392e-06
+
+   3.8146e-06
+
+   2.7773e-06
+
+   2.0221e-06
+
+   1.4723e-06
+
+   1.0719e-06
+
+   7.8046e-07
+
+   5.6824e-07
+
+   4.1373e-07
+
+   3.0123e-07
+
+   2.1932e-07
+
+   1.5968e-07
+
+   1.1626e-07
+
+   8.4648e-08
+
+   6.1630e-08
+
+   4.4872e-08
+
+   3.2671e-08
+
+   2.3787e-08
+
+   1.7319e-08
+
+   1.2609e-08
+
+   9.1807e-09
+
+   6.6843e-09
+
+   4.8667e-09
+
+   3.5434e-09
+
+   2.5799e-09
+
+   1.8784e-09
+
+   1.3676e-09
+
+   9.9573e-10
+
+   7.2497e-10
+
+   5.2784e-10
+
+   3.8431e-10
+
+   2.7981e-10
+
+   2.0372e-10
+
+   1.4833e-10
+
+   1.0800e-10
+
+   7.8629e-11
+
+Number of iterations for N=6000: 82
+Executing Gauss-Seidel method for N=12000:
+   16.3138
+
+   11.6720
+
+    8.5187
+
+    6.2091
+
+    4.5252
+
+    3.2984
+
+    2.4042
+
+    1.7524
+
+    1.2773
+
+    0.9310
+
+    0.6786
+
+    0.4946
+
+    0.3605
+
+    0.2628
+
+    0.1915
+
+    0.1396
+
+    0.1018
+
+    0.0742
+
+    0.0541
+
+    0.0394
+
+    0.0287
+
+    0.0209
+
+    0.0153
+
+    0.0111
+
+    0.0081
+
+    0.0059
+
+    0.0043
+
+    0.0031
+
+    0.0023
+
+    0.0017
+
+    0.0012
+
+   8.8628e-04
+
+   6.4600e-04
+
+   4.7087e-04
+
+   3.4321e-04
+
+   2.5017e-04
+
+   1.8234e-04
+
+   1.3291e-04
+
+   9.6877e-05
+
+   7.0613e-05
+
+   5.1470e-05
+
+   3.7516e-05
+
+   2.7345e-05
+
+   1.9932e-05
+
+   1.4528e-05
+
+   1.0589e-05
+
+   7.7186e-06
+
+   5.6260e-06
+
+   4.1008e-06
+
+   2.9890e-06
+
+   2.1787e-06
+
+   1.5880e-06
+
+   1.1575e-06
+
+   8.4370e-07
+
+   6.1497e-07
+
+   4.4825e-07
+
+   3.2672e-07
+
+   2.3815e-07
+
+   1.7358e-07
+
+   1.2652e-07
+
+   9.2223e-08
+
+   6.7220e-08
+
+   4.8997e-08
+
+   3.5713e-08
+
+   2.6031e-08
+
+   1.8974e-08
+
+   1.3830e-08
+
+   1.0081e-08
+
+   7.3477e-09
+
+   5.3557e-09
+
+   3.9037e-09
+
+   2.8454e-09
+
+   2.0740e-09
+
+   1.5117e-09
+
+   1.1019e-09
+
+   8.0316e-10
+
+   5.8542e-10
+
+   4.2671e-10
+
+   3.1103e-10
+
+   2.2670e-10
+
+   1.6524e-10
+
+   1.2044e-10
+
+   8.7792e-11
+
+Number of iterations for N=12000: 83
+Executing Jacobi method for N=500:
+    3.5111
+
+    2.6255
+
+    2.1902
+
+    1.8580
+
+    1.5806
+
+    1.3432
+
+    1.1417
+
+    0.9705
+
+    0.8249
+
+    0.7012
+
+    0.5960
+
+    0.5066
+
+    0.4306
+
+    0.3660
+
+    0.3111
+
+    0.2644
+
+    0.2248
+
+    0.1911
+
+    0.1624
+
+    0.1380
+
+    0.1173
+
+    0.0997
+
+    0.0848
+
+    0.0721
+
+    0.0612
+
+    0.0521
+
+    0.0443
+
+    0.0376
+
+    0.0320
+
+    0.0272
+
+    0.0231
+
+    0.0196
+
+    0.0167
+
+    0.0142
+
+    0.0121
+
+    0.0102
+
+    0.0087
+
+    0.0074
+
+    0.0063
+
+    0.0054
+
+    0.0045
+
+    0.0039
+
+    0.0033
+
+    0.0028
+
+    0.0024
+
+    0.0020
+
+    0.0017
+
+    0.0015
+
+    0.0012
+
+    0.0011
+
+   8.9535e-04
+
+   7.6105e-04
+
+   6.4689e-04
+
+   5.4986e-04
+
+   4.6738e-04
+
+   3.9727e-04
+
+   3.3768e-04
+
+   2.8703e-04
+
+   2.4398e-04
+
+   2.0738e-04
+
+   1.7627e-04
+
+   1.4983e-04
+
+   1.2736e-04
+
+   1.0825e-04
+
+   9.2015e-05
+
+   7.8213e-05
+
+   6.6481e-05
+
+   5.6509e-05
+
+   4.8032e-05
+
+   4.0828e-05
+
+   3.4703e-05
+
+   2.9498e-05
+
+   2.5073e-05
+
+   2.1312e-05
+
+   1.8115e-05
+
+   1.5398e-05
+
+   1.3088e-05
+
+   1.1125e-05
+
+   9.4564e-06
+
+   8.0379e-06
+
+   6.8322e-06
+
+   5.8074e-06
+
+   4.9363e-06
+
+   4.1958e-06
+
+   3.5665e-06
+
+   3.0315e-06
+
+   2.5768e-06
+
+   2.1903e-06
+
+   1.8617e-06
+
+   1.5825e-06
+
+   1.3451e-06
+
+   1.1433e-06
+
+   9.7183e-07
+
+   8.2605e-07
+
+   7.0215e-07
+
+   5.9682e-07
+
+   5.0730e-07
+
+   4.3121e-07
+
+   3.6652e-07
+
+   3.1155e-07
+
+   2.6481e-07
+
+   2.2509e-07
+
+   1.9133e-07
+
+   1.6263e-07
+
+   1.3823e-07
+
+   1.1750e-07
+
+   9.9874e-08
+
+   8.4893e-08
+
+   7.2159e-08
+
+   6.1335e-08
+
+   5.2135e-08
+
+   4.4315e-08
+
+   3.7668e-08
+
+   3.2017e-08
+
+   2.7215e-08
+
+   2.3133e-08
+
+   1.9663e-08
+
+   1.6713e-08
+
+   1.4206e-08
+
+   1.2075e-08
+
+   1.0264e-08
+
+   8.7245e-09
+
+   7.4158e-09
+
+   6.3034e-09
+
+   5.3579e-09
+
+   4.5542e-09
+
+   3.8711e-09
+
+   3.2904e-09
+
+   2.7969e-09
+
+   2.3773e-09
+
+   2.0207e-09
+
+   1.7176e-09
+
+   1.4600e-09
+
+   1.2410e-09
+
+   1.0548e-09
+
+   8.9661e-10
+
+   7.6212e-10
+
+   6.4780e-10
+
+   5.5063e-10
+
+   4.6804e-10
+
+   3.9783e-10
+
+   3.3816e-10
+
+   2.8743e-10
+
+   2.4432e-10
+
+   2.0767e-10
+
+   1.7652e-10
+
+   1.5004e-10
+
+   1.2754e-10
+
+   1.0840e-10
+
+   9.2144e-11
+
+Number of iterations for N=500: 150
+Executing Jacobi method for N=1000:
+    5.0141
+
+    3.7188
+
+    3.1005
+
+    2.6330
+
+    2.2381
+
+    1.9023
+
+    1.6169
+
+    1.3743
+
+    1.1682
+
+    0.9929
+
+    0.8440
+
+    0.7174
+
+    0.6098
+
+    0.5183
+
+    0.4406
+
+    0.3745
+
+    0.3183
+
+    0.2706
+
+    0.2300
+
+    0.1955
+
+    0.1662
+
+    0.1412
+
+    0.1201
+
+    0.1020
+
+    0.0867
+
+    0.0737
+
+    0.0627
+
+    0.0533
+
+    0.0453
+
+    0.0385
+
+    0.0327
+
+    0.0278
+
+    0.0236
+
+    0.0201
+
+    0.0171
+
+    0.0145
+
+    0.0123
+
+    0.0105
+
+    0.0089
+
+    0.0076
+
+    0.0064
+
+    0.0055
+
+    0.0047
+
+    0.0040
+
+    0.0034
+
+    0.0029
+
+    0.0024
+
+    0.0021
+
+    0.0018
+
+    0.0015
+
+    0.0013
+
+    0.0011
+
+   9.1609e-04
+
+   7.7868e-04
+
+   6.6187e-04
+
+   5.6259e-04
+
+   4.7820e-04
+
+   4.0647e-04
+
+   3.4550e-04
+
+   2.9368e-04
+
+   2.4963e-04
+
+   2.1218e-04
+
+   1.8035e-04
+
+   1.5330e-04
+
+   1.3031e-04
+
+   1.1076e-04
+
+   9.4146e-05
+
+   8.0024e-05
+
+   6.8021e-05
+
+   5.7818e-05
+
+   4.9145e-05
+
+   4.1773e-05
+
+   3.5507e-05
+
+   3.0181e-05
+
+   2.5654e-05
+
+   2.1806e-05
+
+   1.8535e-05
+
+   1.5755e-05
+
+   1.3392e-05
+
+   1.1383e-05
+
+   9.6754e-06
+
+   8.2241e-06
+
+   6.9905e-06
+
+   5.9419e-06
+
+   5.0506e-06
+
+   4.2930e-06
+
+   3.6491e-06
+
+   3.1017e-06
+
+   2.6364e-06
+
+   2.2410e-06
+
+   1.9048e-06
+
+   1.6191e-06
+
+   1.3762e-06
+
+   1.1698e-06
+
+   9.9433e-07
+
+   8.4518e-07
+
+   7.1841e-07
+
+   6.1065e-07
+
+   5.1905e-07
+
+   4.4119e-07
+
+   3.7501e-07
+
+   3.1876e-07
+
+   2.7095e-07
+
+   2.3030e-07
+
+   1.9576e-07
+
+   1.6640e-07
+
+   1.4144e-07
+
+   1.2022e-07
+
+   1.0219e-07
+
+   8.6859e-08
+
+   7.3830e-08
+
+   6.2756e-08
+
+   5.3343e-08
+
+   4.5341e-08
+
+   3.8540e-08
+
+   3.2759e-08
+
+   2.7845e-08
+
+   2.3668e-08
+
+   2.0118e-08
+
+   1.7100e-08
+
+   1.4535e-08
+
+   1.2355e-08
+
+   1.0502e-08
+
+   8.9265e-09
+
+   7.5875e-09
+
+   6.4494e-09
+
+   5.4820e-09
+
+   4.6597e-09
+
+   3.9607e-09
+
+   3.3666e-09
+
+   2.8616e-09
+
+   2.4324e-09
+
+   2.0675e-09
+
+   1.7574e-09
+
+   1.4938e-09
+
+   1.2697e-09
+
+   1.0793e-09
+
+   9.1737e-10
+
+   7.7977e-10
+
+   6.6280e-10
+
+   5.6338e-10
+
+   4.7888e-10
+
+   4.0704e-10
+
+   3.4599e-10
+
+   2.9409e-10
+
+   2.4998e-10
+
+   2.1248e-10
+
+   1.8061e-10
+
+   1.5352e-10
+
+   1.3049e-10
+
+   1.1092e-10
+
+   9.4278e-11
+
+Number of iterations for N=1000: 152
+Executing Jacobi method for N=3000:
+    8.6185
+
+    6.4286
+
+    5.3712
+
+    4.5584
+
+    3.8741
+
+    3.2926
+
+    2.7987
+
+    2.3789
+
+    2.0220
+
+    1.7187
+
+    1.4609
+
+    1.2418
+
+    1.0555
+
+    0.8972
+
+    0.7626
+
+    0.6482
+
+    0.5510
+
+    0.4683
+
+    0.3981
+
+    0.3384
+
+    0.2876
+
+    0.2445
+
+    0.2078
+
+    0.1766
+
+    0.1501
+
+    0.1276
+
+    0.1085
+
+    0.0922
+
+    0.0784
+
+    0.0666
+
+    0.0566
+
+    0.0481
+
+    0.0409
+
+    0.0348
+
+    0.0296
+
+    0.0251
+
+    0.0214
+
+    0.0182
+
+    0.0154
+
+    0.0131
+
+    0.0111
+
+    0.0095
+
+    0.0081
+
+    0.0068
+
+    0.0058
+
+    0.0049
+
+    0.0042
+
+    0.0036
+
+    0.0030
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0013
+
+    0.0011
+
+   9.7382e-04
+
+   8.2775e-04
+
+   7.0359e-04
+
+   5.9805e-04
+
+   5.0834e-04
+
+   4.3209e-04
+
+   3.6728e-04
+
+   3.1219e-04
+
+   2.6536e-04
+
+   2.2555e-04
+
+   1.9172e-04
+
+   1.6296e-04
+
+   1.3852e-04
+
+   1.1774e-04
+
+   1.0008e-04
+
+   8.5067e-05
+
+   7.2307e-05
+
+   6.1461e-05
+
+   5.2242e-05
+
+   4.4406e-05
+
+   3.7745e-05
+
+   3.2083e-05
+
+   2.7271e-05
+
+   2.3180e-05
+
+   1.9703e-05
+
+   1.6748e-05
+
+   1.4235e-05
+
+   1.2100e-05
+
+   1.0285e-05
+
+   8.7424e-06
+
+   7.4310e-06
+
+   6.3164e-06
+
+   5.3689e-06
+
+   4.5636e-06
+
+   3.8790e-06
+
+   3.2972e-06
+
+   2.8026e-06
+
+   2.3822e-06
+
+   2.0249e-06
+
+   1.7211e-06
+
+   1.4630e-06
+
+   1.2435e-06
+
+   1.0570e-06
+
+   8.9845e-07
+
+   7.6368e-07
+
+   6.4913e-07
+
+   5.5176e-07
+
+   4.6900e-07
+
+   3.9865e-07
+
+   3.3885e-07
+
+   2.8802e-07
+
+   2.4482e-07
+
+   2.0810e-07
+
+   1.7688e-07
+
+   1.5035e-07
+
+   1.2780e-07
+
+   1.0863e-07
+
+   9.2333e-08
+
+   7.8483e-08
+
+   6.6711e-08
+
+   5.6704e-08
+
+   4.8199e-08
+
+   4.0969e-08
+
+   3.4823e-08
+
+   2.9600e-08
+
+   2.5160e-08
+
+   2.1386e-08
+
+   1.8178e-08
+
+   1.5451e-08
+
+   1.3134e-08
+
+   1.1164e-08
+
+   9.4891e-09
+
+   8.0657e-09
+
+   6.8558e-09
+
+   5.8275e-09
+
+   4.9534e-09
+
+   4.2103e-09
+
+   3.5788e-09
+
+   3.0420e-09
+
+   2.5857e-09
+
+   2.1978e-09
+
+   1.8682e-09
+
+   1.5879e-09
+
+   1.3497e-09
+
+   1.1473e-09
+
+   9.7519e-10
+
+   8.2891e-10
+
+   7.0457e-10
+
+   5.9889e-10
+
+   5.0905e-10
+
+   4.3270e-10
+
+   3.6779e-10
+
+   3.1262e-10
+
+   2.6573e-10
+
+   2.2587e-10
+
+   1.9199e-10
+
+   1.6319e-10
+
+   1.3871e-10
+
+   1.1791e-10
+
+   1.0022e-10
+
+   8.5187e-11
+
+Number of iterations for N=3000: 156
+Executing Jacobi method for N=6000:
+   12.1823
+
+    9.0887
+
+    7.5917
+
+    6.4392
+
+    5.4728
+
+    4.6519
+
+    3.9540
+
+    3.3609
+
+    2.8567
+
+    2.4282
+
+    2.0640
+
+    1.7544
+
+    1.4912
+
+    1.2675
+
+    1.0774
+
+    0.9158
+
+    0.7784
+
+    0.6617
+
+    0.5624
+
+    0.4781
+
+    0.4063
+
+    0.3454
+
+    0.2936
+
+    0.2495
+
+    0.2121
+
+    0.1803
+
+    0.1533
+
+    0.1303
+
+    0.1107
+
+    0.0941
+
+    0.0800
+
+    0.0680
+
+    0.0578
+
+    0.0491
+
+    0.0418
+
+    0.0355
+
+    0.0302
+
+    0.0256
+
+    0.0218
+
+    0.0185
+
+    0.0157
+
+    0.0134
+
+    0.0114
+
+    0.0097
+
+    0.0082
+
+    0.0070
+
+    0.0059
+
+    0.0050
+
+    0.0043
+
+    0.0036
+
+    0.0031
+
+    0.0026
+
+    0.0022
+
+    0.0019
+
+    0.0016
+
+    0.0014
+
+    0.0012
+
+   9.9402e-04
+
+   8.4492e-04
+
+   7.1818e-04
+
+   6.1045e-04
+
+   5.1889e-04
+
+   4.4105e-04
+
+   3.7490e-04
+
+   3.1866e-04
+
+   2.7086e-04
+
+   2.3023e-04
+
+   1.9570e-04
+
+   1.6634e-04
+
+   1.4139e-04
+
+   1.2018e-04
+
+   1.0216e-04
+
+   8.6832e-05
+
+   7.3807e-05
+
+   6.2736e-05
+
+   5.3326e-05
+
+   4.5327e-05
+
+   3.8528e-05
+
+   3.2749e-05
+
+   2.7836e-05
+
+   2.3661e-05
+
+   2.0112e-05
+
+   1.7095e-05
+
+   1.4531e-05
+
+   1.2351e-05
+
+   1.0498e-05
+
+   8.9237e-06
+
+   7.5851e-06
+
+   6.4474e-06
+
+   5.4803e-06
+
+   4.6582e-06
+
+   3.9595e-06
+
+   3.3656e-06
+
+   2.8607e-06
+
+   2.4316e-06
+
+   2.0669e-06
+
+   1.7568e-06
+
+   1.4933e-06
+
+   1.2693e-06
+
+   1.0789e-06
+
+   9.1709e-07
+
+   7.7952e-07
+
+   6.6259e-07
+
+   5.6321e-07
+
+   4.7872e-07
+
+   4.0692e-07
+
+   3.4588e-07
+
+   2.9400e-07
+
+   2.4990e-07
+
+   2.1241e-07
+
+   1.8055e-07
+
+   1.5347e-07
+
+   1.3045e-07
+
+   1.1088e-07
+
+   9.4249e-08
+
+   8.0111e-08
+
+   6.8095e-08
+
+   5.7880e-08
+
+   4.9198e-08
+
+   4.1819e-08
+
+   3.5546e-08
+
+   3.0214e-08
+
+   2.5682e-08
+
+   2.1830e-08
+
+   1.8555e-08
+
+   1.5772e-08
+
+   1.3406e-08
+
+   1.1395e-08
+
+   9.6859e-09
+
+   8.2330e-09
+
+   6.9981e-09
+
+   5.9484e-09
+
+   5.0561e-09
+
+   4.2977e-09
+
+   3.6530e-09
+
+   3.1051e-09
+
+   2.6393e-09
+
+   2.2434e-09
+
+   1.9069e-09
+
+   1.6209e-09
+
+   1.3777e-09
+
+   1.1711e-09
+
+   9.9542e-10
+
+   8.4610e-10
+
+   7.1919e-10
+
+   6.1131e-10
+
+   5.1961e-10
+
+   4.4167e-10
+
+   3.7542e-10
+
+   3.1911e-10
+
+   2.7124e-10
+
+   2.3056e-10
+
+   1.9597e-10
+
+   1.6658e-10
+
+   1.4159e-10
+
+   1.2035e-10
+
+   1.0230e-10
+
+   8.6954e-11
+
+Number of iterations for N=6000: 158
+Executing Jacobi method for N=12000:
+   17.2111
+
+   12.8600
+
+   10.7413
+
+    9.1120
+
+    7.7437
+
+    6.5824
+
+    5.5950
+
+    4.7557
+
+    4.0424
+
+    3.4360
+
+    2.9206
+
+    2.4825
+
+    2.1101
+
+    1.7936
+
+    1.5246
+
+    1.2959
+
+    1.1015
+
+    0.9363
+
+    0.7958
+
+    0.6765
+
+    0.5750
+
+    0.4887
+
+    0.4154
+
+    0.3531
+
+    0.3002
+
+    0.2551
+
+    0.2169
+
+    0.1843
+
+    0.1567
+
+    0.1332
+
+    0.1132
+
+    0.0962
+
+    0.0818
+
+    0.0695
+
+    0.0591
+
+    0.0502
+
+    0.0427
+
+    0.0363
+
+    0.0308
+
+    0.0262
+
+    0.0223
+
+    0.0189
+
+    0.0161
+
+    0.0137
+
+    0.0116
+
+    0.0099
+
+    0.0084
+
+    0.0071
+
+    0.0061
+
+    0.0052
+
+    0.0044
+
+    0.0037
+
+    0.0032
+
+    0.0027
+
+    0.0023
+
+    0.0019
+
+    0.0017
+
+    0.0014
+
+    0.0012
+
+    0.0010
+
+   8.6381e-04
+
+   7.3424e-04
+
+   6.2410e-04
+
+   5.3049e-04
+
+   4.5092e-04
+
+   3.8328e-04
+
+   3.2579e-04
+
+   2.7692e-04
+
+   2.3538e-04
+
+   2.0007e-04
+
+   1.7006e-04
+
+   1.4455e-04
+
+   1.2287e-04
+
+   1.0444e-04
+
+   8.8774e-05
+
+   7.5458e-05
+
+   6.4139e-05
+
+   5.4518e-05
+
+   4.6340e-05
+
+   3.9389e-05
+
+   3.3481e-05
+
+   2.8459e-05
+
+   2.4190e-05
+
+   2.0562e-05
+
+   1.7477e-05
+
+   1.4856e-05
+
+   1.2627e-05
+
+   1.0733e-05
+
+   9.1233e-06
+
+   7.7548e-06
+
+   6.5916e-06
+
+   5.6028e-06
+
+   4.7624e-06
+
+   4.0480e-06
+
+   3.4408e-06
+
+   2.9247e-06
+
+   2.4860e-06
+
+   2.1131e-06
+
+   1.7961e-06
+
+   1.5267e-06
+
+   1.2977e-06
+
+   1.1031e-06
+
+   9.3759e-07
+
+   7.9695e-07
+
+   6.7741e-07
+
+   5.7580e-07
+
+   4.8943e-07
+
+   4.1602e-07
+
+   3.5361e-07
+
+   3.0057e-07
+
+   2.5549e-07
+
+   2.1716e-07
+
+   1.8459e-07
+
+   1.5690e-07
+
+   1.3336e-07
+
+   1.1336e-07
+
+   9.6356e-08
+
+   8.1903e-08
+
+   6.9617e-08
+
+   5.9175e-08
+
+   5.0299e-08
+
+   4.2754e-08
+
+   3.6341e-08
+
+   3.0890e-08
+
+   2.6256e-08
+
+   2.2318e-08
+
+   1.8970e-08
+
+   1.6125e-08
+
+   1.3706e-08
+
+   1.1650e-08
+
+   9.9025e-09
+
+   8.4171e-09
+
+   7.1546e-09
+
+   6.0814e-09
+
+   5.1692e-09
+
+   4.3938e-09
+
+   3.7347e-09
+
+   3.1745e-09
+
+   2.6983e-09
+
+   2.2936e-09
+
+   1.9495e-09
+
+   1.6571e-09
+
+   1.4085e-09
+
+   1.1973e-09
+
+   1.0177e-09
+
+   8.6502e-10
+
+   7.3527e-10
+
+   6.2498e-10
+
+   5.3123e-10
+
+   4.5155e-10
+
+   3.8382e-10
+
+   3.2624e-10
+
+   2.7731e-10
+
+   2.3571e-10
+
+   2.0035e-10
+
+   1.7030e-10
+
+   1.4476e-10
+
+   1.2304e-10
+
+   1.0459e-10
+
+   8.8898e-11
+
+Number of iterations for N=12000: 160
+Executing Gauss-Seidel method for N=500:
+    3.3695
+
+    2.3797
+
+    1.7415
+
+    1.2659
+
+    0.9206
+
+    0.6693
+
+    0.4866
+
+    0.3538
+
+    0.2573
+
+    0.1871
+
+    0.1360
+
+    0.0989
+
+    0.0719
+
+    0.0523
+
+    0.0380
+
+    0.0276
+
+    0.0201
+
+    0.0146
+
+    0.0106
+
+    0.0077
+
+    0.0056
+
+    0.0041
+
+    0.0030
+
+    0.0022
+
+    0.0016
+
+    0.0011
+
+   8.2962e-04
+
+   6.0320e-04
+
+   4.3857e-04
+
+   3.1888e-04
+
+   2.3185e-04
+
+   1.6857e-04
+
+   1.2257e-04
+
+   8.9117e-05
+
+   6.4795e-05
+
+   4.7111e-05
+
+   3.4254e-05
+
+   2.4905e-05
+
+   1.8108e-05
+
+   1.3166e-05
+
+   9.5729e-06
+
+   6.9602e-06
+
+   5.0607e-06
+
+   3.6795e-06
+
+   2.6753e-06
+
+   1.9452e-06
+
+   1.4143e-06
+
+   1.0283e-06
+
+   7.4767e-07
+
+   5.4361e-07
+
+   3.9525e-07
+
+   2.8738e-07
+
+   2.0895e-07
+
+   1.5192e-07
+
+   1.1046e-07
+
+   8.0314e-08
+
+   5.8395e-08
+
+   4.2458e-08
+
+   3.0870e-08
+
+   2.2445e-08
+
+   1.6319e-08
+
+   1.1866e-08
+
+   8.6272e-09
+
+   6.2727e-09
+
+   4.5608e-09
+
+   3.3161e-09
+
+   2.4110e-09
+
+   1.7530e-09
+
+   1.2746e-09
+
+   9.2673e-10
+
+   6.7381e-10
+
+   4.8992e-10
+
+   3.5621e-10
+
+   2.5899e-10
+
+   1.8831e-10
+
+   1.3692e-10
+
+   9.9549e-11
+
+Number of iterations for N=500: 77
+Executing Gauss-Seidel method for N=1000:
+    4.6449
+
+    3.3972
+
+    2.4947
+
+    1.8156
+
+    1.3206
+
+    0.9606
+
+    0.6988
+
+    0.5083
+
+    0.3698
+
+    0.2690
+
+    0.1957
+
+    0.1423
+
+    0.1035
+
+    0.0753
+
+    0.0548
+
+    0.0398
+
+    0.0290
+
+    0.0211
+
+    0.0153
+
+    0.0112
+
+    0.0081
+
+    0.0059
+
+    0.0043
+
+    0.0031
+
+    0.0023
+
+    0.0017
+
+    0.0012
+
+   8.7465e-04
+
+   6.3624e-04
+
+   4.6281e-04
+
+   3.3666e-04
+
+   2.4489e-04
+
+   1.7814e-04
+
+   1.2958e-04
+
+   9.4260e-05
+
+   6.8567e-05
+
+   4.9877e-05
+
+   3.6282e-05
+
+   2.6392e-05
+
+   1.9198e-05
+
+   1.3965e-05
+
+   1.0158e-05
+
+   7.3895e-06
+
+   5.3752e-06
+
+   3.9101e-06
+
+   2.8443e-06
+
+   2.0690e-06
+
+   1.5050e-06
+
+   1.0948e-06
+
+   7.9636e-07
+
+   5.7929e-07
+
+   4.2139e-07
+
+   3.0652e-07
+
+   2.2297e-07
+
+   1.6219e-07
+
+   1.1798e-07
+
+   8.5824e-08
+
+   6.2430e-08
+
+   4.5413e-08
+
+   3.3034e-08
+
+   2.4030e-08
+
+   1.7480e-08
+
+   1.2715e-08
+
+   9.2492e-09
+
+   6.7280e-09
+
+   4.8941e-09
+
+   3.5601e-09
+
+   2.5897e-09
+
+   1.8838e-09
+
+   1.3703e-09
+
+   9.9678e-10
+
+   7.2508e-10
+
+   5.2744e-10
+
+   3.8367e-10
+
+   2.7909e-10
+
+   2.0301e-10
+
+   1.4768e-10
+
+   1.0742e-10
+
+   7.8142e-11
+
+Number of iterations for N=1000: 79
+Executing Gauss-Seidel method for N=3000:
+    8.1215
+
+    5.9716
+
+    4.3504
+
+    3.1654
+
+    2.3031
+
+    1.6756
+
+    1.2190
+
+    0.8869
+
+    0.6452
+
+    0.4694
+
+    0.3415
+
+    0.2485
+
+    0.1808
+
+    0.1315
+
+    0.0957
+
+    0.0696
+
+    0.0506
+
+    0.0368
+
+    0.0268
+
+    0.0195
+
+    0.0142
+
+    0.0103
+
+    0.0075
+
+    0.0055
+
+    0.0040
+
+    0.0029
+
+    0.0021
+
+    0.0015
+
+    0.0011
+
+   8.1012e-04
+
+   5.8938e-04
+
+   4.2879e-04
+
+   3.1196e-04
+
+   2.2696e-04
+
+   1.6512e-04
+
+   1.2013e-04
+
+   8.7396e-05
+
+   6.3583e-05
+
+   4.6258e-05
+
+   3.3654e-05
+
+   2.4484e-05
+
+   1.7813e-05
+
+   1.2959e-05
+
+   9.4283e-06
+
+   6.8594e-06
+
+   4.9904e-06
+
+   3.6306e-06
+
+   2.6414e-06
+
+   1.9217e-06
+
+   1.3981e-06
+
+   1.0171e-06
+
+   7.3999e-07
+
+   5.3836e-07
+
+   3.9167e-07
+
+   2.8495e-07
+
+   2.0731e-07
+
+   1.5082e-07
+
+   1.0973e-07
+
+   7.9831e-08
+
+   5.8079e-08
+
+   4.2254e-08
+
+   3.0741e-08
+
+   2.2365e-08
+
+   1.6271e-08
+
+   1.1838e-08
+
+   8.6122e-09
+
+   6.2656e-09
+
+   4.5584e-09
+
+   3.3163e-09
+
+   2.4127e-09
+
+   1.7553e-09
+
+   1.2770e-09
+
+   9.2908e-10
+
+   6.7593e-10
+
+   4.9176e-10
+
+   3.5777e-10
+
+   2.6029e-10
+
+   1.8937e-10
+
+   1.3777e-10
+
+   1.0023e-10
+
+   7.2920e-11
+
+Number of iterations for N=3000: 81
+Executing Gauss-Seidel method for N=6000:
+   11.5455
+
+    8.3635
+
+    6.1171
+
+    4.4579
+
+    3.2480
+
+    2.3668
+
+    1.7246
+
+    1.2567
+
+    0.9158
+
+    0.6673
+
+    0.4863
+
+    0.3543
+
+    0.2582
+
+    0.1882
+
+    0.1371
+
+    0.0999
+
+    0.0728
+
+    0.0531
+
+    0.0387
+
+    0.0282
+
+    0.0205
+
+    0.0150
+
+    0.0109
+
+    0.0079
+
+    0.0058
+
+    0.0042
+
+    0.0031
+
+    0.0022
+
+    0.0016
+
+    0.0012
+
+   8.6649e-04
+
+   6.3141e-04
+
+   4.6010e-04
+
+   3.3527e-04
+
+   2.4431e-04
+
+   1.7803e-04
+
+   1.2973e-04
+
+   9.4531e-05
+
+   6.8884e-05
+
+   5.0195e-05
+
+   3.6577e-05
+
+   2.6653e-05
+
+   1.9422e-05
+
+   1.4153e-05
+
+   1.0313e-05
+
+   7.5150e-06
+
+   5.4761e-06
+
+   3.9904e-06
+
+   2.9078e-06
+
+   2.1189e-06
+
+   1.5440e-06
+
+   1.1251e-06
+
+   8.1986e-07
+
+   5.9743e-07
+
+   4.3534e-07
+
+   3.1723e-07
+
+   2.3116e-07
+
+   1.6845e-07
+
+   1.2275e-07
+
+   8.9444e-08
+
+   6.5177e-08
+
+   4.7494e-08
+
+   3.4609e-08
+
+   2.5219e-08
+
+   1.8377e-08
+
+   1.3391e-08
+
+   9.7580e-09
+
+   7.1106e-09
+
+   5.1814e-09
+
+   3.7757e-09
+
+   2.7513e-09
+
+   2.0049e-09
+
+   1.4609e-09
+
+   1.0646e-09
+
+   7.7574e-10
+
+   5.6527e-10
+
+   4.1191e-10
+
+   3.0016e-10
+
+   2.1872e-10
+
+   1.5938e-10
+
+   1.1614e-10
+
+   8.4630e-11
+
+Number of iterations for N=6000: 82
+Executing Gauss-Seidel method for N=12000:
+   16.3406
+
+   11.7312
+
+    8.5775
+
+    6.2505
+
+    4.5549
+
+    3.3196
+
+    2.4193
+
+    1.7632
+
+    1.2851
+
+    0.9366
+
+    0.6826
+
+    0.4975
+
+    0.3626
+
+    0.2642
+
+    0.1926
+
+    0.1404
+
+    0.1023
+
+    0.0745
+
+    0.0543
+
+    0.0396
+
+    0.0289
+
+    0.0210
+
+    0.0153
+
+    0.0112
+
+    0.0081
+
+    0.0059
+
+    0.0043
+
+    0.0032
+
+    0.0023
+
+    0.0017
+
+    0.0012
+
+   8.8923e-04
+
+   6.4808e-04
+
+   4.7233e-04
+
+   3.4423e-04
+
+   2.5088e-04
+
+   1.8284e-04
+
+   1.3326e-04
+
+   9.7119e-05
+
+   7.0781e-05
+
+   5.1586e-05
+
+   3.7596e-05
+
+   2.7400e-05
+
+   1.9970e-05
+
+   1.4554e-05
+
+   1.0607e-05
+
+   7.7305e-06
+
+   5.6340e-06
+
+   4.1061e-06
+
+   2.9926e-06
+
+   2.1810e-06
+
+   1.5895e-06
+
+   1.1585e-06
+
+   8.4430e-07
+
+   6.1533e-07
+
+   4.4846e-07
+
+   3.2684e-07
+
+   2.3820e-07
+
+   1.7360e-07
+
+   1.2652e-07
+
+   9.2211e-08
+
+   6.7204e-08
+
+   4.8979e-08
+
+   3.5696e-08
+
+   2.6016e-08
+
+   1.8960e-08
+
+   1.3818e-08
+
+   1.0071e-08
+
+   7.3398e-09
+
+   5.3493e-09
+
+   3.8986e-09
+
+   2.8413e-09
+
+   2.0708e-09
+
+   1.5092e-09
+
+   1.0999e-09
+
+   8.0163e-10
+
+   5.8423e-10
+
+   4.2579e-10
+
+   3.1032e-10
+
+   2.2616e-10
+
+   1.6483e-10
+
+   1.2013e-10
+
+   8.7551e-11
+
+Number of iterations for N=12000: 83
