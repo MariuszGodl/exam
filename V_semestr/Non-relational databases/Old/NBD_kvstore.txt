@@ -1,0 +1,71 @@
+three objects belonging to some class:
+
+{"ID" : 1, "Name" : "Manchester City", "Country" : "England", "Squad_worth" : 1000000000}
+
+{"ID" : 2, "Name" : "Legia Warsaw", "Country" : "Poland", "Squad_worth" : 30000000}
+
+{"ID" : 3, "Name" : "AS Monaco", "Country" : "France", "Squad_worth" : 600000000}
+
+main key: "ID"
+
+alternate key: "Name"
+
+ 
+
+ 
+
+ 
+
+a) objects with key-value index view
+
+/1 -value {"Name" : "Manchester City", "Country" : "England", "Squad_worth" : 1000000000}
+
+/2 -value {"Name" : "Legia Warsaw", "Country" : "Poland", "Squad_worth" : 30000000}
+
+/3 -value {"Name" : "AS Monaco", "Country" : "France", "Squad_worth" : 600000000}
+
+ 
+
+/clubIV/Manchester City: 1
+
+/clubIV/Legia Warsaw: 2
+
+/clubIV/AS Monaco: 3
+
+ 
+
+ 
+
+ 
+
+b) atomic values with key-only index view
+
+/1/-/Name: "Manchester City"
+
+/1/-/Country: "England"
+
+/1/-/Squad_worth: 1000000000
+
+ 
+
+/2/-/Name: "Legia Warsaw"
+
+/2/-/Country: "Poland"
+
+/2/-/Squad_worth: 30000000
+
+ 
+
+/3/-/Name: "AS Monaco"
+
+/3/-/Country: "France"
+
+/3/-/Squad_worth: 600000000
+
+ 
+
+/clubIV/Manchester City/-/1: ""
+
+/clubIV/Legia Warsaw/-/2: ""
+
+/clubIV/AS Monaco/-/3: ""

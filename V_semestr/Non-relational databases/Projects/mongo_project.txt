@@ -1,0 +1,173 @@
+# ustawianie config servera
+mongod --configsvr --replSet conf --dbpath data/conf --port 27020
+mongo --port 27020
+rs.initiate({_id: "conf", configsvr: true, members: [{_id: 0, host: "localhost:27020"}]})
+
+
+# stawianie serverow
+mongod --shardsvr --replSet sh1 --dbpath data/sh1 --port 27021
+mongod --shardsvr --replSet sh2 --dbpath data/sh2 --port 27022
+mongod --replSet sh1 --dbpath data/cp1 --port 27024
+mongod --replSet sh2 --dbpath data/cp2 --port 27025
+
+
+# pierwszy shard - primary; 2 kopie danych
+mongo --port 27021
+rs.initiate({_id: "sh1", members: [{_id: 0, host: "localhost:27021"}]})
+rs.add("localhost:27024")
+use cartoons
+
+
+# drugi shard - zwykly; 2 kopie danych
+mongo --port 27022
+rs.initiate({_id: "sh2", members: [{_id: 0, host: "localhost:27022"}]})
+rs.add("localhost:27025")
+use cartoons
+
+
+# stawianie routera
+mongos --configdb conf/localhost:27020
+
+
+# laczenie shardow
+mongo
+sh.addShard("sh1/localhost:27021")
+sh.addShard("sh2/localhost:27022")
+sh.enableSharding("cartoons", "sh1")
+use cartoons
+
+
+# poshardowana kolekcja - czesc Jasonow na jednym shardzie, czesc na drugim
+sh.shardCollection("cartoons.Cartoons", {id: "hashed"})
+db.Characters.insertMany([
+{
+        'id': 1,
+	'cartoon_id': 1,
+        'cname': 'Phineas',
+	'surname': 'Flynn',
+	'voice': 'Vincent Martella',
+	'pet': 'Perry',
+},
+{
+        'id': 2,
+	'cartoon_id': 1,
+        'cname': 'Ferb',
+	'surname': 'Fletcher',
+	'voice': 'Thomas Sangster',
+	'pet': 'Perry',
+},
+{
+        'id': 3,
+	'cartoon_id': 1,
+        'cname': 'Perry',
+	'surname': 'the Platypus',
+	'voice': 'Dee Bradley Baker',
+},
+{
+        'id': 4,
+	'cartoon_id': 2,
+        'cname': 'Jake',
+	'surname': 'Long',
+	'voice': 'Dante Basco',
+},
+{
+        'id': 5,
+	'cartoon_id': 3,
+        'cname': 'Kimberly Ann',
+	'surname': 'Possible',
+	'voice': 'Christy Carlson Romano',
+},
+{
+        'id': 6,
+	'cartoon_id': 3,
+        'cname': 'Ronald',
+	'surname': 'Stoppable',
+	'voice': 'Will Friedle',
+}
+])
+
+
+# nieposhardowana kolekcja - wszystkie Jasony na primary shardzie
+db.Cartoons.insertMany([
+{
+        'id': 1,
+        'name': 'Phineas and Ferb',
+	'genre': 'comedy musical',
+	'origin': 'United States',
+	'language': 'English',
+	'creators': {
+		'name': 'Dan Povenmire', 
+		'name': 'Jeff Marsh'
+	},
+	'noepisodes': 222,
+	'theme': 'Today Is Gonna Be a Great Day',
+},
+{
+        'id': 2,
+        'name': 'American Dragon: Jake Long',
+	'genre': 'action-adventure',
+	'origin': 'United States',
+	'language': 'English',
+	'creators': {
+		'name': 'Jeff Goode' 
+	},
+	'noepisodes': 52,
+	'theme': 'The Chosen One',
+},
+{
+        'id': 3,
+        'name': 'Kim Possible',
+	'genre': 'action',
+	'origin': 'United States',
+	'language': 'English',
+	'creators': {
+		'name': 'Bob Schooley',
+		'name': 'Mark McCorkle' 
+	},
+	'noepisodes': 87,
+	'theme': 'Call Me, Beep Me!',
+}
+])
+
+
+1. cartoons and details about their characters
+db.Cartoons.aggregate([
+	{
+	$lookup: {
+				from: "Characters",
+				let: {"id": "$id"},
+				pipeline:[
+					{"$match":{"$expr":{"$eq": ["$cartoon_id","$$id"]}}},
+					{"$project":{
+					"name":1,
+					"cname":1,
+					"surname":1,
+					"_id":0}}
+				],
+				as: "cartoon_details"
+		}
+	},                     	
+	{
+		"$unwind": "$cartoon_details"
+	},
+	{
+		"$project": {
+			"name":1,
+			"cartoon_details.cname":1,
+			"cartoon_details.surname":1,
+			"_id":0
+		}
+	}
+]).pretty()
+
+2. cartoons created by Jeff Goode
+db.Cartoons.find({'creators.name': 'Jeff Goode'}, {_id: 0, "name": 1, "origin": 1, "language": 1}).pretty()
+
+3. Perry's owners
+db.Characters.find({'pet': 'Perry'}, {_id: 0, "cname": 1, "surname": 1}).pretty()
+
+4. number of episodes greater than 70
+db.Cartoons.find({$and: [{'noepisodes': {$gt: 70}}]}).pretty()
+
+5. characters who don't have a pet
+db.Characters.find({$or: [{pet:null}, {pet: {$size: 0}}]}).pretty()

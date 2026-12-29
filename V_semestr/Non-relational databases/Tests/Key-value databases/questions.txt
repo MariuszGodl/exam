@@ -1,0 +1,48 @@
+Q1
+    Wybierz wszystkie poprawne:
+    RDB ...
+    a.
+    ... works by saving a snapshot of a database to disk periodically.
+    b.
+    ... ensures no data can be lost in case of failure.
+    c.
+    ... is convenient for use as a backup.
+    d.
+    ... logs every operation of the database to disk.
+
+Q2
+    Data written to a slave node (in Redis replication) is propagated to its replicas.
+    Using a hash function for a key-value store can result in the following problem:
+
+    a.
+    long time to calculate value positions
+    b.
+    assigning the same position for different key values
+    c.
+    reducing the number of possible key values
+    d.
+    reducing the maximal length of a key
+
+
+Q3
+    AOF ...
+    a.
+    ... logs every database operation to disk.
+    b.
+    ... can influence performance differently depending on the configuration.
+    c.
+    ... works by saving a database state to disk periodically.
+    d.
+    ... produces a file that requires periodical compacting.
+
+
+Q4
+    Data can be migrated between master nodes of a Redis cluster (by moving the hash slot it is assigned to to a different master node).
+    Prawda
+    Fałsz
+
+
+Q5
+    If replication master fails (in Redis replication), new master will be chosen.
+    Prawda
+    Fałsz
