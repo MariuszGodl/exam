@@ -1,8 +1,5 @@
 .venv/
 build/
-!/build/
-/build/*
-!/build/*.pdf
 *.synctex.gz
 
 # files over GitHub's 100 MB limit (kept locally only)

@@ -10,11 +10,11 @@ Shared repository with answers to the diploma exam questions ("Intelligent data 
 | `resources/` | Extra sources (books, notes) and helper assets (LaTeX templates/styles). | Add only. |
 | `questions.pdf` / `questions.txt` | Official question list / the same as plain text (the working copy). | Only when the official list changes. |
 | `name_answers.tex` | **Template for personal documents**: empty skeleton with the current preamble. | Update when the preamble or question list changes. |
-| `<name>_answers.tex` | **Your personal answers document**, e.g. `mariusz_answers.tex`. PDF: `build/<name>_answers.pdf`. | Only its owner. |
-| `answers.tex` | **Shared, merged answers document.** PDF: `build/answers.pdf`. | Everyone, via merges (see below). |
+| `<name>_answers.tex` | **Your personal answers document**, e.g. `mariusz_answers.tex`. PDF: `<name>_answers.pdf`. | Only its owner. |
+| `answers.tex` | **Shared, merged answers document.** PDF: `answers.pdf`. | Everyone, via merges (see below). |
 | `figures/` | Figures used by all answer documents, named `q<ID>-<short-name>.<ext>`. | Everyone. |
 | `scripts/` | Matplotlib scripts that generate figures, named `q<ID>-<short-name>.py`. | Everyone. |
-| `build/` | Shared output directory for all documents: PDFs plus aux files (`.aux`, `.log`, `.toc`, …). | Generated; only the PDFs are in git. |
+| `build/` | Shared directory for build artefacts of all documents (`.aux`, `.log`, `.toc`, …). PDFs go to the root. | Generated; not in git. |
 | `.github/` | Copilot agent instructions and skills. | Discuss changes first. |
 
 ## Where to put data
@@ -61,7 +61,7 @@ Every answer, and every answer part for scenario questions, ends with a `discuss
 
 ### Building
 
-All documents share one `build/` folder for **all** compiled output (PDF, aux files, synctex). Files are named after the document (`build/answers.pdf`, `build/mariusz_answers.aux`, …), so they don't clash. Nothing is written to the repository root. This is configured in [.latexmkrc](.latexmkrc). The VS Code LaTeX Workshop extension uses the same setup through [.vscode/settings.json](.vscode/settings.json), so building on save also goes to `build/`.
+PDFs are written to the repository root (`answers.pdf`, `mariusz_answers.pdf`, …). All other compiled output (aux, log, toc, …) goes to the shared `build/` folder, named after the document so files don't clash. The only exception is `<doc>.synctex.gz`, which stays next to its PDF so editor SyncTeX works (it is git-ignored). This is configured in [.latexmkrc](.latexmkrc). The VS Code LaTeX Workshop extension uses the same setup through [.vscode/settings.json](.vscode/settings.json).
 
 ```bash
 latexmk                      # builds answers.tex and every *_answers.tex (except the template)
@@ -69,16 +69,16 @@ latexmk <name>_answers.tex   # builds only your document
 latexmk -c                   # removes aux files (keeps PDFs)
 ```
 
-Without `latexmk`, run `pdflatex -output-directory=build <doc>.tex` twice.
+Without `latexmk`, run `pdflatex -output-directory=build <doc>.tex` twice, then move `build/<doc>.pdf` to the root.
 
-Commit the `.tex` and the rebuilt `build/<doc>.pdf`. The rest of `build/` and `*.synctex.gz` are ignored by git.
+Commit the `.tex` and the rebuilt `<doc>.pdf`. `build/` and `*.synctex.gz` are ignored by git.
 
 ### Merging into the shared `answers.tex`
 
 1. Pull the latest changes.
 2. Copy finished answers (the whole `\question{...}` / `\answerpart{...}` block) from your `<name>_answers.tex` into `answers.tex`, replacing the `% TODO: answer` placeholder.
 3. If the question already has an answer in `answers.tex`, merge the content instead of overwriting it, and keep all `\source{}{}` lines.
-4. Build `answers.tex`, check that it compiles, and commit `answers.tex` + `build/answers.pdf` in a separate commit (e.g. `merge: K3, ETI-P2 from mariusz`).
+4. Build `answers.tex`, check that it compiles, and commit `answers.tex` + `answers.pdf` in a separate commit (e.g. `merge: K3, ETI-P2 from mariusz`).
 
 Do not reorder or delete questions in `answers.tex`. The order follows `questions.txt`.
 

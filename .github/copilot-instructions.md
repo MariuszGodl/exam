@@ -13,7 +13,8 @@
 - `<name>_answers.tex` – each contributor's personal LaTeX document (e.g. `mariusz_answers.tex`): every question followed by its sources and answer. Answers may be empty and get filled over time.
 - `name_answers.tex` – empty template for new personal files (`cp name_answers.tex <name>_answers.tex`). Never write answers into it. Keep its preamble and question list in sync with `answers.tex`.
 - `answers.tex` – the shared, merged document. Same structure and preamble as the personal files.
-- `build/` – shared output directory for all documents: PDFs (`build/<doc>.pdf`, committed) and aux files (not in git). Never write build output to the root.
+- `<doc>.pdf` – compiled PDFs live in the root (committed).
+- `build/` – shared directory for all other build artefacts (aux, log, toc, …; not in git). Never write them to the root (except the git-ignored `<doc>.synctex.gz` next to the PDF).
 - `figures/` – all figures used in the answer documents (generated or extracted), named `q<ID>-<short-name>.<ext>`.
 
 **Target document:** write answers into the contributor's own `<name>_answers.tex` ("the answers file" in the skills). If you don't know which contributor you are working for, ask. Edit the shared `answers.tex` only when explicitly asked to merge answers into it. See `README.md` for the contributor workflow.

@@ -1,5 +1,6 @@
 {
-  "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%/build",
+  "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%",
+  "latex-workshop.latex.auxDir": "%WORKSPACE_FOLDER%/build",
   "latex-workshop.latex.recipe.default": "latexmk (latexmkrc)",
   "latex-workshop.latex.recipes": [
     { "name": "latexmk (latexmkrc)", "tools": ["latexmk_rconly"] }
