@@ -1,0 +1,178 @@
+load( file = "C:/Users/agole/Desktop/Diagnoza-master/data/gospodarstwaDict.rda")
+load( file = "C:/Users/agole/Desktop/Diagnoza-master/data/gospodarstwa.rda")
+load( file = "C:/Users/agole/Desktop/Diagnoza-master/data/osoby.rda")
+load( file = "C:/Users/agole/Desktop/Diagnoza-master/data/osobyDict.rda")
+library(devtools)
+library(weights)
+library(e1071)
+library(UsingR)
+library(Weighted.Desc.Stat)
+library(TAM)
+#####################################################
+#Adrian Goleba :***				    #
+# Jaki jest najnizszy miesieczny dochód netto       #
+#w zl potrzebny do zwiazania                        #
+#konca z koncem przez Pana(i) gospodarstwo domowe?  #
+######################################################
+#DZIA£ L. SYTUACJA DOCHODOWA->pyt 1 i 2 – w przypadku#
+#kategorycznej odmowy wpisujemy 99999                #      
+######################################################
+tmp<-gospodarstwa[,c("f2015", "waga_gd_2015","hl4")]
+tmp$hl4[tmp$hl4==99999]<-NA
+tmp<-na.omit(tmp)
+
+lowest_income<-tmp$hl4
+weights = tmp$waga_gd_2015
+
+wtd.hist(lowest_income,weights,breaks=50,main ="Histogram of Lowest Income",xlab = "Income" )
+
+weighted_mean<-wtd.mean(lowest_income,weights)
+
+quartile_1<-wtd.quantile(lowest_income,weights,0.25)
+median<-wtd.quantile(lowest_income,weights,0.50)
+quartile_3<-wtd.quantile(lowest_income,weights,0.75)
+
+percentile_5th<-wtd.quantile(lowest_income,weights,0.05)
+percentile_95th<-wtd.quantile(lowest_income,weights,0.95)
+
+
+weighted_sd<-weighted_sd(lowest_income,weights)
+
+
+weighted_skewness2<-weighted_skewness(lowest_income,weights)
+
+
+weighted_kurt2<-weighted_kurtosis(lowest_income,weights)
+
+
+######################################################
+#he3<-jaka czesc srednich miesiecznych dochodow      #
+#przeznaczalo pan(i) gospodarstwo domowe na zakup    #
+#zywnosci w ostatnich 3 miesiacach %procent%         #
+######################################################                                                    
+#ha7<-liczba wszystkich osob w gospodarstwie domowym #
+######################################################
+
+tmp2<-gospodarstwa[,c("f2015", "waga_gd_2015","ha7","he3")]
+tmp2<-na.omit(tmp2)
+
+
+family_members<-tmp2$ha7
+family_m_weights = tmp2$waga_gd_2015
+
+family_food<-tmp2$he3
+family_f_weights = tmp2$waga_gd_2015
+
+
+wtd_correlation<-wtd.cors(family_food,family_members,family_f_weights)
+w.plot(family_members,family_food,family_m_weights,0.05)
+
+
+####sd line
+abline(a=wtd.mean(family_food,family_f_weights)-weighted_sd(family_food,family_f_weights)/
+         weighted_sd(family_members,family_m_weights)*wtd.mean(family_members,family_m_weights),
+       b=weighted_sd(family_food,family_f_weights)/weighted_sd(family_members,family_m_weights),col="blue",lwd=2)
+
+
+######################################################
+#he3<-jaka czesc srednich miesiecznych dochodow      #
+#przeznaczalo pan(i) gospodarstwo domowe na zakup    #
+#zywnosci w ostatnich 3 miesiacach %procent%         #
+######################################################                                                    
+#ha7<-liczba wszystkich osob w gospodarstwie domowym #
+######################################################
+
+frame3<-data.frame(cbind(family_members,family_food,family_m_weights))
+frame3<-na.omit(frame3)
+
+
+######regression models
+model1<-lm(frame3$family_members~frame3$family_food,weights= frame3$family_f_weights)
+summary(model1)
+
+model2<-lm(frame3$family_food~frame3$family_members,weights=frame3$family_f_weights)
+summary(model2)
+
+abline(model2,col="green")
+
+alpha<-model1$coefficients[1]
+beta<-model1$coefficients[2]
+abline(a=-alpha/beta,b=1/beta,col="red")
+#RESIDUALS zeby ocenic jak dobra jest linear regression
+plot(frame3$family_food,resid(model1),main ="RESIDUALS for Family members on monthly income spending on food",xlab = "income",ylab = "family members" )
+plot(frame3$family_members,resid(model2),main = "RESIDUALS for Monthly income spending on food on family members",xlab = "family members",ylab = "income")
+
+wtd.mean(resid(model1))
+wtd.mean(resid(model2))
+
+
+family_mem_weight_mean<-wtd.mean(frame3$family_members,frame3$family_m_weights)
+family_food_weight_mean<-wtd.mean(frame3$family_food,frame3$family_m_weights)
+
+#Rsquared for first regression
+sse1<-sum((resid(model1))^2)
+ssyy1<-sum((frame3$family_members-family_mem_weight_mean)^2)
+Rsquared1<-1-sse1/ssyy1
+Rsquared1
+#Rsquared for second regression
+sse2<-sum((resid(model2))^2)
+ssyy2<-sum((frame3$family_food-family_food_weight_mean)^2)
+Rsquared2<-1-sse2/ssyy2
+Rsquared2
+#first regression slope
+model1$coefficients[2]
+#second regression slope
+model2$coefficients[2]
+
+
+##################################################
+#hg2<--jaka jest powierzchnia uzytkowa mieszkania#
+#zajmowanego przez gospodarstwo domowe           #
+##################################################
+tmp2015<-gospodarstwa[,c("f2015","waga_gd_2015","hg2")]
+tmp2015<-na.omit(tmp2015)
+
+tmp2013<-gospodarstwa[,c("f2013","waga_gd_2013","gg2")]
+tmp2013<-na.omit(tmp2013)
+
+tmp2011<-gospodarstwa[,c("f2011","waga_gd_2011","fg2")]
+tmp2011<-na.omit(tmp2011)
+
+tmp2009<-gospodarstwa[,c("f2009","waga_gd_2009","eg2")]
+tmp2009<-na.omit(tmp2009)
+
+tmp2007<-gospodarstwa[,c("f2007","waga_gd_2007","dg3")]
+tmp2007<-na.omit(tmp2007)
+
+
+weighted_mean_2015<-wtd.mean(tmp2015$hg2,weights = tmp2015$waga_gd_2015)
+
+weighted_mean_2013<-wtd.mean(tmp2013$gg2,weights = tmp2013$waga_gd_2013)
+
+weighted_mean_2011<-wtd.mean(tmp2011$fg2,weights = tmp2011$waga_gd_2011)
+
+weighted_mean_2009<-wtd.mean(tmp2009$eg2,weights = tmp2009$waga_gd_2009)
+
+weighted_mean_2007<-wtd.mean(tmp2007$dg3,weights = tmp2007$waga_gd_2007)
+
+srednie<-c(weighted_mean_2007,weighted_mean_2009,weighted_mean_2011,weighted_mean_2013,weighted_mean_2015)
+lata<-c(2007,2009,2011,2013,2015)
+lata2<-c(2007,2008,2009,2010,2011,2012,2013,2014,2015)
+plot(lata,srednie)
+lines(lata,srednie)
+
+
+#CAGR (compound annual growth rate) CAAGR
+CAGR<-(srednie[length(srednie)]/srednie[1])^(1/8)
+CAAGR<-CAGR-1
+CAAGR*100
+#check:
+path2<-srednie[1]*CAGR^(0:8)
+lines(lata2, path2, col='red')
+
+#Chain indexes
+srednie[2:length(srednie)]/srednie[1:length(srednie)-1]*100
+chain<-srednie[2:length(srednie)]/srednie[1:length(srednie)-1]*100
+plot(lata[2:length(srednie)], chain,main = "chain indices",xlab = "lata",ylab = "srednie")
+lines(lata[2:length(srednie)], chain)
+
