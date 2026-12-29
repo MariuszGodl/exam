@@ -12,7 +12,10 @@
 
 \newcommand{\uncertain}[1]{\textcolor{red}{#1}}
 \newenvironment{uncertainblock}{\color{red}}{}
-\newcommand{\source}[2]{\noindent\textbf{Course:} #1\\\textbf{Presentation(s):} #2\\\textbf{Answer:}\par\medskip}
+% \source{course}{presentations} -- prints "Answer:" only after the last of consecutive \source lines
+\makeatletter
+\newcommand{\source}[2]{\noindent\textbf{Course:} #1\\\textbf{Presentation(s):} #2\par\@ifnextchar\source{\smallskip}{\noindent\textbf{Answer:}\par\medskip}}
+\makeatother
 % \questiongroup{heading}{TOC entry} -- starts a question group on a new page; its first question follows on the same page
 \newif\iffreshpage
 \newcommand{\questiongroup}[2]{\clearpage\global\freshpagetrue\part*{#1}\addcontentsline{toc}{part}{#2}}
@@ -45,14 +48,61 @@
 
 \question{K1}{Explain in which engineering scenarios text-based data serialization formats are best suited for representing semi-structured data and justify your choice with features of their syntax. Select a data serialization language for the given scenario.}
 \answerpart{K1.1}{General}
-\source{}{}
-% TODO: answer
+\source{V\_semestr/Non-relational databases}{Lectures/documentDB\_de.pdf (p.~2--4, 7, 11--15);\newline Lectures/NoSQL\_Introduction\_0.2.pdf (p.~19)}
+\source{VI\_semestr/Data quality assurance}{Lectures2025/All\_All.pdf (p.~39, 50)}
+\source{VI\_semestr/(ETI) Tworzenie rozwi\k{a}za\'n typu Big Data/Biznesowe aplikacje wielkoskalowe}{LSEA all slides 04.06.pdf (p.~165)}
+\source{V\_semestr/(ETI) Tworzenie rozwi\k{a}za\'n typu Big Data/Internet services architectures (ISA\_ASI)}{informatics materials \_3/2023/AUI Egzamin.pdf (p.~57, 66)}
+\source{I\_semestr/Hipertext \_ Hipermedia}{Labs 2018/Lab 2/HiH\_XMLSchema\_ang.pdf (p.~1)}
+\uncertain{Semi-structured data carries its structure inside the data itself (field names / tags) instead of in a separate, fixed schema.}
+Examples of notations for semi-structured data are XML, JSON, YAML and HTML.
+
+\textbf{Scenarios where text-based formats fit best:}
+\begin{itemize}
+  \item Storing documents in document databases when the data schema is not rigid: by default the schema is not enforced, so every document in a collection can have a different structure.
+  \item When the data model should correspond to the application model, or when the semantics of the data must be analysed.
+  \item Data exchange between systems: JSON is a lightweight, programming-language-independent data-exchange format, and it is flexible enough to transmit data between systems with differing schemas.
+  \item Configuration and change definitions: Docker Compose is configured in YAML, and Liquibase defines database changes in XML, YAML or JSON.
+  \item Trade-off: binary serialization gives better performance than text formats such as JSON or XML. \uncertain{Text formats are therefore chosen when human readability, debuggability and interoperability matter more than raw speed.}
+\end{itemize}
+
+\textbf{Syntax features that justify the choice:}
+\begin{itemize}
+  \item \textbf{JSON} (RFC 7159, ``JavaScript Object Notation''): the main element is an object, i.e.\ a set of name/value pairs in curly braces. Each name is in quotation marks and is followed by a colon and the value. A value can be another object, a list, a string, a number, a Boolean or null. A list holds 0 or more values in square brackets.
+  \item Because a value can be another object, JSON supports \textbf{nesting}, which naturally expresses containment and one-to-many relationships. A single read/write then retrieves or modifies the related data together. The alternative is \textbf{referencing}, i.e.\ storing a field combination that identifies another document.
+  \item Because the notation is self-describing, the database can interpret the stored content. It can update selected parts of a document, search documents by (part of) their content and return only part of a document.
+  \item Schema flexibility does not exclude control: MongoDB offers optional schema validation based on JSON Schema, and it rejects inserts that violate the validator.
+  \item \textbf{BSON} (``binary encoded JSON'') is JSON optimised for storage and search, and it adds the ObjectID and date types.
+  \item \textbf{XML}: a document can be checked for being well-formed and validated against an XML Schema (XSD). XML databases can use a rich list of standards to query and process XML. \uncertain{XML is more verbose (opening and closing tags) and better suited to document-like, mixed-content data.}
+  \item \uncertain{\textbf{YAML}: an indentation-based superset of JSON that supports comments and is very readable. It is best for human-edited configuration, but whitespace sensitivity makes it error-prone for machine-generated data.}
+\end{itemize}
 \begin{discussion}
 \end{discussion}
 \answerpart{K1.2}{Scenario}
 \scenario{Define a product document in an e-commerce catalogue with dynamic attributes. Defining this structure requires specifying the unique SKU identifier, name, category, nested dictionary of category-specific features.}
-\source{}{}
-% TODO: answer
+\source{V\_semestr/Non-relational databases}{Lectures/documentDB\_de.pdf (p.~2--3, 7, 12--15);\newline Lectures/NoSQL\_Introduction\_0.2.pdf (p.~19)}
+\source{VI\_semestr/Data quality assurance}{Lectures2025/All\_All.pdf (p.~50)}
+\textbf{Choice: JSON} (stored as BSON in a document database such as MongoDB).
+\begin{itemize}
+  \item Products in different categories have different attributes. A document database does not enforce a schema, so each product document can have a different structure. This matches ``store semi-structured documents'' and ``the schema of data is not rigid''.
+  \item The category-specific features form a containment relationship, so they are modelled by \textbf{nesting}: the value of the \texttt{features} field is another JSON object. One read returns the whole product.
+  \item Because the content is interpretable, products can be searched by part of their content (e.g.\ a single feature), and a single feature can be updated.
+  \item Mandatory fields (\texttt{sku}, \texttt{name}, \texttt{category}) can be enforced by optional JSON Schema validation. MongoDB also provides indexes, \uncertain{so a unique index on \texttt{sku} guarantees SKU uniqueness.}
+  \item \uncertain{XML would be more verbose and needs an XSD that is hard to keep in sync with dynamic attributes. YAML is meant for human-edited configuration rather than catalogue data exchanged through APIs.}
+\end{itemize}
+{\color{red}
+\begin{verbatim}
+{
+  "sku": "LAP-ASUS-0001",
+  "name": "ASUS ZenBook 14",
+  "category": "laptops",
+  "features": {
+    "cpu": "Intel Core i7",
+    "ram_gb": 16,
+    "ports": ["USB-C", "HDMI"]
+  }
+}
+\end{verbatim}
+}
 \begin{discussion}
 \end{discussion}
 

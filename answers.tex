@@ -12,7 +12,10 @@
 
 \newcommand{\uncertain}[1]{\textcolor{red}{#1}}
 \newenvironment{uncertainblock}{\color{red}}{}
-\newcommand{\source}[2]{\noindent\textbf{Course:} #1\\\textbf{Presentation(s):} #2\\\textbf{Answer:}\par\medskip}
+% \source{course}{presentations} -- prints "Answer:" only after the last of consecutive \source lines
+\makeatletter
+\newcommand{\source}[2]{\noindent\textbf{Course:} #1\\\textbf{Presentation(s):} #2\par\@ifnextchar\source{\smallskip}{\noindent\textbf{Answer:}\par\medskip}}
+\makeatother
 % \questiongroup{heading}{TOC entry} -- starts a question group on a new page; its first question follows on the same page
 \newif\iffreshpage
 \newcommand{\questiongroup}[2]{\clearpage\global\freshpagetrue\part*{#1}\addcontentsline{toc}{part}{#2}}
