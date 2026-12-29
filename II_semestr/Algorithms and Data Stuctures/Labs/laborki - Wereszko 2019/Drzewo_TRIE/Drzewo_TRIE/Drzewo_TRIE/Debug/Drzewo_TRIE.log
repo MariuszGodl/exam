@@ -1,0 +1,9 @@
+﻿  Main.cpp
+  Node.cpp
+  Tree.cpp
+e:\1_studia\algorithms_data_structures\laborki\drzewo_trie\drzewo_trie\drzewo_trie\tree.cpp(26): warning C4018: "<": niezgodność typu ze znakiem/bez znaku
+e:\1_studia\algorithms_data_structures\laborki\drzewo_trie\drzewo_trie\drzewo_trie\tree.cpp(40): warning C4018: "<": niezgodność typu ze znakiem/bez znaku
+e:\1_studia\algorithms_data_structures\laborki\drzewo_trie\drzewo_trie\drzewo_trie\tree.cpp(63): warning C4018: "<": niezgodność typu ze znakiem/bez znaku
+  Word.cpp
+  Generowanie kodu...
+  Drzewo_TRIE.vcxproj -> E:\1_Studia\Algorithms_Data_Structures\Laborki\Drzewo_TRIE\Drzewo_TRIE\Debug\Drzewo_TRIE.exe
