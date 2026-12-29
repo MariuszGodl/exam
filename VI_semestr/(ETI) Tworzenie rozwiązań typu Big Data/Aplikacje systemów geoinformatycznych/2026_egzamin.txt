@@ -1,0 +1,8 @@
+- KS 1.0 1.0 1.0
+- Processing Method that balances between computational and quality
+- Co może się znajdować w 3d tiles (chmury punkty itd)
+- Geojson syntax na closed line/closed object
+- Metoda interpolacji która nie interpuluje wartości powyżej maksimum z danych punktów (IDW)
+- Czy zamienia reflectancr na wariancje czy boa na toa
+- Szachownica
+- Satelita
