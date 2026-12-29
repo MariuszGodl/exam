@@ -1,0 +1,248 @@
+tpikies_game_broken
+Consider the game given as Ex. 22, Ex. 23, Ex. 24 in LAB3 instruction 
+We slightly modify the interface, so it will be bearable.
+the commands are:
+INIT  x   - initialize board of size x
+MOVE  x   - the value of toss for the current player is x
+ABORT     - end the game
+PRINT x   - for x = 0 it is basic version of print, for x = 1 it is enhanced version 
+            for x = 0 the program should print the positions of the players
+            for x = 1 the program should print both the positions and "diods" i.e. S1O1S2O2S3O3S4O4, where Si == (Pi started) and where Oi == (Pi stands on odd field). 
+            Keep in mind that the player started if it rolled 1 and 6 -- the player doesn't have to move.
+MINED x y - field x is mined, hence it sends player y fields further.
+WALLED x y - field x contains a wall of height y, if the player is to move through the field it has to have speed (argument of MOVE) at least y. If a player is moving through the walled field with too low speed, then the player stops on the field with wall. Mine is not impeded by the wall (the explosion push the player over the wall).  
+there is no reading board size by default. (!)
+
+If a player x won, please we write Px won.
+
+However, the program is broken, its logic is also broken, and it is missing the handling of key functionalities.
+Please, fix the program and add missing functionalities. 
+
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main()
+{
+int end = 0;
+unsigned int boardSize;
+string command;
+ unsigned int player = 0;
+ int p1Got1 = 0;
+ int p2Got1 = 0;
+ int p3Got1 = 0;
+ int p4Got1 = 0;
+ int p1Got6 = 0;
+ int p2Got6 = 0;
+ int p3Got6 = 0;
+ int p4Got6 = 0;
+ unsigned int p1Pos = 0;
+ unsigned int p2Pos = 0;
+ unsigned int p3Pos = 0;
+ unsigned int p4Pos = 0;
+ unsigned char States = 0;
+ int mineSet = 0;
+ unsigned int mineFieldNumber;
+ unsigned int bonusMove;
+do
+{
+ cin>>command;
+ if     (command == "INIT")
+ {
+  cin>>boardSize;
+ }
+ else if(command == "MOVE")
+ {
+   unsigned int moveValue;
+   cin>>moveValue;
+   player = (player + 1);
+   if(player == 5)
+   {
+    player = 1;
+   }
+   switch (player)
+   {
+    case 1:
+     if(!p1Got1)
+     {
+      if(moveValue == 1)
+      {
+       p1Got1 = 1;
+      }
+     }
+     else if(!p1Got6)
+     {
+      if(moveValue == 6)
+      {
+       p1Got6 = 1;
+      }
+     }
+     else
+     {
+      p1Pos += moveValue;
+     }
+     break;
+    case 2:
+     if(!p2Got1)
+     {
+      if(moveValue == 1)
+      {
+       p2Got1 = 1;
+      }
+     }
+     else if(!p2Got6)
+     {
+      if(moveValue == 6)
+      {
+       p2Got6 = 1;
+      }
+     }
+     else
+     {
+      p2Pos += moveValue;
+     }
+     break;
+    case 3:
+     if(!p3Got1)
+     {
+      if(moveValue == 1)
+      {
+       p3Got1 = 1;
+      }
+     }
+     else if(!p3Got6)
+     {
+      if(moveValue == 6)
+      {
+       p3Got6 = 1;
+      }
+     }
+     else
+     {
+      p3Pos += moveValue;
+     }
+     break;
+    case 4:
+     if(!p4Got1)
+     {
+      if(moveValue == 1)
+      {
+       p4Got1 = 1;
+      }
+     }
+     else if(!p4Got6)
+     {
+      if(moveValue == 6)
+      {
+       p4Got6 = 1;
+      }
+     }
+     else
+     {
+      p3Pos += moveValue;
+     }
+    break;
+    default:
+     cerr<<"Wrong player's turn"<<endl;
+    break;
+  }
+  if(p1Pos >=boardSize)
+  {
+   cout<<"P1 won"<<endl;
+   end = 1;
+  }
+  else if(p2Pos >=boardSize)
+  {
+   cout<<"P2 won"<<endl;
+   end = 1;
+  }
+  else if(p3Pos >=boardSize)
+  {
+   cout<<"P3 won"<<endl;
+   end = 1;
+  }
+  else if(p4Pos >=boardSize)
+  {
+   cout<<"P4 won"<<endl;
+   end = 1;
+  }
+ }
+ else if(command == "ABORT")
+ {
+  cout<<"ABORTED"<<endl;
+  end = 1;
+ }
+ else if(command == "PRINT")
+ {
+  // FOR 0 should print only positions. For 1 positions and diodes
+   char arg;
+   cin >> arg;
+
+ }
+ else if(command == "MINED")
+ {
+
+ }
+ else
+ {
+  cout<<"BAD INPUT"<<endl;
+  end = true;
+ }
+}
+while(!end);
+return 0;
+}
+
+Also, a tip:
+It might be good idea to work locally first (to not waste time on waiting for STOS). 
+Hence it might be wise to notice that both Windows cmd and Linux bash allow one to redirect input (please read about this). 
+Precisely, a program will read an input from a file, not from the keyboard.
+Hence for this program, a sample input file test.in might be:
+
+INIT	5
+MOVE	1
+MOVE	4
+MOVE	4
+MOVE	5
+PRINT	0
+MOVE	6
+MOVE	2
+MOVE	4
+MOVE	1
+PRINT	0
+MOVE	3
+PRINT	0
+MOVE	4
+ABORT
+
+And to redirect input one can use program < test.in
+
+Exampl1:
+Input:
+INIT	5
+MOVE	1
+MOVE	4
+MOVE	4
+MOVE	5
+PRINT	1
+MOVE	6
+MOVE	1
+MOVE	4
+MOVE	1
+PRINT	1
+MOVE	2
+MOVE	6
+MOVE    2
+MOVE    2
+PRINT	1
+MOVE    1
+MOVE    5
+ABORT
+
+Output:
+
+0 0 0 0 00000000
+0 0 0 0 10000000
+2 0 0 0 10100000
+P2 won

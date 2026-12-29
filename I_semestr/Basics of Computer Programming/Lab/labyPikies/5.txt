@@ -1,0 +1,143 @@
+tpikies_magic_square
+Write a program which finds if there exists a square with given properties in the given array of integers.
+The properties required depend on the mode of operation. Also, for some of the modes, there can be another argument given.
+INPUT:
+n                   -- The size of the input array. The size is bounded by 10.
+a11 a12 ... a1n     -- The numbers forming input array
+a21 a22 ... a2n
+... ... ... ...
+an1 an2 ... ann
+mode [arg]          -- The mode of operation. For some modes, additional argument appears.
+
+[6pts] For mode = 0, let the program checks if the given array of numbers is a semimagic square.
+       That is, all columns and rows sum up to the same value.
+[6pts] For mode = 1, let the program checks if the given array of numbers is a magic square.
+       That is, it is a semimagic square and moreover both main diagonals sum up to the same value as rows.
+[4pts] For mode = 2, let the program checks if the given array of numbers is a normal magic square.
+       I.e. a magic square which contains exactly the numbers {1, ..., n^2}
+[4pts] For mode = 3, there is an additional arugment k.
+       In this case let the program checks if the given array of numbers contain a magic square (not necessarily normal) of size k.
+       That is, if some subarray (composed of consecutive rows and columns) of size k is a magic square.
+ (extra)For mode = 4, there is an additional argument k.
+       Let the program checks if the given array of numbers would be a normal magic square if the numbers k present in the input would be replaced by some other values.
+
+Example00:
+INPUT:
+2
+1 1
+2 2
+0
+
+OUTPUT:
+NO
+
+Example01:
+INPUT
+2
+1 1
+1 1
+0
+
+OUTPUT:
+YES
+
+
+
+Example10:
+INPUT:
+3
+1 5 9
+6 7 2
+8 3 4
+1
+
+OUTPUT:
+NO
+
+Example11:
+INPUT:
+3
+2 7 6
+9 5 1
+4 3 8
+1
+
+OUTPUT:
+YES
+
+
+
+Example20:
+INPUT:
+4
+1 14 14 4
+11 7 6  9
+8 10 10 5
+13 2 3 15
+2
+
+OUTPUT:
+NO
+
+Example21:
+INPUT:
+4
+16 3 2 13
+5 10 11 8
+9  6 7 12
+4 15 14 1
+2
+
+OUTPUT:
+YES
+
+
+
+Example30:
+INPUT:
+3
+1 2 3
+4 3 1
+4 8 5
+3 2
+
+OUTPUT:
+NO
+
+Example31:
+INPUT:
+4
+2 7 0 1
+2 7 6 3
+9 5 1 1
+4 3 8 4
+3 3
+
+OUTPUT
+YES
+
+
+
+Example40:
+INPUT:
+4
+1 14 14 4
+11 7 6  9
+8 10 10 5
+13 2 3 15
+4 14
+
+OUTPUT:
+NO
+
+Example41:
+INPUT:
+4
+16 0 2 13
+5 10 11 8
+9  6 7 12
+0 15 14 0
+4 0
+
+OUTPUT:
+YES

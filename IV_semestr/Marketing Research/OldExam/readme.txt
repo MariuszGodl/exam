@@ -1,0 +1,1 @@
+odpowiedzi są częściowo nieprawidłowe

@@ -1,0 +1,106 @@
+tpikies_object_statistics
+Write a program calculating basic statistics about set of objects.
+Objects are distinguished by their id (int) and value (int).
+[4pts] For mode 0: print the biggest value of any object.
+[4pts] For mode 1: scan additionaly a parameter v; print ids of objects with value = v. Print them in the order provided in input.
+[4pts] For mode 2: print objects in reverse order of their appearence, for each pair, first id, then value.
+[4pts] For mode 3: scan additional 2 arguments, lower_bound, and upper_bound.
+       Print #InRange/#Total, i.e. the number of objects with value in [lower_bound, upper_bound] '/' the total number of objects.
+[4pts] For mode 4: scan additional parameter k, and and l1, u1, ..., lk, uk, i.e. k pairs of values.
+       Those pairs are defining ranges [l1, u1], ..., [lk, uk].
+       Print the number of items with values in the consecutive ranges in format as in mode 3.
+
+(optional) [4pts] For mode 5: scan h w k and l1, u1, ..., lk, uk, i.e. k pairs of values.
+Visualize the data as columns with maximum height h, and width w.
+I.e. there should be k columns composed of '#', where the column of maximum width has height h, and other columns have heights relative to it, rounded down.
+Hence, if, for example, the there are 10 elements and 3 ranges. And there are 3 6 1 objects in the consecutive ranges, the heights should be 3/6 * 1, 1, 1/6*1 rounded down.
+Each column should has base of width w.
+For clarity divide the columns by an empty space and draw diagonals (see example).
+
+Details of grading (IMPORTANT):
+Observe that the number of objects is not bounded.
+!THE PROGRAM SHOULD ALLOCATE MEMORY DYNAMICALLY!, and the amount should be proportional to needs (for example, number of objects given in the input).
+If this requirement is not fulfilled, the points obtained in the assingment will be divided by 2.
+
+Keep in mind that you should deallocate memory at the end of the program.
+Failure to do so will result in a small penalty being given.
+Please also do it correctly, do not, for example, call free on memory allocated by new[], or delete[] on memory allocated by malloc.
+Only pairs (malloc, free), and (new*, delete*) are correct.
+
+No std C++ data structures are allowed
+
+INPUT:
+m args                -- m is mode of operation.
+                         Args are arguments depdending on the chosen mode.
+                         For modes 0,2 there are none.
+                         For modes 1,3 they are either a single value v, or lower and upper bounds.
+                         For mode 4 they are k and numbers l1 u1 ... lk uk
+                         For mode 5 they are h w k and numbers l1 u1 ... lk uk
+n                     -- the number of objects
+id1 val1 ... idn valn -- the pairs determining objects
+
+
+
+EXAMPLE 0:
+INPUT:
+0
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+8
+
+
+EXAMPLE 1:
+INPUT:
+1 4
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+1 4
+
+
+EXAMPLE 2:
+INPUT:
+2
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+4 4  2 8  8 5  3 3  1 4
+
+
+EXAMPLE 3:
+INPUT:
+3 1 4
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+3 / 5
+
+
+EXAMPLE 4:
+INPUT:
+4 3  1 3  4 6  7 9
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+1 / 5  3 / 5  1 / 5
+
+
+EXAMPLE 5:
+INPUT:
+5  10 3  3  1 3  4 6  7 9
+5
+1 4  3 3  8 5  2 8  4 4
+OUTPUT:
+
+^    ###
+|    ###
+|    ###
+|    ###
+|    ###
+|    ###
+|    ###
+|### ### ###
+|### ### ###
+|### ### ###
++---------->
