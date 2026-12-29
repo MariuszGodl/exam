@@ -1,0 +1,5 @@
+# ninja log v5
+3	115	6750056267091218	CMakeFiles/Heap.dir/Vector.cpp.obj	c13626dbed8b09e2
+3	507	6750076377964525	CMakeFiles/Heap.dir/Heap.cpp.obj	c338ca2567f28df3
+17	396	6750074415589698	CMakeFiles/Heap.dir/main.cpp.obj	4a5396e11c252514
+508	706	6750076379995755	Heap.exe	210565fe5ff50201

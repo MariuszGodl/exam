@@ -1,0 +1,3 @@
+C:/Users/oskik/CLionProjects/Lab3AIDS/cmake-build-debug/CMakeFiles/Lab3_secondtry.dir
+C:/Users/oskik/CLionProjects/Lab3AIDS/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/oskik/CLionProjects/Lab3AIDS/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,30 @@
+1. kopce binarne:
+a) 11 15 17 2 16 8 12 3 6 5
+b) 13 18 14 17 12 11 10 1 15 7
+
+2. bdrzewa
+Dane: T=4 h=6 (7 poziomów)
+a) ile zawiera max wêz³ów
+b) ile zawiera min wêz³ów
+c) max klucze
+d) min klucze
+e) Ile co najmniej poziomów mia³oby BST ¿eby liczbê kluczy odpowiadaj¹c¹ pyt. c) ( jakieœ niepoprawne to zdanie ale tak by³o zapisane na egzaminie)
+
+3. Huffman
+Format (znak / liczba_wyst¹pieñ)
+A/7 B/2 C/1 D/4 E/6 F/6 G/1 , wiadomo ¿e B = "0000"
+a) Jaki kod bêdzie mia³o "A"
+b) Czy reszta drzewa jest rozpoznawalna (tak/nie)
+je¿eli tak to podaj rozwi¹zanie sekwencji (tego nie mam, ale zbiór 0 i 1)
+je¿eli nie to ile znaków mo¿na by³o okreœliæ
+c) podaj iloœæ optymalnych rozró¿nialnych czy tam uniwersalnych kombinacji jakie mo¿na stworzyæ przy pomocy znaków z zadania
+
+4. drzewa bst ( bana³ nie podaje drzewa bo nie pamiêtam ale ta sama bajka co w zesz³orocznych, min, max, nastêpniki, poprzedniki)
+
+5. podaj kolejne wierzcho³ki i odleg³oœæi od punktu A dla algorytmu Dijkstry poszukuj¹cego min œcie¿ki dla grafu:
+
+http://sketchtoy.com/65342979
+
+Przy okazji, do Min Max + alfa beta polecam ten filmik:
+https://www.youtube.com/watch?v=J1GoI5WHBto
+od 2:38 czysty min max potem przewiñcie do 26:18 tam ju¿ jest u¿yte alfa beta.

@@ -1,0 +1,19 @@
+# ninja log v5
+20	102	6737139776244722	CMakeFiles/Lab3_secondtry.dir/Node.cpp.obj	f5860b02fdf7377e
+24	543	6737867553596697	CMakeFiles/Lab3_secondtry.dir/LinkedList.cpp.obj	b668241b060ee4f1
+2	450	6737910748263170	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	9aaffd14b0864613
+451	766	6737910751261858	Lab3_secondtry.exe	c13eed1761f94656
+4	163	6737947725458082	CMakeFiles/Lab3_secondtry.dir/Node.cpp.obj	801140d323bf8d22
+28	478	6737947728739337	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	ebbef9bc78733345
+24	492	6737947728895895	CMakeFiles/Lab3_secondtry.dir/LinkedList.cpp.obj	8a8348a6a5feda9b
+492	646	6737947730301835	Lab3_secondtry.exe	c13eed1761f94656
+22	136	6737952232315081	CMakeFiles/Lab3_secondtry.dir/Node.cpp.obj	801140d323bf8d22
+18	568	6737952236635035	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	ebbef9bc78733345
+2	604	6737952237015042	CMakeFiles/Lab3_secondtry.dir/LinkedList.cpp.obj	8a8348a6a5feda9b
+604	850	6737952239405076	Lab3_secondtry.exe	c13eed1761f94656
+3	380	6737952439364030	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	ebbef9bc78733345
+381	507	6737952440613679	Lab3_secondtry.exe	c13eed1761f94656
+2	341	6737957721977364	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	ebbef9bc78733345
+341	471	6737957723237660	Lab3_secondtry.exe	c13eed1761f94656
+3	342	6737959830128954	CMakeFiles/Lab3_secondtry.dir/main.cpp.obj	ebbef9bc78733345
+342	467	6737959831347368	Lab3_secondtry.exe	c13eed1761f94656
