@@ -1,0 +1,8 @@
+1. Something like: explain user applications, their purpose and protocols (idk)
+2. Name all stakeholders' requirements and explain them
+3. Multiplexing and switching
+4. Reliable transport, performance and congestion (something like that idk)
+5. VLAN tagging, its uses, 3 ports explain them
+6. Explain routing, dynamic and static
+7. UDP vs TCP
+8. AAA

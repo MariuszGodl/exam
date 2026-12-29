@@ -1,0 +1,6 @@
+14 zamkniętych z bazy z lekkimi zmianami
+
+1. 3 wifi ranges
+2. mitigation of ipv4 address exhaustion
+3. transport layer methods
+4. network attacks (from lecture 7)
