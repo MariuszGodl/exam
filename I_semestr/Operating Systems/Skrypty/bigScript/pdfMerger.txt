@@ -1,0 +1,26 @@
+# ask user to select the folder for merged PDF file storage and store path to it in the variable
+    PDF_FOLDER_PATH=`zenity --title "Select a folder where you want to store merged file" --file-selection --directory`
+
+    # go to this directory
+    cd $PDF_FOLDER_PATH
+
+    # ask user to enter the name for the merged PDF file and store it in the variable 
+    FILE_NAME=`zenity --entry --title "PDF Merger" --text "Input a name of the merged file"`
+
+    # ask user to select files for merging and store paths to them in the variable
+    pdf_files=`zenity --multiple --title "Select PDF files you want to merge" --file-selection`
+    
+    # format pdf_files variable so it is possible to merge files and store it in "formated" variable
+    formated="${pdf_files//|/ }"
+
+    echo pdftk $formated cat output "$FILE_NAME".pdf
+
+    # merge the PDF files
+    if pdftk $formated cat output "$FILE_NAME".pdf
+    then
+        # print a message indicating that the merge was successful
+        zenity --info --title "PDF Merger" --text "PDF merge complete: $FILE_NAME.pdf"
+    else
+        # print a message indicating that the merge was unsuccessful
+        zenity --info --title "PDF Merger" --text "PDF merge failed"
+    fi

@@ -1,0 +1,26 @@
+1. Changing the names of all mp3 files from the directory based on ID3TAG
+(command line with options)
+2. ID3TAG setting based on mp3 file names (command line options)
+3. Manually setting ID3TAG for the selected mp3 file (zenity)
+4. Create and manage mp3 playlists by selecting files (zenity)
+5. List of all processes in the system with the possibility of sending a kill command
+(zenity)
+6. Mass conversion of graphic files from one format to another (zenity)
+7. Mass adding a watermark on a graphic file (zenity)
+8. Changing the resolution and / or adding a frame to selected image files (zenity)
+9. Blurring and cropping selected graphic files (zenity)
+10. Mass conversion of video files from one format to another
+11. Change the resolution of selected video files (zenity)
+12. Merge PDF files (zenity)
+13. Extracting selected pages from a PDF file (zenity)
+14. Directory backup (zenity + cron)
+15. Packaging files in 3 different formats (zenity)
+16. Unpacking files from 3 formats (zenity)
+17. Searching for mp3 files by ID3TAG (command line with options)
+18. Displaying the current weather based on data from the selected website (zenity)
+19. Searching and running multimedia files in appropriate programs (zenity)
+20. Hangman game (console)
+21. A game in guessing the random number (smaller / larger) (zenity)
+22. Quiz game (console)
+23. Size statistics of files from each type (graphic / music / documents, etc.) in the
+indicated directory and its subdirectories (console)

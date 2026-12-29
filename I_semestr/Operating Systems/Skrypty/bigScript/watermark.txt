@@ -1,0 +1,77 @@
+#!/bin/bash
+# Author           :
+# Created On       :
+# Last Modified By :
+# Last Modified On :
+# Version          : v1.0
+#
+# Description      : Script to add text or image watermarks to all images in a selected folder
+#
+#
+# Licensed under GPL (see /usr/share/common-licenses/GPL for more # details or contact
+
+# Check if the user passed in the -v or -h option
+while getopts "vh" opt; do
+  case $opt in
+    v)
+        echo "Watermark Script v1.0 by"
+        exit 0
+        ;;
+    h)
+        echo "Usage: watermark.sh
+    -v  Prints version and author information
+    -h  Prints this help message
+    	Instructions:
+1. Run the script
+2. Select a folder containing the images you want to add watermarks to
+3. Select the type of watermark you want to add (text or image)
+4. If adding a text watermark, enter the text for the watermark and the font size and color
+5. If adding an image watermark, select the image file to use as the watermark
+6. Select the gravity for the watermark (where it will be placed on the image)
+7. The script will add the watermarks to all images in the selected folder and notify you when it's done.
+Additional information: If script doesn't work you should probably download ImageMagick.
+Terminal command to download it:
+Fedora: sudo dnf install ImageMagick
+Mint: sudo apt-get install ImageMagick"
+        exit 0
+        ;;
+    \?)
+        echo "Invalid option: -$OPTARG"
+        exit 1
+        ;;
+  esac
+done
+
+# Get the folder path from the user
+folder_path=$(zenity --file-selection --directory --title "Select Folder")
+
+# Ask user if they want to add text or image watermark
+watermark_type=$(zenity --list --title "Select Watermark Type" --column "Type" "Text" "Image")
+
+# Get the text or image file path for the watermark
+if [ "$watermark_type" = "Text" ]; then
+    watermark_text=$(zenity --entry --title "Enter Watermark Text" --text "Enter the text for the watermark:")
+    font_size=$(zenity --entry --title "Enter Font Size" --text "Enter the font size for the watermark:")
+    font_color=$(zenity --color-selection --title "Select Font Color" --color=white)
+else
+    watermark_image=$(zenity --file-selection --title "Select Watermark Image")
+fi
+
+# Get the gravity of the watermark from the user
+gravity=$(zenity --list --title "Select Watermark Gravity" --column "Gravity" "NorthWest" "North" "NorthEast" "West" "Center" "East" "SouthWest" "South" "SouthEast")
+
+# Iterate through all image files in the selected folder
+for image_file in "$folder_path"/*.{jpg,jpeg,png,gif}
+do
+    if [ "$watermark_type" = "Text" ]; then
+        # Use Imagemagick to add the text watermark to the image
+        convert "$image_file" -gravity "$gravity" -pointsize "$font_size" -fill "$font_color" -annotate +0+5 "$watermark_text" "$image_file"
+    else
+        # Use Imagemagick to add the image watermark to the image
+        convert "$image_file" "$watermark_image" -gravity "$gravity" -composite "$image_file"
+    fi
+done
+
+# Notify the user that the watermarks have been added
+zenity --info --title "Watermarks Added" --text "Watermarks have been added to all images in the selected folder"
+

@@ -1,0 +1,147 @@
+﻿<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" attributeFormDefault="unqualified" elementFormDefault="qualified">
+	<xs:element name="course" >
+		<xs:complexType >
+			<xs:sequence>
+				<xs:element name="study" type="studyType" minOccurs="0" maxOccurs="unbounded" />
+				<xs:element name="information" type="informationType"/>
+        <xs:element ref="more" minOccurs="0" maxOccurs="unbounded" />
+      </xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="studyType">
+		<xs:sequence>
+			<xs:element name="activities" type="activitiesType" minOccurs="0" maxOccurs="unbounded" />
+		</xs:sequence>
+    <xs:attribute ref="kind" use="required"/>
+    <xs:attribute name="obligatory" use="optional" default="no">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:pattern value="yes|no" />
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+  <xs:attribute name="kind">
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="lecture" />
+        <xs:enumeration value="laboratory" />
+        <xs:enumeration value="project" />
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:attribute>
+  <xs:complexType name="activitiesType">
+		<xs:sequence>
+			<xs:element name="topic" type="xs:string" minOccurs="0"/>
+      <xs:element name="media" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name ="image" type="refType" maxOccurs="unbounded" />  
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="author" type="authorType" minOccurs="0" />
+			<xs:element name="range" type="rangeType" minOccurs="0"/>
+			<xs:element name="score" type="xs:byte" minOccurs="0"/>
+		</xs:sequence>
+      <xs:attribute name="id" type="xs:integer" />
+	</xs:complexType>
+  <xs:simpleType name="shortStringType">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="30" fixed="true" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="rangeType">
+		<xs:sequence>
+			<xs:element name="component" type="shortStringType" minOccurs="0" maxOccurs="unbounded" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="informationType">
+		<xs:sequence>
+			<xs:element name="facts" type="factsType" />
+      <xs:element name ="links" type="linksType" minOccurs="0" />
+    </xs:sequence>
+	</xs:complexType>
+  <xs:complexType name="linksType">
+    <xs:sequence>
+      <xs:element ref="link" minOccurs ="0" maxOccurs="unbounded" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name ="link" type="refType" />
+  <xs:complexType name="refType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="source" type="xs:string" />
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="factsType">
+		<xs:sequence>
+			<xs:element ref="author" />
+			<xs:element name="title" type="xs:string" />
+      <xs:element name="text" minOccurs="0" >
+        <xs:complexType mixed="true">
+          <xs:sequence>
+            <xs:element name="subtitle" type="xs:string" minOccurs="0" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+		<xs:attribute name="about" type="xs:string" />
+	</xs:complexType>
+
+	<xs:element name="author" type="authorType" />  
+
+  <xs:complexType name="authorType">
+		<xs:sequence>
+			<xs:element name="name" type="shortStringType" />
+			<xs:element name="surname" type="longStringType" />
+		</xs:sequence>
+	</xs:complexType>
+  <xs:simpleType name="longStringType">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="50" fixed="true" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="more">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:sequence>
+          <xs:element name="ECTS" type="ECTSType" minOccurs="0" />
+          <xs:element name="exam" minOccurs="0">
+            <xs:simpleType>
+              <xs:restriction base="xs:string">
+                <xs:maxLength value="60" fixed="true" />
+              </xs:restriction>
+            </xs:simpleType>
+          </xs:element>
+        </xs:sequence>
+        <xs:choice>
+          <xs:element name="lecturer" type="personType" maxOccurs="unbounded" />
+          <xs:element name="labperson" type="personType" maxOccurs="unbounded" />
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:simpleType name="ECTSType">
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="2" fixed="true" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="personType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="cool" use="optional" default="yes">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="yes|no" />
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:attribute>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+</xs:schema>

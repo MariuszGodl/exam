@@ -1,0 +1,9 @@
+A:
+- czym jest bazą danych Oracle, instancja oracle i serwer oracle
+- co to jest schemat i segment i jakie są między nimi zależności
+- jakie są rodzaje wyzwalaczy (+ ich opis)
+- czym różni się kopia fizyczna od kopii logicznej
+- różnice w konfiguracjach dla baz OLTP i OLAP
+
+B:
+

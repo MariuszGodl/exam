@@ -1,0 +1,8 @@
+- Rysunek architektury kompa
+- Domyœlne linuxowe ustawienia dostepu dla plików
+- Gdzie znajduje siê nazwa konkretnego pliku (w katalogu)
+- Zadanko na wyliczenie czasów reakcji i ukoñczenia procesów
+- Jakie jest polecenie wyœwietl¹jace foldery, pierwsze linijki plików w katalogu w ktorym jestesmy
+- Jakies jeszcze 2 punkty z poleceñ bashowych
+- Jaki chmod, ¿eby zmieniæ w prawach dostêpu, np. ¿eby dodac uzytkownikom prawo modyfikacji itp
+- Nie wiem, czy nie by³o struktury hdd, ale moze mi sie mieszaæ

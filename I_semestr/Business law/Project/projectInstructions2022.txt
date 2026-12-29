@@ -1,0 +1,13 @@
+business law project.
+
+1. name of the company.
+2. number of hired ppl/alone/w partner.
+3. field of activity.
+4. additional fields of activity — what other activities are offered to get more profit.
+5. abbreviated name.
+6. seat for your company — may be totally virtual place — why this location is good?
+7. additional place of activity — may not be.
+8. attorney — does smb represent our company — yes/no.
+9. description — 10 lines — why is this a good business — what are the good sides compared to competitives.
+
+1 page.

@@ -1,0 +1,35 @@
+#!/bin/bash
+
+# Author : 
+# Created On : 
+# Last Modified By :
+# Last Modified On : 
+# Version :
+# 1.0
+# Description :
+# Mass converction of video files from formats MOV,wmv,webm,asf,ts,webm,mkv,avi,mov,mpg to .mp4 in current directory
+#
+# Licensed under GPL (see /usr/share/common-licenses/GPL for more
+# details or contact the Free Software Foundation for a copy
+while getopts :vh OPT; do
+    case $OPT in
+    v)  echo "Author : "
+        echo "Created On : "
+        echo "Last Modified By : "
+        echo "Last Modified On : "
+        echo "Version :"
+        echo "1.0"
+        echo "Description :"                                                                                                            #handling options
+        echo "Mass converction of video files from formats MOV,wmv,webm,asf,ts,webm,mkv,avi,mov,mpg to .mp4 in current directory "
+        echo "Licensed under GPL (see /usr/share/common-licenses/GPL for more"
+        echo "details or contact the Free Software Foundation for a copy)"
+        exit;;    
+    h)  echo "-v             version and author's info"
+        echo "-h             short help"
+        exit;;
+
+    esac
+done 
+for file in *.{MOV,wmv,webm,asf,ts,webm,mkv,avi,mov,mpg};
+do ffmpeg -i "$file" -c:v h264 -c:a aac "${file%.*}.mp4"; #loop which goes through all video files and changes them to .mp4 
+done

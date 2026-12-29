@@ -1,0 +1,101 @@
+html, body {
+	background-color: #402;
+	color: #000;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+header {
+	background-color: #888;
+	text-align:center;
+	position: relative;
+	margin-top: 20px;
+	height: 200px;
+}
+nav {
+	width: 250px;
+	float: left;
+	position: relative;
+	background-color: #ccc;
+}
+a {
+	text-decoration: none;
+}
+header nav {
+    position: absolute;
+    right: 0;
+    top:10px;
+}
+header nav ul 
+{
+	margin:0; 
+	padding:0;
+}
+header nav ul li { 
+    float:left;
+    margin-left: 5px;
+    position: relative;    
+    list-style: none; 
+}
+header nav ul > li:hover  {
+   background-color: #5d7bba;
+}
+header nav ul > li:hover > a	{
+	color: #002080;
+}
+header nav ul li a.active {
+   background-color: #5d7bba;
+	color: #002080;
+}
+#content {
+	margin-left: 250px;
+	background-color: #fff;
+	float:right;
+	width: 80%;
+}
+section {
+	margin-left: auto;
+	background-color: #fff;
+	float:right;
+	width: 80%;
+}
+footer {
+	clear: both;
+	background-color: #888;
+}
+h1 {
+	color:darkblue
+}
+h2 {
+	color:red
+}
+h3 {
+	color:yellow
+}
+#wrapper { 
+  margin: 0 auto;
+  width:960px;
+  padding:0 10px;
+  margin-bottom:20px;
+  overflow: hidden;
+}
+.left {
+	float:left;
+}
+.right {
+	float:right;
+}
+img:hover {
+	cursor:none;
+	opacity:0;
+}
+
+table {
+	border: 3px solid red;
+	border-collapse: collapse;
+}
+th,td {
+	border: 2px double black;
+	border-collapse: separate;
+}
+	

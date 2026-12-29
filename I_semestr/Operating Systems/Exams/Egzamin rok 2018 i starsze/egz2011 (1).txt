@@ -1,0 +1,16 @@
+Pobrane z chomika eti2011
+http://chomikuj.pl/mredwanz
+###########################
+
+Niestety nie posiadam na dysku egzaminu.
+Podobny do tego z przed 10 lat ;P, ale jednak troszkê inny. Pytañ by³o sporo, warto uczyæ siê nag³ówków slajdów :-).
+Podawane 1 litery s³ów do uzupe³nienia oraz liczba liter :).
+
+
+1. Skrypt zmieniajacy nazwe wszystkich plikow mp3 w katalogu na pozycje w szeregu malejacej wielkosci. Czyli najwiekszy plik ma nazwe 0001.mp3, kolejny 0002.mp3 itd.
+2. Skrypt dodajacy do nazwy plikow stworzonych w ciagu ostatnich 10 dni 'N' na poczatku.
+3. Skrypt tworzacy pliki wykonawcze na podstawie danych z pliku, gdzie jedna linia = jeden plik. Przykladowa linijka to "nazwa_pliku polecenie".
+4. Skrypt wyszukujacy wszystkie pliki ktorych nazwa zaczyna sie od 'a'.
+5. Skrypt wyszukujacy w pliku tekstowym slow 'WETI' i zamieniajacy je na 'Wydzial ETI'
+
+Mniej wiêcej coœ takiego, ale do uzupe³niania.

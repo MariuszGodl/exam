@@ -1,0 +1,64 @@
+ 1.
+a. /root
+b. /dev
+c. /usr/lib, /lib
+d. /etc
+
+2.
+a. cut
+b. ln
+c. head
+d. tr
+
+3.
+a. -e
+b. -L
+c. -gt
+d. !=
+
+4.
+a. 2>
+b. |
+c. <
+d. >>
+
+5.
+a. buforowanie
+b. priorytety
+c. stronicowanie
+
+6. tam chyba by³o 'Podaj mechanizmy komunikacji miedzy procesami'
+a. pipe
+b. fifo
+c. wspólna pamiêæ
+
+7.
+Sprawdzenie bitu poprawnosci. Jeœli jest poprawny to odczyt, jeœli nie to skopiowanie danych do pamiêci, ustawienie bitu poprawnoœci i odczyt.
+
+8. np.:
+a. komunikacja z urz¹dzeniami i/o
+b. obs³uga przerwañ
+c. przydzielanie pamiêci
+d. zarz¹dzanie procesami
+e. ochrona dostêpu do plików
+
+9.
+(1) name
+(2) exec
+(3) {}
+
+11.
+(1) $#
+(2) elif
+(3) getopts
+(4) OPT
+(5) *
+(6) esac
+(7) done
+(8 ) fi
+
+12.
+(1) while
+(2) -le
+(3) do
+(4) done
