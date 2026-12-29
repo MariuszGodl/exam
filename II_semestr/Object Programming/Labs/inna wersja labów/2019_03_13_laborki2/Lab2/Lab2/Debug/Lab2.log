@@ -1,0 +1,115 @@
+﻿  Book.cpp
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2143: błąd składniowy: brakuje „;” przed „*”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2238: nieoczekiwany(e) token(y) poprzedzający(e) ";"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2065: "Book": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2923: "std::initializer_list": "Book" nie jest prawidłowy argument typu szablon dla parametru "_Elem"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(33): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(37): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2146: błąd składniowy: brakuje „;” przed identyfikatorem „book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „;” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „)” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „)”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(24): error C2143: błąd składniowy: brakuje „;” przed „{”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "book": niezadeklarowany identyfikator
+  Library.cpp
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2143: błąd składniowy: brakuje „;” przed „*”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2238: nieoczekiwany(e) token(y) poprzedzający(e) ";"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2065: "Book": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2923: "std::initializer_list": "Book" nie jest prawidłowy argument typu szablon dla parametru "_Elem"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(33): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(37): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2146: błąd składniowy: brakuje „;” przed identyfikatorem „book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „;” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „)” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „)”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(24): error C2143: błąd składniowy: brakuje „;” przed „{”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "book": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(10): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(10): error C2061: błąd składniowy: identyfikator „Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(14): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(19): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(25): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(30): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(30): error C2039: „books”: Nie jest składową „Library”
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(9): note: zobacz deklarację „Library”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(35): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(40): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(40): error C2039: „books”: Nie jest składową „Library”
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(9): note: zobacz deklarację „Library”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(40): error C2672: „std::move”: nie znaleziono zgodnej przeciążonej funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(40): error C2780: "_DestTy *std::move(_InIt,_InIt,_DestTy (&)[_DestSize])": oczekuje się 3 argumentów - dostarczono 1
+  c:\program files (x86)\microsoft visual studio\2017\community\vc\tools\msvc\14.15.26726\include\xutility(2758): note: zobacz deklarację „std::move”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(40): error C2780: "_OutIt std::move(_InIt,_InIt,_OutIt)": oczekuje się 3 argumentów - dostarczono 1
+  c:\program files (x86)\microsoft visual studio\2017\community\vc\tools\msvc\14.15.26726\include\xutility(2742): note: zobacz deklarację „std::move”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(46): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(46): error C2039: „books”: Nie jest składową „Library”
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(9): note: zobacz deklarację „Library”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(54): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(54): error C2039: „books”: Nie jest składową „Library”
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(9): note: zobacz deklarację „Library”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(54): error C2672: „std::move”: nie znaleziono zgodnej przeciążonej funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(54): error C2780: "_DestTy *std::move(_InIt,_InIt,_DestTy (&)[_DestSize])": oczekuje się 3 argumentów - dostarczono 1
+  c:\program files (x86)\microsoft visual studio\2017\community\vc\tools\msvc\14.15.26726\include\xutility(2758): note: zobacz deklarację „std::move”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(54): error C2780: "_OutIt std::move(_InIt,_InIt,_OutIt)": oczekuje się 3 argumentów - dostarczono 1
+  c:\program files (x86)\microsoft visual studio\2017\community\vc\tools\msvc\14.15.26726\include\xutility(2742): note: zobacz deklarację „std::move”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(56): error C2039: „books”: Nie jest składową „Library”
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(9): note: zobacz deklarację „Library”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(69): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(71): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(71): error C2541: "delete": nie można usunąć obiektów, które nie są wskaźnikami
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(83): warning C4018: "<": niezgodność typu ze znakiem/bez znaku
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.cpp(85): error C2676: dwuargumentowy "[": "const Library" nie definiuje tego operatora lub konwersji do typu akceptowalnego dla wstępnie zdefiniowanego operatora
+  Main.cpp
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2143: błąd składniowy: brakuje „;” przed „*”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(12): error C2238: nieoczekiwany(e) token(y) poprzedzający(e) ";"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2065: "Book": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2923: "std::initializer_list": "Book" nie jest prawidłowy argument typu szablon dla parametru "_Elem"
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(32): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(33): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C4430: brak specyfikatora typu - założono, że int. Uwaga: C++ nie obsługuje domyślnie typu int
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): error C2143: błąd składniowy: brakuje „;” przed „&”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(37): error C2334: nieoczekiwany(e) token(y) poprzedzające "{"; pomijanie treści widocznych funkcji
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(19): error C2789: „Library::Book”: konieczne jest zainicjowanie obiektu typu kwalifikowanego przy użyciu stałej
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(36): note: zobacz deklarację „Library::Book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2146: błąd składniowy: brakuje „;” przed identyfikatorem „book”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „;” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2143: błąd składniowy: brakuje „)” przed „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „:”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(23): error C2059: błąd składniowy: „)”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(24): error C2143: błąd składniowy: brakuje „;” przed „{”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "books": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\library.h(25): error C2065: "book": niezadeklarowany identyfikator
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(28): error C2371: "e": zmiana definicji; różne typy podstawowe
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(10): note: zobacz deklarację „e”
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(29): error C2088: "<<": niedozwolone dla class
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(31): error C2440: "inicjowanie": nie można konwertować z "initializer list" na "Library"
+  e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(33): note: Żaden konstruktor nie mógł przyjąć typu źródłowego lub rozpoznanie przeciążenia konstruktora było niejednoznaczne
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(37): error C2676: dwuargumentowy "[": "Library" nie definiuje tego operatora lub konwersji do typu akceptowalnego dla wstępnie zdefiniowanego operatora
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(38): error C2676: dwuargumentowy "[": "Library" nie definiuje tego operatora lub konwersji do typu akceptowalnego dla wstępnie zdefiniowanego operatora
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(41): error C2088: "<<": niedozwolone dla class
+e:\1_studia\object_oriented_programming\2019_03_13_laborki2\lab2\lab2\main.cpp(43): error C2088: "<<": niedozwolone dla class
+  Generowanie kodu...
