@@ -1,0 +1,243 @@
+import org.apache.commons.logging.Log;
+import org.apache.commons.logging.LogFactory;
+import org.apache.hadoop.conf.Configuration;
+import org.apache.hadoop.conf.Configured;
+import org.apache.hadoop.fs.FSDataInputStream;
+import org.apache.hadoop.fs.FileSystem;
+import org.apache.hadoop.fs.Path;
+import org.apache.hadoop.io.IntWritable;
+import org.apache.hadoop.io.DoubleWritable;
+import org.apache.hadoop.io.Text;
+import org.apache.hadoop.io.Text;
+import org.apache.hadoop.mapreduce.Job;
+import org.apache.hadoop.mapreduce.Mapper;
+import org.apache.hadoop.mapreduce.Reducer;
+import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
+import org.apache.hadoop.mapreduce.lib.input.KeyValueTextInputFormat;
+import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
+import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
+import org.apache.hadoop.mapreduce.lib.output.TextOutputFormat;
+
+import org.apache.hadoop.util.Tool;
+import org.apache.hadoop.util.ToolRunner;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.Arrays;
+import java.util.List;
+import java.util.StringTokenizer;
+import java.util.Calendar;
+
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.text.ParseException;
+import java.text.DateFormat;
+import java.util.concurrent.TimeUnit;
+
+
+public class Taxi2 extends Configured implements Tool {
+
+    public static void main(String[] args) throws Exception {
+        int res = ToolRunner.run(new Configuration(), new Taxi2(), args);
+        System.exit(res);
+    }
+
+    @Override
+    public int run(String[] args) throws Exception {
+         Configuration conf = this.getConf();
+        FileSystem fs = FileSystem.get(conf);
+        Path tmpPath = new Path("user/lada32/TaxiTast/tmp");
+        fs.delete(tmpPath, true);
+
+        Job jobA = Job.getInstance(conf, "Taxi MapReduce");
+        jobA.setOutputKeyClass(Text.class);
+        jobA.setOutputValueClass(DoubleWritable.class);
+
+        jobA.setMapOutputKeyClass(Text.class);
+        jobA.setMapOutputValueClass(DoubleWritable.class);
+
+        jobA.setMapperClass(TaxiMap2.class);
+        jobA.setReducerClass(TaxiReduce2.class);
+
+
+        FileInputFormat.setInputPaths(jobA, new Path(args[0]));
+        FileOutputFormat.setOutputPath(jobA, tmpPath);
+
+        jobA.setJarByClass(Taxi2.class);
+        jobA.waitForCompletion(true);
+
+        Job jobB = Job.getInstance(conf, "Taxi sort");
+        jobB.setOutputKeyClass(IntWritable.class);
+        jobB.setOutputValueClass(Text.class);
+
+        jobB.setMapOutputKeyClass(IntWritable.class);
+        jobB.setMapOutputValueClass(Text.class);
+
+        jobB.setMapperClass(TaxiSortMap.class);
+        jobB.setReducerClass(TaxiSortReduce.class);
+
+
+        FileInputFormat.setInputPaths(jobB, tmpPath);
+        FileOutputFormat.setOutputPath(jobB, new Path(args[1]));
+
+        jobB.setInputFormatClass(KeyValueTextInputFormat.class);
+        jobB.setOutputFormatClass(TextOutputFormat.class);
+
+        jobB.setJarByClass(Taxi2.class);
+        return jobB.waitForCompletion(true) ? 0 : 1;
+
+    }
+
+    public static class TaxiMap2 extends Mapper<Object, Text, Text, DoubleWritable> {
+
+
+        @Override
+        public void map(Object key, Text value, Context context) throws IOException, InterruptedException {
+            try{
+                String input = value.toString();
+                String[] line = input.split(",");
+                String tip = line[13];
+                float tip_amount = Float.parseFloat(tip);
+                String meter_disengaged = line[2];
+                String[] time = meter_disengaged.split(" ");
+                String hour = time[1].split(":")[0];
+
+                SimpleDateFormat frmtIn = new SimpleDateFormat("yyyy-MM-dd HH:mm");
+                Date date = frmtIn.parse(meter_disengaged);
+                Calendar c = Calendar.getInstance();
+                c.setTime(date);
+                int day_of_week = c.get(Calendar.DAY_OF_WEEK);
+                String result = "";
+                if(day_of_week == 1){
+                    result = "Pn " +hour;
+                }
+                if(day_of_week == 2){
+                    result = "Wt " + hour;
+                }
+                if(day_of_week == 3){
+                    result = "Sr " + hour;
+                }
+                if(day_of_week == 4){
+                    result = "Cz " + hour;
+                }
+                if(day_of_week == 5){
+                    result = "Pt " + hour;
+                }
+                if(day_of_week == 6){
+                    result = "So " + hour;
+                }
+                if(day_of_week == 7){
+                    result = "N " + hour;
+                }
+                context.write(new Text(result), new DoubleWritable(tip_amount));
+
+            }
+            catch (Exception e){
+                ;
+            }    
+        }
+    }
+
+    public static class TaxiReduce2 extends Reducer<Text, DoubleWritable, Text, Text> {
+
+        @Override
+        public void reduce(Text key, Iterable<DoubleWritable> values, Context context) throws IOException, InterruptedException {
+            double sum = 0;
+            int count = 0;
+            for (DoubleWritable val : values){
+                sum+= val.get();
+                count +=1;
+            }
+            double avgTip = sum/count;
+
+            context.write(new Text(key), new Text(String.valueOf(avgTip)));
+        }
+    }
+
+    public static class TaxiSortMap extends Mapper<Text, Text, IntWritable, Text> {
+        @Override
+        public void map(Text key, Text values, Context context) throws IOException, InterruptedException {
+            String klucz = key.toString();
+            String[] keys = klucz.split(" ");
+            int hour = Integer.valueOf(keys[1]);
+            String result = keys[0]+" "+ values;
+
+            context.write(new IntWritable(hour), new Text(result));
+        }
+    }
+
+    public static class TaxiSortReduce extends Reducer<IntWritable, Text, IntWritable, Text>{
+
+        @Override
+        public void reduce(IntWritable key, Iterable<Text> values, Context context) throws IOException, InterruptedException {
+            double temporary = 0 ;
+            String holder="";
+            for(Text v : values){
+                String line = v.toString();
+                String[] vals = line.split(" ");
+                double tmp = Double.valueOf(vals[1]);
+                if(tmp>temporary){
+                    temporary = tmp;
+                    holder = line;
+                }
+            }
+            context.write(key, new Text(holder));
+        }
+
+    }
+
+}
+
+### MAKEFILE
+
+#
+# This is a simple makefile to assist with quickly building the Exercises of MP2.
+#
+# To build and execute a particular exercise:
+#    - For a single exercise, type 'make runA' to run exercise A.
+#    - For all exercises, 'make'.
+#
+#
+HADOOP_CLASSPATH := ${JAVA_HOME}/lib/tools.jar
+export HADOOP_CLASSPATH
+
+HDFS=user/lada32/TaxiTask
+
+OBJDIR=build
+
+JAR := MapReducePSO.jar
+
+TARGETS := $(addprefix run, T)
+
+.PHONY: final $(TARGETS) clean
+
+final: $(TARGETS)
+
+runTaxi: $(OBJDIR)/Taxi.class
+	jar -cvf $(JAR) -C $(OBJDIR)/ ./
+	hdfs dfs -rm -r -skipTrash -f /$(HDFS)/output-taxi/
+	hadoop jar $(JAR) Taxi /user/adampap/VeriFone /$(HDFS)/output-taxi
+	@echo "Run the following command to read the output file:"
+	@echo "hdfs dfs -cat /$(HDFS)/output-taxi/part*"
+
+runTaxi2: $(OBJDIR)/Taxi2.class
+	jar -cvf $(JAR) -C $(OBJDIR)/ ./
+	hdfs dfs -rm -r -skipTrash -f /$(HDFS)/output-taxi2/
+	hadoop jar $(JAR) Taxi2 /user/adampap/VeriFone /$(HDFS)/output-taxi2
+	@echo "Run the following command to read the output file:"
+	@echo "hdfs dfs -cat /$(HDFS)/output-taxi2/part*"
+
+$(OBJDIR)/%.class: %.java | $(OBJDIR)
+	hadoop com.sun.tools.javac.Main $< -d $(OBJDIR)
+
+$(OBJDIR):
+	mkdir $@
+
+.PHONY: clean
+clean:
+	rm -f $(OBJDIR)/* $(JAR)
+	hdfs dfs -rm -r -skipTrash -f /$(HDFS)/*-output/
+
