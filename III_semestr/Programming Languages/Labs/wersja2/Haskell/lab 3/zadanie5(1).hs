@@ -1,0 +1,1 @@
+remFromL a b = [ n | n <- b, n /= a]

@@ -1,0 +1,34 @@
+#1#
+triplets n = let 
+
+#2#
+filter ((a**2 > b**) = c**2) (triplets 5)
+
+#3#
+divRem x y = (div x y, mod x y)
+
+
+#4#
+digCount = go 1 . abs where go ds n = if n>= 10 then go (ds +1 ) (n `div` 10) else ds
+
+
+#5#
+remFromL x l = [n | n <- l, n /= x] 
+
+
+#6#
+getVarNoRepl l = let
+    generate_list first others =  map (\e -> [first, e]) (filter (/=first) others)
+    list_of_lists = map (\e -> generate_list e l) l in concat list_of_lists
+
+
+#7#
+permuteL [] = []
+permuteL [a, b] = [[a,b], [b, a]]
+permuteL l = let
+    listWithoutElem x = filter (/=x) l
+    generate_list first =  map (\e -> first : e) (permuteL (listWithoutElem first))    
+    list_of_lists = map (\e -> generate_list e) l in concat list_of_lists
+
+#8#
+lexOrd m n = concat $ map show $ head $ drop (n-1) (permuteL [0..m])

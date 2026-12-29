@@ -1,0 +1,1 @@
+getVarNoRepL a = [[x,y] | x<-a, y<-a, x/=y]

@@ -1,0 +1,5 @@
+uniq :: [Int] -> [Int]
+uniq [] = []
+uniq (h:t) 
+     | elem h t = uniq t
+	 | otherwise = h:uniq t --głowa tablicy h zostanie zwrócona wraz z wynikiem zwroconym przez wywolanie rekurencyjne uniq t

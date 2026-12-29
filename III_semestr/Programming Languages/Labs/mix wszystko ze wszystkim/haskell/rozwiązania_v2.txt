@@ -1,0 +1,20 @@
+#zad6#
+last=999
+beg=2
+numL = [beg..last]
+num2L = [x|x <- numL, x `mod` beg /= 0]
+
+#zad7#
+METODA - SITO ERATOSTENESA 
+:{
+primes last = let
+  inputList = [2..last]
+  outputList = []
+  fpom [] outputL = outputL
+  fpom (h:t) outputL = fpom [x|x<-t, x `mod` h /= 0] (outputL ++ [h])
+  in fpom inputList outputList
+:}
+
+
+
+

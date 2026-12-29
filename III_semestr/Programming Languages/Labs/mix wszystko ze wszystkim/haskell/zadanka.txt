@@ -1,0 +1,36 @@
+#1#
+l = [1,3,-4,3]
+l_ind = zip l [1..length l]
+
+#2#
+ind x l = let
+    list_with_indices = zip l [1..length l]
+    searched_elements = filter (\(value, _) -> value == x) list_with_indices in map snd searched_elements
+
+#3#
+
+#4#
+getVarL l = let
+    generate_list first others =  map (\e -> [first, e]) others 
+    list_of_lists = map (\e -> generate_list e l) l in concat list_of_lists
+
+#5#
+remFromL x l = filter (/=x) l
+
+#6#
+getVarNoRepl l = let
+    generate_list first others =  map (\e -> [first, e]) (filter (/=first) others)
+    list_of_lists = map (\e -> generate_list e l) l in concat list_of_lists
+
+#7#
+isSorted [x, y] = x <= y
+isSorted (first:second:others) = first <= second && isSorted (second : others)
+
+#8#
+permuteL [] = []
+permuteL [a, b] = [[a,b], [b, a]]
+permuteL l = let
+    listWithoutElem x = filter (/=x) l
+    generate_list first =  map (\e -> first : e) (permuteL (listWithoutElem first))    
+    list_of_lists = map (\e -> generate_list e) l in concat list_of_lists
+

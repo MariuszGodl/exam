@@ -1,0 +1,10 @@
+1. podzial systemu na podsystemy (diagram pakietów <interfejsy i stuff>, warstwy i partycje)
+2. decyzje dotyczace systemu (sytuacje graniczne, jaka technologia i jaka topologia systemu <derp>)
+
+projektowanie szczegó³owe
+1. schemat bazy danych - które tabele transformuj¹ siê w encje baz danych <transformacjon!>
+2. jeden z podsystemów i uszczegó³ówiæ (klasa steruj¹ca, coœtam), wygenerowaæ coœ mo¿na, kod
+jakie struktury jakie algorytmy and other magical stuff
+3. podsystemy interfejsu u¿ytkownika. mapa nawigacji, "to coœ co siê wyœwietla" Mateusz Koz³owski 16.12.2011
+
+Jeden dokument "elementy projektowania" w ktorym sa te wszystkie punkty (wstawic diagramy z EA)

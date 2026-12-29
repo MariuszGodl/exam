@@ -1,0 +1,1 @@
+divRem a b = (a `div` b, a `rem` b)

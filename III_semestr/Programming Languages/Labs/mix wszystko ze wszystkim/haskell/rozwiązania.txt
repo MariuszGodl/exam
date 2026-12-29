@@ -1,0 +1,37 @@
+#zad1#
+exist e l = let filter
+
+#zad2#
+setDiff a b = let 
+
+#zad3#
+
+#zad4#
+revL lista = reverse lista
+##
+revL [] = []
+revL (h:t) | elem h t = h:revL t
+
+#zad5#
+
+
+#zad6#
+last=999
+beg=2
+numL = [beg..last]
+num2L = [x|x <- numL, x `mod` beg /= 0]
+
+#zad7#
+SITO ERATOSTENESA 
+:{
+primes last = let
+  inputList = [2..last]
+  outputList = []
+  fpom [] outputL = outputL
+  fpom (h:t) outputL = fpom [x|x<-t, x `mod` h /= 0] (outputL ++ [h])
+  in fpom inputList outputList
+:}
+
+
+
+

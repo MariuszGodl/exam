@@ -1,0 +1,7 @@
+isPrime x = let 
+		beg=2; 
+		end=floor(sqrt(fromIntegral x)); 
+		numL = [beg..end]; 
+		divL=[n|n<-numL, mod x n==0] in null divL
+		
+main = let result = isPrime 25184209449379 in putStrLn(show result)  --wyświetlanie stringa

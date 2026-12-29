@@ -1,0 +1,50 @@
+#zad1#
+prime = 9695099
+beg=2
+end=prime/2
+numL=[beg..round end]
+divL = [x|x <- numL, mod prime x == 0]
+divL = filter (\x -> prime `mod` x == 0) numL #alternative way
+isPrime = null divL
+isPrime
+
+#zad2#
+prime = 9695099
+beg=2
+end=sqrt prime
+numL=[beg..round end]
+divL = [x|x <- numL, mod prime x == 0]
+
+prime = 25184209449379
+
+#zad3#
+intSqrt x = floor (sqrt (fromIntegral x))
+:t intSqrt
+prime = 9695099
+beg=2
+end=intSqrt prime
+numL=[beg..end]
+divL = [x|x <- numL, mod prime x == 0]
+isPrime = null divL
+
+###
+isPrime 9695099
+isPrime 25184209449379
+
+#zad4#
+isPrime x = let beg=2; end=floor(sqrt(fromIntegral x)); numL = [beg..end]; divL[n|n<- numL, mod x n == 0] in null divL
+isPrime 9695099
+isPrime 25184209449379
+isPrime 2518469520944484209379
+
+#zad5#
+:l ścieżka\do\pliku\haskel.hs
+isPrime 25184209449379
+
+#zad6#
+ścieżka\do\pliku\haskel.hs
+uniq [3,2,6,0,3,6,6,2,1]
+
+#zad7#
+setUni a b = let c = a++b in uniq c
+setUni [3,5,6] [1,2,6]

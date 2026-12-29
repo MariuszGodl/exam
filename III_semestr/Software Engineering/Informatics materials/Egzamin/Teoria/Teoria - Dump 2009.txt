@@ -1,0 +1,29 @@
+Wyjaśnij pojęcia:
+- audyt
+- weryfikacja i walidacja
+- CASE
+- testy integracyjne
+- wymagania
+- model
+- testowanie oprogramowania
+- błąd programu
+- przypadek użycia
+- defekt (usterka) programu
+- scenariusz testowania
+
+Używając właściwej notacji narysuj diagram przypływu sterowania (flowchart, control flow) od początku do zakończenia procedury kolejnych czynności wymaganych dla zaliczenia przedmiotu:
+- Uzyskanie zaliczenia ćwiczeń
+- Zdanie egzaminu w I terminie
+- Gdy niezdany – zdanie w II terminie (niezaliczenie ćwiczeń lub niezdanie egzaminu w II terminie skutkują powtórzeniem całej procedury w kolejnym roku)
+- Przedłożenie prowadzącemu indeksu
+- Uzyskanie dokumentu z wpisaną oceną
+
+- Opisz typy reuse.
+- Opisz podejście lekkie cyklu wytwórczego systemu.
+- Opisać podejście trójwarstwowe projektowania systemu, opisać warstwy oraz sposób komunikacji między nimi.
+- Wymień kolejne fazy klasycznego (kaskadowego) cyklu oprogramowania wytwarzania; dla każdej z faz określ jej produkty.
+- Podaj kategorie wymagać stawianych systemom informatycznym; w każdej kategorii daj przykład wymagania ją ilustrującego.
+- Jakie są korzyści z zastosowania modeli?
+- Przestawić (narysować) taksonomię diagramów w UML 2.0.
+- Co przestawiają diagramy przypadków użycia, diagramy klas oraz modele dynamiczne (wymień diagramy) zastosowane w fazie analizy?
+- Jakie zależności występują pomiędzy tymi diagramami?

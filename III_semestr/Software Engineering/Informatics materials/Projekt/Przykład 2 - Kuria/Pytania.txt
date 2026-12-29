@@ -1,0 +1,12 @@
+d. stanu - opis komunikatow
+
+
+zadanie - weryfikacja
+poprawic wizje systemu
+
+zamawianie dokumentow sekwencja1 - dodac szukanie, usunac schodki, nazwy wywolan zmienic
+
+archidiecejzje w sekwencyjnych - ma zwracac do gui liste parafii
+
+
+nowy sekwencyjny - przypisanie katechety

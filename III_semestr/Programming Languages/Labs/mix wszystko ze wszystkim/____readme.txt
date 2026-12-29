@@ -1,0 +1,1 @@
+nie przeglądałam tych plików, bo jest ich za dużo, nie odpowiadam za zawartość. pewnie dużo się powtarza.

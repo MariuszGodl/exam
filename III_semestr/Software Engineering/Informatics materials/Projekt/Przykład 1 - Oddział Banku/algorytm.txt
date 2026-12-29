@@ -1,0 +1,36 @@
+        //mod 10
+        //PSEUDOKOD:
+         
+         //dodawanie cyfry kontrolnej
+         
+         *1.func LUHN(A,n)
+         *2.  sum1 := 0
+         *3.  sum2 := 0 
+         *4.  for i in n-1..1 step -2
+         *5.      sum1 := sum1 + A[i]
+         *6.  endfor
+         *7.  for i in n..1 step -2
+         *8.      if 2*A[i] > 9
+         *9.          sum2 := sum2 + suma_cyfr(2*A[i])
+         *10.      else
+         *11.          sum2 := sum2 + A[i]
+         *12.      endif
+         *13.  endfor
+         *14.  if (sum1 + sum2) % 10 = 0
+         *15.      A[n+1] := (sum1 + sum2) % 10
+         *16.  else
+         *17.      A[n+1] := 10 - ((sum1 + sum2) % 10)
+         *18.  endif
+         *19.endfunc
+         *
+         * sprawdzanie poprawnoœci
+         
+         *1.func LUHN2(A,n)
+         *2.  powtórz kroki 2-13 z funkcji LUHN
+         *3.      if (sum1+sum2) % 10 = 0
+         *4.          return true
+         *5.      else
+         *6.          return false
+         *7.      endif
+         *8.  endfunc
+         * * */

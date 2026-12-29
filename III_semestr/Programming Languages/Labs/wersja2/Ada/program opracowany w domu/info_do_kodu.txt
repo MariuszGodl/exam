@@ -1,0 +1,2 @@
+Daciukowi nie spodobało się to w jaki sposób czyścimy nasz magazyn z rzeczami. 
+Dodatkowo był jeden błąd w kodzie, jakaś pętla miała zły zapis, ale to łatwo wyczić i zmienić. 

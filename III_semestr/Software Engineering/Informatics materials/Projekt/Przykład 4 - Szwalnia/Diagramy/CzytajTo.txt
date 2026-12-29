@@ -1,0 +1,2 @@
+Diagram zrobiony w narzêdziu: https://erdplus.com/#/standalone
+Mo¿na tam otworzyæ i edytowaæ plik .erdplus - w menu Diagram w prawym górnym rogu jest zapisywanie, otwieranie, zapis do obrazka, itp.

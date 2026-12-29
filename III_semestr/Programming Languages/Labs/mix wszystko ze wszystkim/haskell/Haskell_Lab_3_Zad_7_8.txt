@@ -1,0 +1,13 @@
+Zad 7
+permuteL :: (Eq a) => [a] -> [[a]]
+permuteL [] = [[]]
+permuteL l = [a:x | a <- l, x <- (permuteL $ filter (\x -> x /= a) l)]
+
+Zad 8
+f :: [Int] -> [String]
+f = (>>= return.show)
+permuteL :: (Eq a) => [a] -> [[a]]
+permuteL [] = [[]]
+permuteL l = [a:x | a <- l, x <- (permuteL $ filter (\x -> x /= a) l)]
+lexOrd m n = putStrLn (concat(f (head (drop (n-1) (permuteL [0..m])))))
+
