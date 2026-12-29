@@ -1,0 +1,16 @@
+Dziedziczenie oparte na jednej klasie bazowej dla wszystkich tworzonych klas wystêpuje - miedzy innymi z C# i Java
+Zwiêkszeni wydajnosci noowczesnego C++ odbywa sie przez - stworzenie nowoczesnych mechanizmów unikaj¹cych wielokrotnego kopiowania (cpy semantisc)
+Które zdanie jest fa³szywe - statyczny konstruktor jest wywo³ywany przy kazdej inicjalizacji obiektu
+Wska¿niki w C# - mozna uzywaæ wewnatrz unsafe
+Które zdanie jest prawdziwe - C# pozwala generowaæ dokumentacjê na podstawie komentarzy XML
+Prawid³owy konsturktor klas w pythonie - def __int__(self): self.x=3
+"i" w pêtli for in range(n) jest - iteratorem
+Protokó³ iteratora w Pythonie wymaga aby obiekt posiadal metodê - __getitem__
+-------------------------------1.(c,a,c,b,a,d,d,b)
+Wielokrotne dziedziczenie jest w jêzykach - miedzy innymi w C++ i Pythonie
+Na co jest zorientowany C++ - standardowe biblioteki
+Dlaczego w pythonie for ("line") jest lepszy od while - bo jest wszczepiony w doñ doskona³y iterator
+attributs w C# - ???
+Kiedy uzywa siê NEW w C# - odpowiedzi ss¹;
+-----------------2.(d,a,b,...)
+

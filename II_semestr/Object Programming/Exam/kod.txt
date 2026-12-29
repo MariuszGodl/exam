@@ -1,0 +1,119 @@
+#1 CPP
+
+//¿eby zobaczyæ output wstawiæ breakpoint w ostatniej linijce maina (w tej z klamr¹)
+
+#include<iostream>
+using namespace std;
+
+class A {
+	int i;
+public: 
+	A() : i(0) {}
+	A(int i) : i(i) { cout << " A" << i; }
+	A(const A& a) { i = a.i; cout << " X"; }
+	virtual ~A() { cout << " ~A";}
+	operator char() { return (char)i; }
+	A& operator=(A& a)
+	{
+		i = a.i; cout << " ="; return *this;
+	}
+};
+
+class B : public A {
+public:
+	B(int i) : A(i) { cout << " B" << i; }
+	~B() { cout << " ~B"; }
+};
+
+class C : public A {
+public:
+	C(int i) : A(i) { cout << " C" << i; }
+	~C() { cout << " ~C"; }
+};
+
+class D : public C, public B {
+public:
+	D(int i) : B(i), C(i) { cout << " D" << i; }
+	~D() { cout << " ~D"; }
+};
+
+int main() {
+	cout << "\n1)";
+	A a(3);
+	cout << "\n2)";
+	A* b = new B(257);
+	cout << " " << (double)(*b);
+	{
+		cout << "\n3)";
+		C c(6);
+		C cc = c;
+	}
+	cout << "\n4)";
+	D d(7);
+	cout << "\n5)";
+	delete b;
+	cout << "\n6)";
+
+	return 0;
+};
+
+#2 JAVA
+
+package test;
+
+class C1
+{
+    protected double d=-1;
+    C1(){
+        d=0;
+    }
+    C1(double d) {
+        this.d=d;
+    }
+    private double get() {
+        return d;
+    }
+    public String toString() {
+        return("("+get()+")\n");
+    }
+}
+
+class C2 extends C1 
+{
+    private String name="C2";
+    C2() {
+        this("");
+    }
+    C2(String name) {
+        this.name = name;
+    }
+    C2(double d, String name) {
+        super(d);
+        this.name = name;
+    }
+    public C2 setName(String name){
+        this.name = name;
+        return this;
+    }
+    public final String toString() {
+        return(name+"="+super.toString());
+    }
+    private double get() {
+        return d*d;
+    }
+}
+
+public class Test {
+
+	public static void main(String[] args) {
+            C1 a=new C1(2);
+            C2 b=new C2(3, "b");
+            C1 c=new C2(4, "c");
+            C2 d=b.setName("c");
+            
+            System.out.print("main:"+a);
+            System.out.print(" "+b);
+            System.out.print(" "+c+d);
+	}
+}
+

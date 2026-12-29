@@ -1,0 +1,55 @@
+Chyba tak wygl¹da³o C++ grupa z enkapsulacj¹.
+Kto wie ¿e nie zda³ daje laika. Przypomnê ¿e to zadanie za 12 pkt.
+
+#include <iostream>
+
+using namespace std;
+
+class A{
+public:
+int i;
+A():i(0){}
+A(int i):i(i){cout«" A"«i;}
+A(const A& t):i(t.i){cout«" X"«i;}
+virtual ~A(){cout«" ~A";}
+operator int(){return i;}
+};
+
+class B: virtual public A{
+public:
+B(int i):A(i){ cout«" B"«i;}
+~B(){ cout«" ~B";}
+};
+
+class C: A{
+public:
+C(int i):A(i){ cout«" C"«i;}
+~C(){ cout«" ~C";}
+};
+
+class D: public C, public B{
+public:
+D(int i):B(i),C(i){ cout«" D"«i;}
+~D(){ cout«" ~D";}
+};
+
+int main()
+{
+cout«"\n0)";
+A a(2);
+cout«"\n1)";
+A* b = new B(3);
+cout«*b;
+{
+cout«"\n2)";
+C c(6);
+A aa;
+aa = *(A*) b;
+}
+cout«"\n3)";
+D d(7);
+cout«"\n4)";
+delete b;
+cout«"\n5)";
+return 0;
+}
